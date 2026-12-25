@@ -1,0 +1,50 @@
+name: YouTube connection and private test
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Check only or upload a new private pilot
+        required: true
+        type: choice
+        default: check
+        options: [check, private]
+permissions:
+  contents: read
+concurrency: one-bolt-youtube-test
+jobs:
+  youtube:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Install rendering tools
+        if: inputs.mode == 'private'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg python3-pil python3-numpy fonts-dejavu-core
+      - name: Render offline pilot
+        if: inputs.mode == 'private'
+        run: /usr/bin/python3 pilot.py
+      - name: Decode and verify the entire Short
+        if: inputs.mode == 'private'
+        run: |
+          ffmpeg -v error -xerror -i OneBoltLater01.mp4 -f null -
+          ffprobe -v error -show_streams -of json OneBoltLater01.mp4 > report.json
+          /usr/bin/python3 - <<'PY'
+          import json
+          v,a=json.load(open("report.json"))["streams"]
+          assert (v["codec_name"],v["width"],v["height"],v["nb_frames"])==("h264",1080,1920,"960")
+          assert a["codec_name"]=="aac"
+          assert all(abs(float(s["duration"])-32)<0.1 for s in (v,a))
+          print("PASS: 32 seconds, 960 frames, 1080x1920, H.264 + AAC")
+          PY
+      - name: Verify channel and perform selected action
+        env:
+          MODE: ${{ inputs.mode }}
+          YOUTUBE_OAUTH: ${{ secrets.YOUTUBE_OAUTH }}
+        run: |
+          if [ -z "$YOUTUBE_OAUTH" ]; then echo "Missing YOUTUBE_OAUTH repository secret"; exit 1; fi
+          /usr/bin/python3 connect_youtube.py
