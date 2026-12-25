@@ -1,0 +1,85 @@
+"""Run locally with no arguments to authorize. CI defaults to a channel check."""
+import json, os, sys, subprocess
+from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.parse import urlencode, urlsplit
+from urllib.error import HTTPError
+
+CHANNEL = "UCFl7kh850ws6CjGeU84ISdw"
+ROOT = "https://www.googleapis.com/"
+SCOPES = [ROOT+"auth/youtube."+s for s in ("readonly", "upload")]
+
+def call(url, token=None, data=None, mime="application/json", method=None):
+    headers = {"Content-Type": mime}
+    if token:
+        headers["Authorization"] = "Bearer "+token
+    with urlopen(Request(url, data=data, headers=headers, method=method), timeout=120) as r:
+        return r.headers, json.loads(r.read() or b"{}")
+
+def verify(token):
+    _, result = call(ROOT+"youtube/v3/channels?part=snippet&mine=true", token)
+    if [item["id"] for item in result.get("items", [])] != [CHANNEL]:
+        raise SystemExit("Channel mismatch. Select One Bolt Later when authorizing.")
+    print("Verified channel", CHANNEL)
+
+def setup():
+    from google_auth_oauthlib.flow import InstalledAppFlow
+    import tkinter as tk
+    from tkinter import filedialog
+    root = tk.Tk()
+    root.withdraw()
+    path = filedialog.askopenfilename(title="Select Google Desktop OAuth JSON", filetypes=[("JSON","*.json")])
+    if not path:
+        raise SystemExit("Cancelled")
+    config = json.loads(Path(path).read_text(encoding="utf-8"))["installed"]
+    if config["token_uri"] != "https://oauth2.googleapis.com/token" or config["auth_uri"] != "https://accounts.google.com/o/oauth2/auth":
+        raise SystemExit("Use the original Google desktop client JSON.")
+    flow = InstalledAppFlow.from_client_config({"installed":config}, SCOPES, autogenerate_code_verifier=True)
+    cred = flow.run_local_server(host="127.0.0.1", port=0, prompt="consent", open_browser=True,
+                                 authorization_prompt_message="Approve both scopes in the browser.")
+    if not cred.refresh_token or not set(SCOPES).issubset(cred.granted_scopes or cred.scopes):
+        raise SystemExit("Missing permission or refresh token.")
+    verify(cred.token)
+    secret = json.dumps(dict(client_id=cred.client_id, client_secret=cred.client_secret,
+                             refresh_token=cred.refresh_token), separators=(",",":"))
+    import webbrowser
+    webbrowser.open("https://github.com/GPMATH/automated_youtube_video_uploading/settings/secrets/actions/new")
+    input("Enter YOUTUBE_OAUTH as the secret name. Press Enter here to copy its value to the clipboard.")
+    subprocess.run(["clip.exe"], input=secret.encode("ascii"), check=True)
+    input("Paste into Secret, click Add secret, then press Enter here to clear clipboard.")
+    subprocess.run(["clip.exe"], input=b" ", check=True)
+
+def ci(mode):
+    if mode not in ("check","private"):
+        raise SystemExit("Invalid mode")
+    cfg = json.loads(os.environ["YOUTUBE_OAUTH"])
+    data = urlencode({**cfg, "grant_type":"refresh_token"}).encode()
+    _, auth = call("https://oauth2.googleapis.com/token", data=data, mime="application/x-www-form-urlencoded")
+    token = auth["access_token"]
+    verify(token)
+    if mode == "check":
+        return
+    video = Path("OneBoltLater01.mp4").read_bytes()
+    meta = {"snippet":{"title":"Private test | How a Unit Mix-Up Cost NASA a Mars Orbiter",
+                       "categoryId":"28","description":"One Bolt Later workflow test. Illustrative diagrams."},
+            "status":{"privacyStatus":"private"}}
+    headers,_ = call(ROOT+"upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&notifySubscribers=false",
+                     token, json.dumps(meta).encode())
+    location = headers["Location"]
+    if urlsplit(location).scheme != "https" or urlsplit(location).hostname not in ("www.googleapis.com","youtube.googleapis.com"):
+        raise SystemExit("Unexpected upload host")
+    _, result = call(location, token, video, "video/mp4", "PUT")
+    if result["status"]["privacyStatus"]!="private" or result["snippet"]["channelId"]!=CHANNEL:
+        raise SystemExit("Check upload in Studio immediately.")
+    print("Private upload verified. Video ID:",result["id"])
+
+if __name__=="__main__":
+    try:
+        if os.getenv("GITHUB_ACTIONS")=="true":
+            ci(os.getenv("MODE","check"))
+        else:
+            setup()
+    except HTTPError as e:
+        sys.exit(f"Google HTTP {e.code}. Check API enablement, permissions and token expiry. Check Studio before retrying.")
+    except Exception as e:
+        sys.exit(type(e).__name__+": check OAuth configuration and connection. Details hidden to protect credentials.")
