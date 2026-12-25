@@ -11,7 +11,17 @@ def text(x,y,s,n,color=white,limit=585):
     while font(n).getlength(s)>limit:n-=1
     d.text((x,y),s,font=font(n),anchor='mm',fill=color)
 def box(x,y,w,h,c,r=8):
-    d.rounded_rectangle((x,y,x+w,y+h),radius=r,fill=c)
+    bounds = tuple(round(v) for v in (x, y, x+w, y+h))
+    left, top, right, bottom = bounds
+    size = min(right-left, bottom-top)
+    if size < 1:
+        return
+    # Leave room for Pillow's inner rectangle even on early animation frames.
+    radius = min(r, (size-2)//2)
+    if radius < 1:
+        d.rectangle(bounds, fill=c)
+    else:
+        d.rounded_rectangle(bounds, radius=radius, fill=c)
 def car(x,y,c,speed):
     x=int(x)
     for k in range(3):
