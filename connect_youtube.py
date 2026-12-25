@@ -3,7 +3,7 @@ import json, os, sys, subprocess
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import urlencode, urlsplit
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 
 CHANNEL = "UCFl7kh850ws6CjGeU84ISdw"
 ROOT = "https://www.googleapis.com/"
@@ -21,6 +21,40 @@ def verify(token):
     if [item["id"] for item in result.get("items", [])] != [CHANNEL]:
         raise SystemExit("Channel mismatch. Select One Bolt Later when authorizing.")
     print("Verified channel", CHANNEL)
+
+def tls_hint(err):
+    # Inspect the exception locally. URLs may contain OAuth codes.
+    message = str(err).lower()
+    for phrase in ("self-signed certificate", "self signed certificate",
+                   "unable to get local issuer certificate", "certificate has expired",
+                   "certificate is not yet valid", "hostname mismatch", "certificate verify failed",
+                   "certificate_verify_failed", "wrong version number", "unexpected eof",
+                   "connection reset", "timed out"):
+        if phrase in message:
+            return phrase
+    return type(err).__name__
+
+def authorize(flow):
+    import ssl, tempfile, requests
+    with tempfile.TemporaryDirectory() as folder:
+        session = flow.oauth2session
+        if sys.platform == "win32" and not any(os.getenv(k) for k in ("REQUESTS_CA_BUNDLE","CURL_CA_BUNDLE")):
+            bundle = Path(folder) / "roots.pem"
+            roots = ssl.create_default_context().get_ca_certs(binary_form=True)
+            bundle.write_bytes(Path(requests.certs.where()).read_bytes() + b"\n" +
+                               "".join(ssl.DER_cert_to_PEM_cert(c) for c in roots).encode("ascii"))
+            session.verify = str(bundle)
+        try:
+            print("Checking Google TLS before sign-in...")
+            # A 4xx is expected for a credential-free GET on the token endpoint.
+            with requests.get("https://oauth2.googleapis.com/token", verify=session.verify,
+                              allow_redirects=False, timeout=15):
+                pass
+            print("TLS check passed. Starting Google sign-in.")
+            return flow.run_local_server(host="127.0.0.1", port=0, prompt="consent", open_browser=True,
+                                         authorization_prompt_message="Approve both scopes in the browser.")
+        except requests.exceptions.ConnectionError as err:
+            raise SystemExit("Google OAuth connection failed: "+tls_hint(err)) from None
 
 def setup():
     from google_auth_oauthlib.flow import InstalledAppFlow
@@ -43,10 +77,10 @@ def setup():
     if config["token_uri"] != "https://oauth2.googleapis.com/token" or config["auth_uri"] != "https://accounts.google.com/o/oauth2/auth":
         raise SystemExit("Use the original Google desktop client JSON.")
     flow = InstalledAppFlow.from_client_config({"installed":config}, SCOPES, autogenerate_code_verifier=True)
-    cred = flow.run_local_server(host="127.0.0.1", port=0, prompt="consent", open_browser=True,
-                                 authorization_prompt_message="Approve both scopes in the browser.")
+    cred = authorize(flow)
     if not cred.refresh_token or not set(SCOPES).issubset(cred.granted_scopes or cred.scopes):
         raise SystemExit("Missing permission or refresh token.")
+    print("Checking YouTube channel...")
     verify(cred.token)
     secret = json.dumps(dict(client_id=cred.client_id, client_secret=cred.client_secret,
                              refresh_token=cred.refresh_token), separators=(",",":"))
@@ -89,5 +123,7 @@ if __name__=="__main__":
             setup()
     except HTTPError as e:
         sys.exit(f"Google HTTP {e.code}. Check API enablement, permissions and token expiry. Check Studio before retrying.")
+    except URLError as e:
+        sys.exit("Google API connection failed: "+tls_hint(e.reason))
     except Exception as e:
         sys.exit(type(e).__name__+": check OAuth configuration and connection. Details hidden to protect credentials.")
