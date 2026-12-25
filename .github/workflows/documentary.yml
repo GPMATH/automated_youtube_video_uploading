@@ -1,0 +1,36 @@
+name: Documentary preview
+on:
+  workflow_dispatch:
+    inputs:
+      reviewed_plan:
+        description: Leave blank to draft. For preview paste reviewed plan.json with each approved_id set to its id.
+        type: string
+        required: false
+permissions:
+  contents: read
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Install media tools and run offline checks
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-dejavu-core python3-websocket
+          /usr/bin/python3 -m unittest test_documentary
+      - name: Prepare review or render approved scenes
+        env:
+          PLAN: ${{ inputs.reviewed_plan }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: /usr/bin/python3 documentary.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: documentary-review
+          path: review/
+          retention-days: 7
+          if-no-files-found: error
