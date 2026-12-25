@@ -86,7 +86,7 @@ for frame in range(34*30):
         text(346,798,'1 square = 50 kJ' if t<11 else 'HOW MANY kJ?' if quiz else str(n*n*50)+' kJ',67,gold)
     for k,s in enumerate(next(s for a,s in reversed(caps) if t>=a).split('|')):
         text(346,932+k*57,s,44,white,548)
-    text(346,1075,'AI narration   •   Illustrative model',20,muted)
+    text(346,1075,'Illustrative model',20,muted)
     d.line((68,1120,68+545*t/34,1120),gold,5)
     p.stdin.write(im.tobytes())
 p.stdin.close()
