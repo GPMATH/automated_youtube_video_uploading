@@ -101,10 +101,13 @@ def ci(mode):
     verify(token)
     if mode == "check":
         return
-    video = Path("OneBoltLater01.mp4").read_bytes()
+    speed = os.getenv("EPISODE")=="02"
+    video = Path("OneBoltLater02.mp4" if speed else "OneBoltLater01.mp4").read_bytes()
     meta = {"snippet":{"title":"Private test | How a Unit Mix-Up Cost NASA a Mars Orbiter",
                        "categoryId":"28","description":"One Bolt Later workflow test. Illustrative diagrams."},
             "status":{"privacyStatus":"private"}}
+    if speed:
+        meta["snippet"].update(title="Double the Speed. How Much More Energy?", description="Two 1,000 kg cars, one ideal braking model. Translational kinetic energy = mass times speed squared divided by two. Original illustrations and AI-generated narration. #Physics #Engineering #Shorts")
     headers,_ = call(ROOT+"upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&notifySubscribers=false",
                      token, json.dumps(meta).encode())
     location = headers["Location"]
