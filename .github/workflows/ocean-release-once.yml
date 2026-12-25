@@ -1,0 +1,36 @@
+name: One-time ocean Shorts release
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ocean-release-once.yml']
+permissions:
+  contents: read
+concurrency: ocean-review
+jobs:
+  release:
+    if: github.run_attempt == 1 && github.event.head_commit.message == 'Publish the two ocean Shorts requested by channel owner'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-liberation
+      - name: Rebuild reviewed source footage
+        id: render
+        working-directory: episodes/ocean
+        run: python3 rebuild.py
+      - name: Publish shark story
+        working-directory: episodes/ocean
+        env:
+          YOUTUBE_OAUTH: ${{ secrets.YOUTUBE_OAUTH }}
+        run: python3 release_once.py WrongFish
+      - name: Publish lobster story
+        if: always() && steps.render.outcome == 'success'
+        working-directory: episodes/ocean
+        env:
+          YOUTUBE_OAUTH: ${{ secrets.YOUTUBE_OAUTH }}
+        run: python3 release_once.py Calamari
