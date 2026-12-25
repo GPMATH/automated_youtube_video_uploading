@@ -24,13 +24,21 @@ def verify(token):
 
 def setup():
     from google_auth_oauthlib.flow import InstalledAppFlow
-    import tkinter as tk
-    from tkinter import filedialog
-    root = tk.Tk()
-    root.withdraw()
-    path = filedialog.askopenfilename(title="Select Google Desktop OAuth JSON", filetypes=[("JSON","*.json")])
+    path = sys.argv[1] if len(sys.argv)>1 else ""
+    if not path:
+        try:
+            from tkinter import Tk, filedialog
+            root = Tk()
+            root.withdraw()
+            path = filedialog.askopenfilename(title="Select Google Desktop OAuth JSON", filetypes=[("JSON","*.json")])
+            root.destroy()
+        except Exception:
+            path = input('Paste the path to your Google JSON file and press Enter: ')
+    path = path.strip().strip('"')
     if not path:
         raise SystemExit("Cancelled")
+    if not Path(path).is_file():
+        raise SystemExit("File not found. Drag the JSON onto ConnectYouTube.cmd and try again.")
     config = json.loads(Path(path).read_text(encoding="utf-8"))["installed"]
     if config["token_uri"] != "https://oauth2.googleapis.com/token" or config["auth_uri"] != "https://accounts.google.com/o/oauth2/auth":
         raise SystemExit("Use the original Google desktop client JSON.")
