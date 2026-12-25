@@ -8,7 +8,7 @@ Updated 2026-12-25. This is our production policy, not a guarantee of monetizati
 - Verify rights and attribution for every asset, including audio and stock. Check provider terms, third-party claims, privacy, publicity and trademarks. Retain dated evidence. If uncertain, hold the episode. Never remove third-party marks or required credits. Avoid ads that imply endorsement.
 - Label realistic altered/synthetic content where required by the platform; disclose synthetic narration in the description. No unnecessary AI branding over the picture.
 - Before public release, watch the full cut, assess factual accuracy, originality, visual quality, and advertiser suitability. Revisit graphic animal footage, misleading hooks, duplicate content, and third-party rights. Existing ocean cuts are candidates, not approved for monetization.
-- Keep source URLs, licenses, draft scripts, narration production notes, edit decisions, and final exports together. Record approval and actual YouTube ID once published. No automatic public publishing.
+- Keep source URLs, licenses, draft scripts, narration production notes, edit decisions, and final exports together. Record approval and actual YouTube ID once published. The owner authorizes automatic scheduled public releases only from the daily queue after an independent quality manager approves the actual preview and documented rights. The other test workflows remain private.
 - Recheck current policy before expanding volume: https://support.google.com/youtube/answer/1311392 and https://support.google.com/youtube/answer/12504220
 
 ## First 30 days
