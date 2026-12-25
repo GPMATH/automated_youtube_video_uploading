@@ -2,6 +2,11 @@ name: Documentary preview
 on:
   workflow_dispatch:
     inputs:
+      source:
+        description: Footage source for new drafts
+        type: choice
+        default: NASA
+        options: [NASA, Pexels]
       reviewed_plan:
         description: Leave blank to draft. For preview paste reviewed plan.json with each approved_id set to its id.
         type: string
@@ -24,6 +29,7 @@ jobs:
           /usr/bin/python3 -m unittest test_documentary
       - name: Prepare review or render approved scenes
         env:
+          SOURCE_MODE: ${{ inputs.source }}
           PLAN: ${{ inputs.reviewed_plan }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
