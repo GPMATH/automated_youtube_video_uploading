@@ -24,7 +24,7 @@ for i,(end,src,rate,crop,title) in enumerate(shots):
     if i<17:add(prev,end,'Info',338,136,'MARS   /   18 FEB 2021' if i<2 else ('HEAT SHIELD   /   1.4×' if i==2 else 'JEZERO CRATER   /   3×' if i==3 else title))
     prev=end
 add(39.1,43.8,'Info',337,1060,'FLYAWAY   /   SLOW MOTION')
-add(0,43.8,'Info',335,1102,r'{\fs18\fsp0}Courtesy NASA/JPL-Caltech   •   AI narration + recreated sound')
+add(0,43.8,'Info',335,1102,r'{\fs18\fsp0}Courtesy NASA/JPL-Caltech')
 add(41.2,43.8,'Info',335,945,r'{\fad(160,280)\fs26\fsp3}ONE BOLT LATER')
 Path('sky.ass').write_text(head)
 run('-f','concat','-i','clips.txt','-i','sky.wav','-i','fx.wav','-vf','ass=sky.ass',
