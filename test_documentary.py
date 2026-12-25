@@ -39,3 +39,21 @@ class Review(unittest.TestCase):
             self.assertEqual(len(d.validate(plan)),4)
             plan[0]["file"]="https://example.com/other"
             with self.assertRaises(ValueError): d.validate(plan)
+
+
+    def test_draft_schema_and_missing_lines(self):
+        def response(payload):
+            return {"status":"completed","output":[{"content":[{"type":"output_text","text":json.dumps(payload)}]}]}
+        lines=["One known input can reveal a unit mismatch."]*4
+        self.assertEqual(d.parse_script(response({"lines":lines}))[0],lines)
+        for payload in ({"scenes":[]},{"lines":[1]*4},{"lines":lines[:3]},{}):
+            self.assertIn("Fallback",d.parse_script(response(payload))[1])
+        with self.assertRaises(ValueError):
+            d.parse_script({"output":[{"content":[{"type":"refusal"}]}]})
+        with tempfile.TemporaryDirectory() as tmp, patch.object(d,"OUT",Path(tmp)), patch("builtins.print"), patch.dict(os.environ,SOURCE_MODE="NASA"), patch.object(d,"nasa_draft",return_value=[{"id":str(i)} for i in range(4)]), patch.object(d,"api",return_value=response({})) as request:
+            d.draft()
+            self.assertTrue(request.call_args.kwargs["body"]["text"]["format"]["strict"])
+            plan=json.loads((d.OUT/"plan.json").read_text())
+            self.assertEqual(len(plan),4)
+            self.assertTrue(all(c["approved_id"]==0 for c in plan))
+            with self.assertRaises(ValueError): d.validate(plan)
