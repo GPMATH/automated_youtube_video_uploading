@@ -76,6 +76,27 @@ def nasa_check(c):
         raise ValueError("NASA source mismatch or missing verified credit")
     return dict(link=source["file"],id=source["file"])
 
+def parse_script(res):
+    parts=[c for o in res.get("output",[]) for c in o.get("content",[])]
+    if any(c.get("type")=="refusal" for c in parts):
+        raise ValueError("Script request refused. Review the prompt before retrying.")
+    raw=next((c.get("text") for c in parts if c.get("type")=="output_text"),"")
+    try:
+        obj=json.loads(raw)
+    except (TypeError,ValueError):
+        obj={}
+    lines=obj.get("lines") if isinstance(obj,dict) else None
+    if res.get("status")=="completed" and isinstance(lines,list) and len(lines)==4 and all(
+            isinstance(s,str) and 4<=len(s.split())<=25 and len(s)<=165 and
+            re.fullmatch(r"[\w .,?!’'–-]+",s) for s in lines):
+        return lines,"OpenAI draft. Verify all four lines and footage rights."
+    return [
+        "How did a unit conversion help send NASA’s Mars Climate Orbiter too low in 1999?",
+        "One ground program reported thruster impulses in pound-force seconds. Navigation software expected newton-seconds.",
+        "One pound-force second equals about 4.45 newton-seconds. The software underestimated each of those small pushes.",
+        "How would you catch that? Send one known impulse through both programs and compare the results."
+    ],"Fallback Mars draft. AI output incomplete or invalid. Review all facts and footage rights."
+
 def draft():
     use_nasa=os.getenv("SOURCE_MODE")=="NASA" or not os.getenv("PEXELS_API_KEY")
     clips=nasa_draft() if use_nasa else []
@@ -90,9 +111,13 @@ def draft():
         else: raise ValueError("No suitable clip for "+q)
     res=api(body=dict(model="gpt-5.4-mini",store=False,max_output_tokens=1300,
         input="Write a short engineering documentary from these facts only. Return JSON with key lines, an array of four plain English narration strings of 12 to 19 words each. Start with a hook, explain the unit mismatch, show the conversion, end with a concrete testing lesson. No markup. "+FACTS,
-        text={"format":{"type":"json_object"}}))
-    lines=json.loads(next(c["text"] for o in res["output"] for c in o.get("content",[]) if c["type"]=="output_text"))["lines"]
-    if len(lines)!=4: raise ValueError("Expected four scenes")
+        text={"format":{"type":"json_schema","name":"mars_narration","strict":True,
+            "schema":{"type":"object","properties":{"lines":{"type":"array",
+                "items":{"type":"string"},"minItems":4,"maxItems":4}},
+                "required":["lines"],"additionalProperties":False}}}))
+    lines,origin=parse_script(res)
+    (OUT/"script-source.txt").write_text(origin)
+    print(origin)
     for clip,line in zip(clips,lines):
         clip.update(line=line,approved_id=0)
     (OUT/"plan.json").write_text(json.dumps(clips,ensure_ascii=False),encoding="utf8")
@@ -185,3 +210,4 @@ if __name__=="__main__":
     raw=os.getenv("PLAN","").strip()
     if raw: render(json.loads(raw))
     else: draft()
+
