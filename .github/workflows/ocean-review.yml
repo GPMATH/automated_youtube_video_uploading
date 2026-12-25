@@ -1,0 +1,56 @@
+name: Ocean stories - private review
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: Select the original review cut
+        type: choice
+        required: true
+        default: WrongFish
+        options: [WrongFish, Calamari]
+      mode:
+        description: Render preview, or upload privately for Studio review (creates a new video)
+        type: choice
+        required: true
+        default: preview
+        options: [preview, private]
+permissions:
+  contents: read
+concurrency: ocean-review
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Install rendering tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-liberation
+      - name: Rebuild documented footage
+        working-directory: episodes/ocean
+        run: python3 rebuild.py
+      - name: Validate selected Short
+        env:
+          EPISODE: ${{ inputs.episode }}
+        working-directory: episodes/ocean
+        run: |
+          python3 validate.py "$EPISODE"
+          mkdir -p review
+          cp "$EPISODE.mp4" UploadNotes.txt ../../EDITORIAL.md review/
+      - name: Optional private upload
+        if: inputs.mode == 'private'
+        working-directory: episodes/ocean
+        env:
+          EPISODE: ${{ inputs.episode }}
+          YOUTUBE_OAUTH: ${{ secrets.YOUTUBE_OAUTH }}
+        run: python3 upload.py "$EPISODE"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ocean-review-${{ inputs.episode }}
+          path: episodes/ocean/review/
+          if-no-files-found: error
+          retention-days: 7
