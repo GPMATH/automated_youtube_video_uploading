@@ -24,3 +24,18 @@ class Review(unittest.TestCase):
                     self.assertEqual(len(json.loads((d.OUT/"rights.json").read_text())),4)
                     self.assertIn("Tester",(d.OUT/"credits.txt").read_text())
                 finally: os.chdir(pwd)
+
+    def test_nasa(self):
+        def fixture(path):
+            if path.startswith("asset/"):
+                key=path.split("/")[-1]
+                return [{"href":f"https://images-assets.nasa.gov/video/{key}/{key}~small.mp4"}]
+            return [{"data":[{"nasa_id":str(i),"media_type":"video","title":"Test","center":"JPL"}]} for i in range(4)]
+        with patch.object(d,"nasa",fixture):
+            plan=d.nasa_draft()
+            for c in plan: c.update(line="A line of test narration.",approved_id=c["id"])
+            with self.assertRaises(ValueError): d.validate(plan)
+            for c in plan: c["credit"]="NASA/JPL"
+            self.assertEqual(len(d.validate(plan)),4)
+            plan[0]["file"]="https://example.com/other"
+            with self.assertRaises(ValueError): d.validate(plan)
