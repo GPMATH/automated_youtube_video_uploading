@@ -1,0 +1,42 @@
+name: Test Short (no publishing)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - pilot.py
+      - .github/workflows/test-short.yml
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install rendering tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg python3-pil python3-numpy fonts-dejavu-core
+      - name: Render offline pilot
+        run: /usr/bin/python3 pilot.py
+      - name: Decode and verify the entire Short
+        run: |
+          ffmpeg -v error -xerror -i OneBoltLater01.mp4 -f null -
+          ffprobe -v error -show_streams -of json OneBoltLater01.mp4 > report.json
+          /usr/bin/python3 - <<'PY'
+          import json
+          v,a=json.load(open("report.json"))["streams"]
+          assert (v["codec_name"],v["width"],v["height"],v["nb_frames"])==("h264",1080,1920,"960")
+          assert a["codec_name"]=="aac"
+          assert all(abs(float(s["duration"])-32)<0.1 for s in (v,a))
+          print("PASS: 32 seconds, 960 frames, 1080x1920, H.264 + AAC")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: OneBoltLater-test
+          retention-days: 3
+          path: |
+            OneBoltLater01.mp4
+            report.json
