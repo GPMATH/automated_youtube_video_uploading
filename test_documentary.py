@@ -1,0 +1,26 @@
+import os, tempfile, unittest, io, subprocess, json
+from pathlib import Path
+from unittest.mock import patch
+import documentary as d
+
+class Review(unittest.TestCase):
+    def test_pipeline(self):
+        plan=[dict(id=i,approved_id=i,line="Check the units before launch.",url=f"https://www.pexels.com/video/{i}/",creator="Tester") for i in range(1,5)]
+        def api(path):
+            c=plan[int(path.split("/")[-1])-1]
+            return dict(id=c["id"],url=c["url"],user={"name":"Tester"},duration=9,video_files=[dict(id=10,width=720,height=1280,file_type="video/mp4",link="https://videos.pexels.com/test.mp4")])
+        with patch.object(d,"api",api):
+            for change in ({"approved_id":0},{"creator":"Wrong"},{"url":"https://example.com"}):
+                with self.assertRaises(ValueError):
+                    d.validate([{**plan[0],**change}]+plan[1:])
+            with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ,GITHUB_ACTOR="test",GITHUB_RUN_ID="1"):
+                pwd=os.getcwd()
+                try:
+                    os.chdir(tmp)
+                    d.OUT.mkdir()
+                    d.ff("-f","lavfi","-i","color=blue:s=360x640:d=2","stock.mp4")
+                    with patch.object(d,"urlopen",lambda *a,**kw:io.BytesIO(Path("stock.mp4").read_bytes())),patch.object(d,"speak",lambda s:bytes(96000)):
+                        d.render(plan)
+                    self.assertEqual(len(json.loads((d.OUT/"rights.json").read_text())),4)
+                    self.assertIn("Tester",(d.OUT/"credits.txt").read_text())
+                finally: os.chdir(pwd)
