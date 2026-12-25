@@ -1,0 +1,13 @@
+# One Bolt Later • rights and editorial policy
+
+Always hold any episode with uncertain commercial rights, attribution, ownership or factual context. This applies to every platform, every asset, AI outputs, music and future workflows. No automatic public release. The older private workflow renders only the original synthetic test, never a documentary.
+
+## Manual test on main
+
+Create Actions secrets OPENAI_API_KEY and PEXELS_API_KEY. Run Documentary preview with reviewed_plan blank. One paid Responses request drafts a four-scene Mars case study using a fixed NASA fact brief. No automated fact checking. Download documentary-review and open plan.json. Never include credentials in a workflow input. Treat plans and artifacts as visible to anyone with read access.
+
+1. Check every claim against the NASA report linked in READ-ME.txt. Correct the script. Avoid misleading reconstructions. Require real footage and original analysis. Label illustrative stock.
+2. Watch each linked source. Confirm the creator, item ID, license and applicable API terms permit commercial use and editing for the intended distribution. Check recognizable people, property, artwork, trademarks, endorsements, privacy and releases. Reject unclear provenance, AI stock, misleading associations or gaps. Keep dated evidence of the item page, license, attribution requirements and any permissions in your private records. Do not copy third-party clips from social platforms.
+3. For each eligible use only, replace approved_id 0 with that clip's numeric id. Leave uncertain assets at 0. To replace a clip update id, creator and url to another verified portrait Pexels video, then review again. Paste the entire single-line JSON array into reviewed_plan and run again. This is a human attestation, not automatic license verification. The job checks metadata and requires four distinct approvals before requesting AI speech. Stock audio is discarded. No music.
+4. Save rights.json and credits.txt with your evidence outside Actions before the seven-day expiry. Verify the downloaded footage matches what you approved, recheck all rights on changes and before publication. Watch the preview, compare speech with script and approximate captions, and verify footage, framing and context. Correct mismatches before release. Keep all credits and disclose AI narration and any required YouTube AI use setting. Never publish duplicate tests.
+5. The preview is 720x1280. No YouTube upload, no scheduler. Each render uses four Realtime speech responses. Each new draft uses paid API credits. No live API access is needed for python3 -m unittest test_documentary with FFmpeg and fonts installed.
