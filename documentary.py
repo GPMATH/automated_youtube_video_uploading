@@ -34,9 +34,52 @@ def media(v):
         raise ValueError("Missing video, source or creator")
     return min(files,key=lambda f:abs(f["width"]-1080))
 
-def draft():
+NASA_RULES = "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+
+def nasa(endpoint):
+    with urlopen("https://images-api.nasa.gov/"+endpoint,timeout=25) as r:
+        return json.load(r)["collection"]["items"]
+
+def nasa_item(item):
+    from urllib.parse import quote
+    m=item["data"][0]
+    key=m["nasa_id"]
+    if m.get("media_type")!="video" or not re.fullmatch(r"[a-zA-Z0-9_.-]+",key) or key in (".",".."):
+        raise ValueError("Invalid NASA ID")
+    files=[f["href"].replace("http://","https://",1) for f in nasa("asset/"+quote(key))
+           if f["href"].replace("http://","https://",1).startswith("https://images-assets.nasa.gov/video/"+key+"/") and
+           f["href"].lower().endswith(("~small.mp4","~medium.mp4","~mobile.mp4","~low.mp4"))]
+    if not files: raise ValueError("No NASA MP4")
+    link=min(files,key=lambda x: 0 if x.endswith("~small.mp4") else 1)
+    return dict(id=key,url="https://images.nasa.gov/details/"+key,creator=m.get("photographer") or m.get("center") or "NASA",
+                title=m["title"],credit="",file=link)
+
+def nasa_draft():
     clips=[]
-    for q in QUERIES:
+    for q in ["Mars", "mission control", "spacecraft", "Mars orbit"]:
+        for item in nasa("search?"+urlencode(dict(q=q,media_type="video")))[:10]:
+            if item["data"][0]["nasa_id"] in [c["id"] for c in clips]: continue
+            try: clip=nasa_item(item)
+            except ValueError: continue
+            clips.append(clip)
+            break
+        else: raise ValueError("No NASA candidate for "+q)
+    return clips
+
+def nasa_check(c):
+    key=c["id"]
+    rows=nasa("search?"+urlencode(dict(nasa_id=key,media_type="video")))
+    item=next((x for x in rows if x["data"][0]["nasa_id"]==key),None)
+    if not item: raise ValueError("Unknown NASA ID")
+    source=nasa_item(item)
+    if any(c.get(k)!=source[k] for k in ("id","url","creator","title","file")) or not c.get("credit","").strip():
+        raise ValueError("NASA source mismatch or missing verified credit")
+    return dict(link=source["file"],id=source["file"])
+
+def draft():
+    use_nasa=os.getenv("SOURCE_MODE")=="NASA" or not os.getenv("PEXELS_API_KEY")
+    clips=nasa_draft() if use_nasa else []
+    for q in ([] if use_nasa else QUERIES):
         results=api("search?"+urlencode(dict(query=q,orientation="portrait",per_page=20)))
         for v in results["videos"]:
             try: media(v)
@@ -55,14 +98,20 @@ def draft():
     (OUT/"plan.json").write_text(json.dumps(clips,ensure_ascii=False),encoding="utf8")
     (OUT/"READ-ME.txt").write_text("Review every line against "+SOURCE+" and watch each linked clip. Check "+LICENSE+" and third-party rights. Reject uncertain items. For each cleared scene replace approved_id 0 with its numeric id. Paste compact array into reviewed_plan. Never paste secrets.")
 
+    if use_nasa:
+        (OUT/"READ-ME.txt").write_text("Check facts against "+SOURCE+". Watch each file and inspect the NASA source. Check "+NASA_RULES+" and retain dated evidence of commercial clearance. Reject uncertain rights, third party content, misleading illustrations, visible logos, endorsement risks and uncleared identifiable people. Fill credit with the verified full attribution, then copy each quoted id into approved_id only after approval. Keep the JSON on one line. No public upload.")
+
 def validate(plan):
     if not isinstance(plan,list) or len(plan)!=4: raise ValueError("Need four scenes")
+    use_nasa=isinstance(plan[0]["id"],str)
     for c in plan:
-        if type(c["id"])!=int or c["id"]<=0 or c.get("approved_id")!=c["id"]:
+        valid=isinstance(c["id"],str) and bool(c["id"].strip()) if use_nasa else type(c["id"])==int and c["id"]>0
+        if not valid or c.get("approved_id")!=c["id"]:
             raise ValueError("Missing per-clip approval")
         if not 4<=len(c["line"].split())<=25 or len(c["line"])>165 or not re.fullmatch(r"[\w .,?!’'–-]+",c["line"]):
             raise ValueError("Use short plain narration lines")
     if len({c["id"] for c in plan})!=4: raise ValueError("Duplicate footage")
+    if use_nasa: return [nasa_check(c) for c in plan]
     verified=[]
     for c in plan:
         v=api("videos/"+str(c["id"]))
@@ -97,15 +146,18 @@ def ff(*args):
 def render(plan):
     files=validate(plan)
     credits=["Mars Climate Orbiter | The missing conversion","AI-generated narration. Illustrative stock footage, not mission footage.",SOURCE,"Footage via Pexels https://www.pexels.com/",LICENSE]
+    use_nasa=isinstance(plan[0]["id"],str)
+    if use_nasa:
+        credits=credits[:3]+["Illustrative NASA library footage. No endorsement implied.",NASA_RULES]
     audit=[]
     for i,(c,f) in enumerate(zip(plan,files)):
         with urlopen(f["link"],timeout=60) as r:
             data=r.read(80000001)
         if not 0<len(data)<=80000000: raise ValueError("Clip exceeds size limit")
         Path(str(i)+".mp4").write_bytes(data)
-        credits.append(c["creator"]+" — "+c["url"])
+        credits.append((c["credit"] if use_nasa else c["creator"])+" — "+c["url"])
         audit.append(dict(id=c["id"],file_id=f["id"],sha256=hashlib.sha256(data).hexdigest(),
-            creator=c["creator"],source=c["url"],license=LICENSE,line=c["line"],approved_id=c["approved_id"],
+            creator=c["creator"],source=c["url"],license=NASA_RULES if use_nasa else LICENSE,credit=c["credit"] if use_nasa else c["creator"],line=c["line"],approved_id=c["approved_id"],
             reviewer=os.environ["GITHUB_ACTOR"],run=os.environ["GITHUB_RUN_ID"],checked=datetime.datetime.now(datetime.timezone.utc).isoformat()))
     for i,c in enumerate(plan):
         pcm=speak(c["line"])
@@ -128,7 +180,7 @@ def render(plan):
 
 if __name__=="__main__":
     OUT.mkdir(exist_ok=True)
-    for k in ("PEXELS_API_KEY","OPENAI_API_KEY"):
+    for k in ("OPENAI_API_KEY",):
         if not os.getenv(k): sys.exit("Missing "+k)
     raw=os.getenv("PLAN","").strip()
     if raw: render(json.loads(raw))
