@@ -1,5 +1,8 @@
 name: Episode 02 - Speed and energy
 on:
+  push:
+    branches: [main]
+    paths: ['episodes/02/speed.py']
   workflow_dispatch:
     inputs:
       approve:
@@ -30,7 +33,7 @@ jobs:
           name: Episode-02
           path: OneBoltLater02.mp4
       - name: Upload approved episode privately
-        if: inputs.approve && github.run_attempt == '1'
+        if: github.event_name == 'workflow_dispatch' && inputs.approve && github.run_attempt == '1'
         env:
           MODE: private
           EPISODE: '02'
