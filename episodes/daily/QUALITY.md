@@ -1,0 +1,59 @@
+# One Bolt Later editorial review protocol
+
+The production agent prepares an original factual story with real, commercially usable footage. A separate reviewer independently evaluates the final rendered candidate before a public or scheduled upload. The publisher releases only an approved candidate. Do not treat the producer's self-check as independent approval.
+
+## Review checklist
+
+Review the complete candidate video (continuous playback or all frames and audio with an equivalent verified inspection), not only the script or a single thumbnail. Use the actual public title, description, captions, source footage, and inventory. Use primary sources where available.
+
+| Key | Required evidence |
+| --- | --- |
+| `watched_full_preview` | Inspect the entire final rendered candidate, including opening, each transition, reveal, captions and end. Confirm the reviewed manifest describes the footage and exact edit. Hold if actual preview cannot be inspected. |
+| `listened_full_audio` | Listen to the complete final audio. Verify it matches the intended narration and final cut. Reject clipping, unwanted audio, misread words, silence, or missing sections. |
+| `facts_and_context` | Check material claims against independent reliable sources. Verify dates, numbers, species, location, causality and sequence. A visual must show what the narration claims or be clearly labeled illustrative. No misleading hooks, fabricated quotes or uncertain facts presented as settled. |
+| `commercial_rights_and_attribution` | Document source page, actual asset URL, rights holder, applicable license or usage policy, commercial/derivative permissions, and required credit for each asset. Inspect for third-party elements, restricted logos, releases, privacy and trademarks. Check narration and any audio as well. If rights cannot be established, hold. |
+| `captions_and_timing` | Check that captions match what is spoken, spelling and names are correct, timing and readability are good, and captions are not covered by the Shorts interface or clipped. |
+| `visual_quality` | Check portrait composition, real source footage, relevant subject framing, contrast and clean transitions. Do not strip third-party watermarks or required attribution. No platform UI overlays or misleading reconstruction. Avoid added AI branding. |
+| `audio_quality` | Narration sounds clear and natural, with sensible pacing and intelligible levels. No copyrighted music or third-party source audio unless specifically authorized. |
+| `title_description_and_disclosure` | Check the title, description, required attribution, source links, disclosure that narration is AI-generated when applicable, and any required platform altered/synthetic-content setting. No misleading hashtags, metadata or unsupported claims. |
+| `originality_and_inventory` | Compare prior published, queued and reserved episodes for repeated story, reveal, footage sections, and near-identical script. Each episode has an identifiable original explanation or insight and substantively different material. Respect the approved science, natural-world discovery, engineering and history coverage. |
+| `advertiser_safety` | No graphic injuries or gore, gratuitous cruelty, disturbing thumbnails, profanity, unsafe instructions or harmful misinformation. Check current YouTube Community Guidelines and ad-friendly rules where relevant. Avoid sensationalizing distress. |
+
+Do not pass a check unless its evidence has been examined. Missing access, missing rights evidence, conflicting sources, failed rendering or unclear inventory requires a hold. Approval does not guarantee monetization or compliance determinations by a platform.
+
+## Workflow and redo
+
+1. Producer reserves a distinctive episode and includes every footage source, source credit, rights evidence, factual citation, narrated script, caption timeline, title, description, and all render inputs in an individual manifest. Render a candidate with these inputs.
+2. Independent reviewer checks the final candidate and compares against the manifest and inventory. Record issues with the specific time range, source or metadata field, why it fails, and exactly how to fix it.
+3. Return `REDO` for fixable mistakes or `HOLD` for unverified rights, unreliable facts or missing evidence. The producer revises the candidate and regenerates the manifest digest, renders again and submits for a fresh independent review.
+4. Only issue `APPROVED` when every required check is true and there are zero outstanding issues. Do not publish a rejected episode to fill a posting slot. Record a skipped slot if necessary instead.
+5. The release system checks the review and manifest digest, revalidates the render, checks inventory for duplicates and schedules only the approved episode. Store the resulting YouTube ID, slot, approval and manifest in the release log. Any manifest change invalidates approval.
+
+## Machine-readable approval
+
+The individual episode's `review` object is embedded beside its approved content fields. Required check keys are exact, and values must be JSON booleans. The reviewer field must identify the separate reviewer. Use `manifest_digest(episode)` from `quality.py`, or SHA-256 of UTF-8 bytes from `json.dumps(episode_without_review, sort_keys=True, separators=(",", ":"), ensure_ascii=False, allow_nan=False)`. The lowercase hex digest binds all manifest fields, except the review object itself.
+
+```json
+{
+  "reviewer": "independent-editorial-reviewer",
+  "verdict": "APPROVED",
+  "manifest_sha256": "<computed digest of this actual individual episode manifest>",
+  "checks": {
+    "watched_full_preview": true,
+    "listened_full_audio": true,
+    "facts_and_context": true,
+    "commercial_rights_and_attribution": true,
+    "captions_and_timing": true,
+    "visual_quality": true,
+    "audio_quality": true,
+    "title_description_and_disclosure": true,
+    "originality_and_inventory": true,
+    "advertiser_safety": true
+  },
+  "issues": []
+}
+```
+
+For a rejected video, use `REDO` or `HOLD`, set the failed checks false and include a nonempty issues list. Each issue should contain a check name, time range when applicable, factual or visual evidence, reason for rejection, and actionable correction. Keep that report for the producer. Do not pass it to the publisher.
+
+The validator checks the approval structure and manifest fingerprint only. It cannot itself watch or listen, establish intellectual-property rights, prove reviewer independence, or verify factual claims. These tasks must actually be performed by an independent review agent before the approval is created. If the scheduling environment cannot perform that review, do not manufacture approval or publish.
