@@ -56,7 +56,7 @@ with tempfile.TemporaryDirectory() as tmp:
     proc=sp.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24',
         '-s','1080x1920','-r','30','-i','-','-i',track,'-af','apad','-t','32',
         '-c:v','libx264','-preset','veryfast','-threads','4','-crf','18','-pix_fmt','yuv420p',
-        '-c:a','aac','-b:a','160k','-movflags','+faststart','OneBoltLater01.mp4'],stdin=sp.PIPE)
+        '-c:a','aac','-b:a','160k','OneBoltLater01.mp4'],stdin=sp.PIPE)
     for frame in range(960):
         t=frame/30
         i=max(j for j,v in enumerate(times) if t>=v)
