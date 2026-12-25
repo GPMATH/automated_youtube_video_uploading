@@ -1,0 +1,135 @@
+"""One Bolt Later review-only documentary pipeline. No publishing credentials."""
+import base64, datetime, hashlib, json, os, re, subprocess, sys, textwrap, wave
+from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.parse import urlencode, urlsplit
+
+SOURCE = "https://discovery.larc.nasa.gov/PDF_FILES/MCO_report_2.pdf"
+LICENSE = "https://www.pexels.com/license/"
+OUT = Path("review")
+FACTS = """In 1999 NASA lost Mars Climate Orbiter. A ground program recorded
+thruster impulse in pound-force seconds. Navigation software expected newton-seconds.
+1 pound-force second is about 4.45 newton-seconds. The underestimated impulses
+accumulated and the approach was too low. A useful engineering lesson is to
+test interfaces with a known input and explicitly declare units."""
+QUERIES = ["night sky stars", "electronics circuit board", "calculator", "telescope"]
+
+def api(path=None, body=None):
+    if path:
+        url = "https://api.pexels.com/v1/videos/" + path
+        key = os.environ["PEXELS_API_KEY"]
+    else:
+        url = "https://api.openai.com/v1/responses"
+        key = "Bearer " + os.environ["OPENAI_API_KEY"]
+    data = json.dumps(body).encode() if body else None
+    with urlopen(Request(url, data, {"Authorization":key,"Content-Type":"application/json"}),timeout=65) as r:
+        return json.load(r)
+
+def media(v):
+    files = [f for f in v["video_files"] if f["file_type"]=="video/mp4"
+             and 720 <= (f.get("width") or 0) <= 1440 and f["height"]>f["width"]
+             and urlsplit(f["link"]).scheme=="https"
+             and urlsplit(f["link"]).hostname in ("videos.pexels.com","www.pexels.com","player.vimeo.com")]
+    if not files or v["duration"]<6 or not v["user"]["name"].strip() or not v["url"].startswith("https://www.pexels.com/video/"):
+        raise ValueError("Missing video, source or creator")
+    return min(files,key=lambda f:abs(f["width"]-1080))
+
+def draft():
+    clips=[]
+    for q in QUERIES:
+        results=api("search?"+urlencode(dict(query=q,orientation="portrait",per_page=20)))
+        for v in results["videos"]:
+            try: media(v)
+            except ValueError: continue
+            if v["id"] not in [c["id"] for c in clips]:
+                clips.append(dict(id=v["id"],creator=v["user"]["name"],url=v["url"]))
+                break
+        else: raise ValueError("No suitable clip for "+q)
+    res=api(body=dict(model="gpt-5.4-mini",store=False,max_output_tokens=1300,
+        input="Write a short engineering documentary from these facts only. Return JSON with key lines, an array of four plain English narration strings of 12 to 19 words each. Start with a hook, explain the unit mismatch, show the conversion, end with a concrete testing lesson. No markup. "+FACTS,
+        text={"format":{"type":"json_object"}}))
+    lines=json.loads(next(c["text"] for o in res["output"] for c in o.get("content",[]) if c["type"]=="output_text"))["lines"]
+    if len(lines)!=4: raise ValueError("Expected four scenes")
+    for clip,line in zip(clips,lines):
+        clip.update(line=line,approved_id=0)
+    (OUT/"plan.json").write_text(json.dumps(clips,ensure_ascii=False),encoding="utf8")
+    (OUT/"READ-ME.txt").write_text("Review every line against "+SOURCE+" and watch each linked clip. Check "+LICENSE+" and third-party rights. Reject uncertain items. For each cleared scene replace approved_id 0 with its numeric id. Paste compact array into reviewed_plan. Never paste secrets.")
+
+def validate(plan):
+    if not isinstance(plan,list) or len(plan)!=4: raise ValueError("Need four scenes")
+    for c in plan:
+        if type(c["id"])!=int or c["id"]<=0 or c.get("approved_id")!=c["id"]:
+            raise ValueError("Missing per-clip approval")
+        if not 4<=len(c["line"].split())<=25 or len(c["line"])>165 or not re.fullmatch(r"[\w .,?!’'–-]+",c["line"]):
+            raise ValueError("Use short plain narration lines")
+    if len({c["id"] for c in plan})!=4: raise ValueError("Duplicate footage")
+    verified=[]
+    for c in plan:
+        v=api("videos/"+str(c["id"]))
+        if (v["id"],v["url"],v["user"]["name"])!=(c["id"],c["url"],c["creator"]):
+            raise ValueError("Source or credit mismatch")
+        verified.append(media(v))
+    return verified
+
+def speak(line):
+    import websocket
+    ws=websocket.create_connection("wss://api.openai.com/v1/realtime?model=gpt-realtime-2.1-mini",
+        header=["Authorization: Bearer "+os.environ["OPENAI_API_KEY"]],timeout=45)
+    try:
+        ws.send(json.dumps({"type":"conversation.item.create","item":{"type":"message","role":"user",
+            "content":[{"type":"input_text","text":line}]}}))
+        ws.send(json.dumps({"type":"response.create","response":{"output_modalities":["audio"],
+            "audio":{"output":{"voice":"marin","format":{"type":"audio/pcm","rate":24000}}},
+            "instructions":"Read the user text exactly once as written, in a clear, measured English documentary voice. No introductions or additions."}}))
+        pcm=bytearray()
+        while True:
+            e=json.loads(ws.recv())
+            if e["type"]=="error": raise ValueError("Realtime error: "+str(e["error"].get("code")))
+            if e["type"]=="response.output_audio.delta": pcm.extend(base64.b64decode(e["delta"]))
+            if e["type"]=="response.done":
+                if e["response"]["status"]!="completed" or not 48000<len(pcm)<720000: raise ValueError("Check narration")
+                return pcm
+    finally: ws.close()
+
+def ff(*args):
+    subprocess.run(["ffmpeg","-nostdin","-v","error","-xerror","-y",*args],check=True)
+
+def render(plan):
+    files=validate(plan)
+    credits=["Mars Climate Orbiter | The missing conversion","AI-generated narration. Illustrative stock footage, not mission footage.",SOURCE,"Footage via Pexels https://www.pexels.com/",LICENSE]
+    audit=[]
+    for i,(c,f) in enumerate(zip(plan,files)):
+        with urlopen(f["link"],timeout=60) as r:
+            data=r.read(80000001)
+        if not 0<len(data)<=80000000: raise ValueError("Clip exceeds size limit")
+        Path(str(i)+".mp4").write_bytes(data)
+        credits.append(c["creator"]+" — "+c["url"])
+        audit.append(dict(id=c["id"],file_id=f["id"],sha256=hashlib.sha256(data).hexdigest(),
+            creator=c["creator"],source=c["url"],license=LICENSE,line=c["line"],approved_id=c["approved_id"],
+            reviewer=os.environ["GITHUB_ACTOR"],run=os.environ["GITHUB_RUN_ID"],checked=datetime.datetime.now(datetime.timezone.utc).isoformat()))
+    for i,c in enumerate(plan):
+        pcm=speak(c["line"])
+        with wave.open("audio.wav","wb") as w:
+            w.setparams((1,2,24000,0,"NONE","")); w.writeframes(pcm)
+        seconds=len(pcm)/48000
+        captions=textwrap.wrap(c["line"],23)
+        filters=["scale=720:1280:force_original_aspect_ratio=increase","crop=720:1280","fps=30",
+            "drawtext=text='ONE BOLT LATER   /   AI NARRATION':fontsize=23:x=50:y=110:fontcolor=yellow:box=1:boxcolor=black@0.8:boxborderw=9"]
+        for j,s in enumerate(captions):
+            Path(f"cap{j}.txt").write_text(s,encoding="utf8")
+            filters.append(f"drawtext=textfile=cap{j}.txt:fontsize=39:fontcolor=white:x=(w-text_w)/2-24:y=910:box=1:boxcolor=black@0.8:boxborderw=12:enable='between(t,{seconds*j/len(captions)},{seconds*(j+1)/len(captions)})'")
+        ff("-stream_loop","-1","-i",f"{i}.mp4","-i","audio.wav","-map","0:v:0","-map","1:a:0","-vf",",".join(filters),"-t",str(seconds),"-c:v","libx264","-preset","veryfast","-pix_fmt","yuv420p","-c:a","pcm_s16le",f"part{i}.mkv")
+    Path("parts.txt").write_text("".join(f"file part{i}.mkv\n" for i in range(4)))
+    video=str(OUT/"preview.mp4")
+    ff("-f","concat","-i","parts.txt","-c:v","copy","-c:a","aac",video)
+    ff("-i",video,"-f","null","-")
+    (OUT/"credits.txt").write_text("\n".join(credits),encoding="utf8")
+    (OUT/"rights.json").write_text(json.dumps(audit,indent=2))
+
+if __name__=="__main__":
+    OUT.mkdir(exist_ok=True)
+    for k in ("PEXELS_API_KEY","OPENAI_API_KEY"):
+        if not os.getenv(k): sys.exit("Missing "+k)
+    raw=os.getenv("PLAN","").strip()
+    if raw: render(json.loads(raw))
+    else: draft()
