@@ -191,7 +191,7 @@ def render(plan):
         seconds=len(pcm)/48000
         captions=textwrap.wrap(c["line"],23)
         filters=["scale=720:1280:force_original_aspect_ratio=increase","crop=720:1280","fps=30",
-            "drawtext=text='ONE BOLT LATER   /   AI NARRATION':fontsize=23:x=50:y=110:fontcolor=yellow:box=1:boxcolor=black@0.8:boxborderw=9"]
+            "drawtext=text='ONE BOLT LATER':fontsize=23:x=50:y=110:fontcolor=yellow:box=1:boxcolor=black@0.8:boxborderw=9"]
         for j,s in enumerate(captions):
             Path(f"cap{j}.txt").write_text(s,encoding="utf8")
             filters.append(f"drawtext=textfile=cap{j}.txt:fontsize=39:fontcolor=white:x=(w-text_w)/2-24:y=910:box=1:boxcolor=black@0.8:boxborderw=12:enable='between(t,{seconds*j/len(captions)},{seconds*(j+1)/len(captions)})'")
