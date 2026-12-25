@@ -1,0 +1,45 @@
+name: Schedule independently reviewed Shorts
+on:
+  push:
+    branches: [main]
+    paths: ['episodes/daily/queue/*.json']
+permissions:
+  contents: read
+jobs:
+  publish:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - name: Identify exactly one new manifest
+        id: manifest
+        run: |
+          set -euo pipefail
+          mapfile -t files < <(git diff HEAD^ HEAD --name-only --diff-filter=A -- 'episodes/daily/queue/*.json')
+          test "${#files[@]}" -eq 1
+          [[ "${files[0]}" =~ ^episodes/daily/queue/[0-9]{4}-[0-9]{2}-[0-9]{2}-(0800|1200|2100)\.json$ ]]
+          echo "path=${files[0]}" >> "$GITHUB_OUTPUT"
+      - name: Install video tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-liberation
+      - name: Render and validate reviewed video
+        env:
+          MANIFEST: ${{ steps.manifest.outputs.path }}
+        run: python3 episodes/daily/pipeline.py "$MANIFEST" --out "$RUNNER_TEMP/preview.mp4"
+      - name: Schedule reviewed video on YouTube
+        env:
+          MANIFEST: ${{ steps.manifest.outputs.path }}
+          YOUTUBE_OAUTH: ${{ secrets.YOUTUBE_OAUTH }}
+        run: |
+          python3 episodes/daily/schedule_existing.py "$MANIFEST" "$RUNNER_TEMP/preview.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: schedule-receipt
+          path: ${{ runner.temp }}/receipt.json
+          if-no-files-found: warn
+          retention-days: 30
