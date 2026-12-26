@@ -1,0 +1,41 @@
+name: Documentary preproduction (no publishing)
+on:
+  push:
+    branches: [main]
+    paths: ['episodes/documentaries/preproduction-requests/*.json']
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install local voice and media tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng libsndfile1
+          python -m pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
+          python -m pip install --quiet kokoro==0.9.4 soundfile
+      - name: Prepare chapter voice and source inventory
+        env:
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+        run: |
+          set -euo pipefail
+          mapfile -t requests < <(git diff HEAD^ HEAD --name-only --diff-filter=A -- 'episodes/documentaries/preproduction-requests/*.json')
+          test "${#requests[@]}" -eq 1
+          python episodes/documentaries/preproduction.py "${requests[0]}" "$RUNNER_TEMP/documentary-preproduction"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: documentary-preproduction
+          path: ${{ runner.temp }}/documentary-preproduction/
+          if-no-files-found: warn
+          retention-days: 7
