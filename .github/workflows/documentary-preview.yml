@@ -28,8 +28,8 @@ jobs:
       - name: Install local-only render and ASR tools
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y ffmpeg fonts-liberation
-          python -m pip install faster-whisper==1.1.1 requests
+          sudo apt-get install -y ffmpeg fonts-liberation fonts-dejavu-core
+          python -m pip install faster-whisper==1.1.1 requests pillow
       - name: Produce actual draft and chapter review measurements
         env:
           MANIFEST: ${{ steps.request.outputs.path }}
@@ -38,6 +38,14 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/documentary-work"
           python episodes/documentaries/documentary.py "$MANIFEST" --preview --qc --out "$RUNNER_TEMP/documentary-preview.mp4" --work "$RUNNER_TEMP/documentary-work"
+          mkdir -p "$RUNNER_TEMP/review-pack"
+          python episodes/compliance/audit.py --manifest "$MANIFEST" --out "$RUNNER_TEMP/review-pack/editorial-report.json"
+          python episodes/compliance/review_pack.py --manifest "$MANIFEST" --video "$RUNNER_TEMP/documentary-preview.mp4" --out "$RUNNER_TEMP/review-pack" --qc-dir "$RUNNER_TEMP/documentary-work"
+          for qc in "$RUNNER_TEMP/documentary-work"/chapter-*-qc.json; do
+            draft="${qc%-qc.json}.json"
+            python episodes/compliance/caption_repair.py --manifest "$draft" --qc "$qc" --out "$RUNNER_TEMP/review-pack/$(basename "$qc" -qc.json)-timing-repair.json"
+          done
+          cp "$RUNNER_TEMP/documentary-work/"*-qc.json "$RUNNER_TEMP/review-pack/"
       - uses: actions/upload-artifact@v4
         with:
           name: documentary-unapproved-preview
@@ -45,5 +53,11 @@ jobs:
             ${{ runner.temp }}/documentary-preview.mp4
             ${{ runner.temp }}/documentary-work/*-qc.json
             ${{ runner.temp }}/documentary-work/chapter-*.mp4
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compact-editorial-review
+          path: ${{ runner.temp }}/review-pack/
           if-no-files-found: error
           retention-days: 7
