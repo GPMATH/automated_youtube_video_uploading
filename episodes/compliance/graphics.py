@@ -26,6 +26,7 @@ def validate_graphics(items,total,description):
         prior_end=b
         kind=g["kind"]
         if kind not in KINDS: raise ValueError("Unsupported graphic kind")
+        if g.get("anchor","right") not in ("left","right"):raise ValueError("Graphic anchor")
         safe_text(g["heading"],44)
         lines=g["lines"]
         if not isinstance(lines,list) or not 1<=len(lines)<=3: raise ValueError("Graphic labels")
@@ -67,11 +68,13 @@ def render_events(items,width,height,style="field_notes"):
     fg,accent=PALETTES.get(style,PALETTES["field_notes"])
     tall=height>width
     w=width-96 if tall else 720
-    left=48 if tall or style not in ("contrast","investigation") else width-w-48
     top=52 if tall else 40
     out=""
     for g in items:
         a,b=g["start"],g["end"];kind=g["kind"];lines=g["lines"]
+        # NOAA and similar footage often carries an upper-left logo. Default to
+        # the right in landscape; reviewer can choose left if that is safer.
+        left=48 if tall or g.get("anchor","right")=="left" else width-w-48
         heading=g["heading"];h={"context":108+len(lines)*31,"comparison":205,"mechanism":94+len(lines)*43,"callout":108+len(lines)*31}[kind]
         out+=rect(a,b,left,top,w,h,"101C28","17")
         out+=rect(a,b,left,top,5,h,accent)
