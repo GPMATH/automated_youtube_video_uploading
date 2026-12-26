@@ -81,7 +81,9 @@ def main():
     else:
         from faster_whisper import WhisperModel
         model=WhisperModel("small.en",device="cpu",compute_type="int8",cpu_threads=4)
-        segs,_=model.transcribe(str(a.video),beam_size=5,word_timestamps=True,vad_filter=False)
+        import numpy as np
+        pcm=subprocess.check_output(["ffmpeg","-v","error","-i",str(a.video),"-vn","-ac","1","-ar","16000","-f","f32le","-"])
+        segs,_=model.transcribe(np.frombuffer(pcm,dtype="<f4"),beam_size=5,word_timestamps=True,vad_filter=False)
         segments=[{"text":s.text,"start":s.start,"end":s.end,"avg_logprob":s.avg_logprob,
                    "words":[{"word":w.word,"start":w.start,"end":w.end,"probability":w.probability} for w in s.words]} for s in segs]
     r=evaluate(ep,a.video,segments);a.out.write_text(json.dumps(r,indent=2,ensure_ascii=False)+"\n")
