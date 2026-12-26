@@ -1,6 +1,6 @@
 # One Bolt Later editorial and monetization experiment
 
-Updated 2026-12-26. This is our production policy, not a guarantee of monetization.
+Updated 2026-12-27. This is our production policy, not a guarantee of monetization.
 
 ## Release requirements
 - Original viewpoint or explanation for every episode. A real clip, captions and generated voice alone are insufficient evidence of meaningful transformation.
@@ -19,6 +19,13 @@ Updated 2026-12-26. This is our production policy, not a guarantee of monetizati
 - Run stdlib Python preflight, shared batch narration/media preparation, FFmpeg and Whisper QC, automatic caption-repair proposals, compact exact-preview contact sheets, and automatic read-only YouTube channel health checks in Actions. Use reviewers on evidence and specific issues, not giant raw manifests or redundant tool checks. Keep AI judgment for research, creative edit choices and independent sign-off. No paid API charges or new subscriptions. 
 - For recurring compliance, inspect the actual channel mix and audit a rotating sample of recent uploads and flagged items, plus the official policies; recommend distinct next subjects and formats. Creator-owned experiments/diagrams/voice where practical are valuable. No automated fake human comments, engagement or claims. Do not delete/reupload existing material without explicit permission.
 - Quality over volume: new internal safeguards reduce repetitive output risk but cannot ensure monetization approval; eligibility and reviews remain at YouTube's discretion.
+
+## Release reliability and recovery (effective Dec 27)
+- Fill the earliest unoccupied authorized future slot first; target six distinct Shorts with YouTube-confirmed future schedule receipts (approximately 48 hours). The buffer is future scheduled inventory, not permission to upload more than three per day. Keep a separate ranked pool of at least two unassigned, source-cleared, rendered replacement candidates when feasible; a draft or preflight result is never final approval.
+- For a fixable REDO, correct the specific issue and independently re-review the new exact preview, up to two repair attempts. For a hard HOLD (rights, factual uncertainty or missing required review evidence), switch to the next eligible candidate instead of looping. If no candidate passes both gates, record the blocker, owner and next action before the slot; do not make a late or duplicate upload.
+- When assigning a reserve candidate to a new date/slot, regenerate its manifest digest, check live inventory and all rights, and obtain distinct technical and editorial approval bound to the exact final manifest/preview; earlier approvals are not portable. Never reschedule an existing uploaded video to fill a gap without owner authorization.
+- Operations checks at 06:00, 10:00, 17:00, 19:00 and 23:00 Europe/Vilnius: prioritize the next two-hour deadline (including documentaries), inspect receipts and real YouTube status, recover safe pre-upload steps or select a replacement. Report unresolved critical gaps promptly with concrete evidence; confirm the next scheduled/public video by ID. Stop quietly when healthy; use compact reports and avoid redundant model calls or paid services.
+- A healthy workflow means all authorized slots have verified on-time receipts and both approvals, six future Shorts are scheduled or a shortfall is explicitly tracked, and no open upload ambiguity, duplicate, or missed slot is hidden. Monitor recovery over the next nine regular public Shorts; do not declare a healthy pipeline solely from passing tests.
 
 ## First 30 days
 - One channel, no paid promotion, no new editor subscription. Aim for up to three independently reviewed Shorts daily; only publish when each passes both review gates. Reassess after one week.
