@@ -49,9 +49,11 @@ def main():
     import tempfile
     with tempfile.TemporaryDirectory() as td:
         temp=Path(td)
-        expr="+".join(f"eq(n\\,{i})" for i,_ in points)
+        terms=[f"eq(n\\,{i})" for i,_ in points]
+        while len(terms)>1:terms=["("+terms[j]+"+"+terms[j+1]+")" if j+1<len(terms) else terms[j] for j in range(0,len(terms),2)]
+        expr=terms[0]
         width=480 if landscape else 300
-        subprocess.run(["ffmpeg","-v","error","-y","-i",str(p.video),"-an","-vf",f"select={expr},scale={width}:-1","-vsync","vfr","-start_number","0","-q:v","3",str(temp/"%05d.jpg")],check=True)
+        subprocess.run(["ffmpeg","-v","error","-y","-reinit_filter","0","-i",str(p.video),"-an","-vf",f"select={expr},setpts=N/30/TB,scale={width}:-1","-vsync","0","-start_number","0","-q:v","3",str(temp/"%05d.jpg")],check=True)
         images=sorted(temp.glob("*.jpg"))
         if len(images)!=len(points):raise ValueError(f"Expected {len(points)} exact frames, got {len(images)}")
         font=ImageFont.truetype("DejaVuSans.ttf",15)
