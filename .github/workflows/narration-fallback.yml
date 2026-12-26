@@ -37,7 +37,13 @@ jobs:
           if [ "${#requests[@]}" -gt 1 ]; then echo "Exactly one new request per commit"; exit 1; fi
           if [ "${#requests[@]}" -eq 1 ]; then
             [[ "${requests[0]}" =~ ^episodes/daily/narration-requests/[A-Za-z0-9_-]+\.txt$ ]]
-            python episodes/daily/narration_fallback.py --input "${requests[0]}" --out "$RUNNER_TEMP/narration"
+            voice=af_heart
+            case "${requests[0]}" in
+              *--am_michael.txt) voice=am_michael ;;
+              *--af_bella.txt) voice=af_bella ;;
+              *--af_heart.txt) voice=af_heart ;;
+            esac
+            python episodes/daily/narration_fallback.py --voice "$voice" --input "${requests[0]}" --out "$RUNNER_TEMP/narration"
           else
             python episodes/daily/narration_fallback.py --smoke --out "$RUNNER_TEMP/narration"
           fi
