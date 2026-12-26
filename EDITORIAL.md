@@ -1,6 +1,6 @@
 # One Bolt Later editorial and monetization experiment
 
-Updated 2026-12-25. This is our production policy, not a guarantee of monetization.
+Updated 2026-12-26. This is our production policy, not a guarantee of monetization.
 
 ## Release requirements
 - Original viewpoint or explanation for every episode. A real clip, captions and generated voice alone are insufficient evidence of meaningful transformation.
@@ -11,8 +11,17 @@ Updated 2026-12-25. This is our production policy, not a guarantee of monetizati
 - Keep source URLs, licenses, draft scripts, narration production notes, edit decisions, and final exports together. Record approval and actual YouTube ID once published. The owner authorizes automatic scheduled public releases from the daily Shorts queue and, as authorized 2026-12-26, the separate documentaries queue (one long-form release every two days at 19:00 Europe/Vilnius starting Dec 28). The one-time documentary launch on Dec 26 may publish immediately after approval before the first regular slot. Each requires independent quality-manager approval of the actual preview and documented rights. Other test workflows remain private.
 - Recheck current policy before expanding volume: https://support.google.com/youtube/answer/1311392 and https://support.google.com/youtube/answer/12504220
 
+## Editorial compliance officer and budget-friendly production (effective Dec 27)
+- Produce at most two new Shorts per day during the quality pilot, at 12:00 and 21:00 Europe/Vilnius; never cancel or change already scheduled/public videos, and count any earlier already scheduled video towards the two-release target. Hold unapproved slots, do not compensate with extra uploads. Keep documentaries every two days at 19:00.
+- Separate roles: producer (research and story); technical quality reviewer (actual preview, sound, captions, decode); independent editorial compliance officer (claims, rights, meaningful transformation, channel-level originality and narration/style variation); operations (receipt/incident recovery). All new date IDs Dec 27 onward require the independent compliance approval sidecar and technical review bound to the exact preview. See episodes/compliance/README.md. No legal or YPP guarantee.
+- Original research and commentary must add genuine educational substance. Diverse structures: mystery, hypothesis/measurement, evidence-led investigation, mechanism, myth versus reality, comparison, chronology, or design trade-off. Avoid formulaic repeated opening lines, outcomes and footage. Use established approved narrator(s) with distinctive natural delivery; variation in substance and performance matters more than random voice swaps.
+- Plan useful original diagrams and callouts with sourced actual measurements and locations; preserve logos/credits and avoid invented footage. Internal pacing targets are up to 5s Shorts and 8s documentaries per meaningful shot, two explanatory graphics per Short and six per documentary, at least two graphic kinds. These are internal editing criteria, not YouTube rules; reasoned longer scene exceptions need specific evidence. No arbitrary splitting or decorative effects as substitutes for originality. 
+- Run stdlib Python preflight, shared batch narration/media preparation, FFmpeg and Whisper QC, automatic caption-repair proposals, compact exact-preview contact sheets, and automatic read-only YouTube channel health checks in Actions. Use reviewers on evidence and specific issues, not giant raw manifests or redundant tool checks. Keep AI judgment for research, creative edit choices and independent sign-off. No paid API charges or new subscriptions. 
+- For recurring compliance, inspect the actual channel mix and audit a rotating sample of recent uploads and flagged items, plus the official policies; recommend distinct next subjects and formats. Creator-owned experiments/diagrams/voice where practical are valuable. No automated fake human comments, engagement or claims. Do not delete/reupload existing material without explicit permission.
+- Quality over volume: new internal safeguards reduce repetitive output risk but cannot ensure monetization approval; eligibility and reviews remain at YouTube's discretion.
+
 ## First 30 days
-- One channel, no paid promotion, no new editor subscription. Aim for 3-5 reviewed Shorts per week; only publish when each passes the release review.
+- One channel, no paid promotion, no new editor subscription. Aim for at most two independently reviewed Shorts daily during the pilot; only publish when each passes both review gates. Reassess after one week.
 - Use three materially distinct formats: real experiments explained with original calculations, documentary analysis covering unexpected animal behavior, and original desk demonstrations or engineering investigations.
 - Prepare one original 4–8 minute documentary every two days under the separate documentaries workflow; target 4–6 minutes, with original analysis and new verified footage. Where possible include creator-owned footage and voice. See episodes/documentaries/README.md. Shorts watch time in the Shorts Feed does not count toward the long-form watch-hour threshold.
 - Keep both formats about surprising real-world science and engineering. Use Shorts to invite viewers to the relevant long-form explainer.
