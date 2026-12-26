@@ -1,0 +1,26 @@
+name: Editorial pipeline tests (no publishing)
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'episodes/compliance/*.py'
+      - 'episodes/daily/*.py'
+      - 'episodes/documentaries/*.py'
+      - '.github/workflows/compliance-tests.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Run deterministic gate and rendering-schema tests
+        run: |
+          python3 -m compileall -q episodes/compliance episodes/daily episodes/documentaries
+          python3 episodes/compliance/test_audit.py
+          python3 episodes/compliance/test_graphics.py
+          python3 episodes/documentaries/test_documentary.py
