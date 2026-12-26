@@ -22,7 +22,7 @@ Add to the parent manifest (Short or documentary):
     "topic": "Specific scientific subject",
     "hook_style": "prediction challenge",
     "structure": "hypothesis, measurement, conclusion",
-    "visual_style": "annotated comparison",
+    "visual_style": "data_story",
     "narrator_id": "identified authorized preset",
     "delivery": "curious, restrained, deliberate emphasis",
     "thesis": "Specific original educational interpretation or creative contribution",
@@ -42,7 +42,7 @@ Add `graphics` to each Short manifest or each documentary chapter, local shot-re
 ]}
 ```
 
-Kinds: `context`, `comparison` (2 nonnegative finite values, 2 labels and unit), `mechanism` (2–3 short stage labels), `callout` (optional normalized `point:[x,y]` pointing to an actual feature). Each requires heading, 1–3 labels, evidence URL and ≥1 second. Require ≥2 distinct explanatory moments in Shorts / ≥6 across documentary chapters, each with ≥2 kinds. Relabeling the same graphic and adding mere captions/credits/promotions don't count. The renderer must actually show graphics and the independent reviewer must verify content and placement on the approved preview.
+Kinds: `context`, `comparison` (2 nonnegative finite values, 2 labels and unit), `mechanism` (2–3 short stage labels), `callout` (normalized `point:[x,y]` pointing to an actual feature; actual renderer requires .03–.97 x and .26–.68 y). Each requires heading, 1–3 labels, evidence URL and ≥1.5 seconds; use up to 15 seconds and nonoverlapping timelines. Require ≥2 distinct explanatory moments in Shorts / ≥6 across documentary chapters, each with ≥2 kinds. Relabeling the same graphic and adding mere captions/credits/promotions don't count. The renderer must actually show graphics and the independent reviewer must verify content and placement on the approved preview.
 
 Default uninterrupted source shot cap: 5 seconds (Shorts), 8 seconds (documentary). Continuous same-SHA adjacent source-time intervals are treated as one shot unless the framing genuinely changes or an explanatory graphic changes at the boundary, including across chapters. A useful longer individual take may be exceptionable only if the graphic materially changes *within* it. No arbitrary splitting, cosmetic transformations, unnecessary zoom/cropping or disguising source credits.
 
@@ -83,3 +83,14 @@ Use a reviewer distinct from producer and independent technical quality reviewer
 ## Inventory methods and limits
 
 Compare up to 30 recent approved queue entries (both formats; includes queued future episodes); exclude only the same episode ID. Read and verify documentary chapter hashes, and approved manifest digests. Detect exact normalized title or script and high script-trigram similarity, warn on similar title/hook text and recurring rhetorical patterns, compare declared style fields against recent same-format episodes. Quantify exact source SHA and source-time interval overlap (individual and aggregate; 80% internal hold on cross-episode overlap, reviewable exception for substantive expansion, 35% warning; these are not platform rules). Warn on source concentration and limited research sources. These deterministic checks cannot detect a re-encoded duplicate source, paraphrase with low lexical similarity, copied facts, untrue licenses, audio quality or actual graphic usefulness. Independent technical and editorial reviews remain necessary. Use the compact report to direct retrieval/inspection to flagged material rather than consuming model tokens on repetitive file transfers.
+
+
+## Python production and review shortcuts
+
+- `episodes/compliance/graphics.py` actually renders panels, proportional comparison bars, mechanism steps and callout brackets using FFmpeg ASS. Supported visual_style palettes: field_notes, investigation, data_story, contrast, mechanism, cinematic. Choose content-relevant layouts; avoid covering source logos, relevant subjects or captions. The graphic labels are original factual explanations, not generated scenery.
+- Batch fallback preparation: push **one** JSON request under `episodes/daily/preproduction-requests/` or `episodes/documentaries/preproduction-requests/`; shape follows documentary preproduction request: `{voice:"am_michael",sources:[{url,page,credit,rights_evidence}],chapters:[{chapter_title,lines:[...],voice:"af_bella",speed:1.0}]}`. Each source is fetched/hash-probed once and each chapter receives actual narration+draft timings and a receipt. No upload. Use only authorized narrator presets and rights-checked source URLs. Sound remains preferred where reliably available; do not bypass blocks.
+- The Shorts objective QC and documentary preview workflows now generate a separate **compact-editorial-review** artifact (editorial-report.json, review-summary.json, timeline and graphic contact sheets, exact ASR reports, optional timing-repair suggestions). Download this compact evidence first, not voice base64 or hundreds of individual frames. Inspect all relevant contact sheets and evidence; fetch full MP4 when needed or if direct playback is possible. Technical hashes and frame sampling are automated, review remains actual human/agent judgment. Do not claim direct playback when unavailable.
+- `caption_repair.py` proposes timing-only fixes when ASR is otherwise passing but cue timing is not. Apply proposal to a fresh draft, rehash exact chapter files/manifest, rerender and rerun QC; no automatic clearance. Never change spoken content from ASR alone.
+- Release workflows for new IDs require distinct technical and editorial approval, exact preview artifact run ID and file SHA, no credentialed upload before verification. Shorts use `objective-qc-unapproved`, documentaries use `documentary-unapproved-preview` from approved run. Never edit/retry an uncertain publishing queue.
+- `channel-health.yml` runs read-only twice daily and submits **channel-health** JSON artifact. It verifies actual channel visibility/schedules and reports anomalies; no paid AI calls, upload, deletion or engagement. Operations manager should consume the report (and existing release logs/artifacts only where needed), not redo every API check.
+- Internal target starting Dec 27: up to two Shorts (12:00/21:00; count previously scheduled releases), documentaries unchanged at every other day 19:00. If quality is insufficient, skip. Weekly channel compliance reviewer should use a small rotating sample and flagged reports; separate per-release compliance reviewer remains mandatory (batch across candidates where possible).
