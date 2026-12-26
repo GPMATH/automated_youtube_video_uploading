@@ -46,6 +46,7 @@ def chapter_validate(c,description):
         if s.get("mode","wide")!="wide": fail("Landscape uses aspect-preserving framing; no cropping credits")
         total+=s["duration"]
     if not 20<=total<=58: fail("Chapter length: 20–58 seconds")
+    daily.editorial_graphics.validate_graphics(c.get("graphics",[]),total,description)
     end=0.
     for cue in c["captions"]:
         a,b=daily.number(cue["start"]),daily.number(cue["end"])
@@ -113,7 +114,7 @@ def validate_review(m,loaded,total):
 def ass_header():
     s=daily.ASS_HEADER.replace("PlayResX: 720","PlayResX: 1920").replace("PlayResY: 1280","PlayResY: 1080")
     return s.replace("Style: Credit,Liberation Sans,22","Style: Credit,Liberation Sans,30")
-def render_chapter(c,t,voice,out,cache):
+def render_chapter(c,t,voice,out,cache,style="field_notes"):
     import tempfile
     out=out.resolve();old=Path.cwd()
     with tempfile.TemporaryDirectory(prefix="obl-doc-") as tmp:
@@ -125,15 +126,18 @@ def render_chapter(c,t,voice,out,cache):
                 if not p.exists(): daily.fetch(s,p)
                 if sha(p)!=s["sha256"]: fail("Source cache hash")
                 src.append(p)
-            caption=ass_header()
-            for cue in c["captions"]:caption+=daily.event(cue["start"],cue["end"],"Sub",960,925,cue["text"])
+            enhanced=bool(c.get("graphics"))
+            caption=daily.editorial_graphics.add_style(ass_header()) if enhanced else ass_header()
+            for cue in c["captions"]:caption+=daily.event(cue["start"],cue["end"],"Sub",960,925,daily.editorial_graphics.wrap_caption(cue["text"],1920) if enhanced else cue["text"])
+            if enhanced:caption+=daily.editorial_graphics.render_events(c["graphics"],1920,1080,style)
             time=0.;files=[]
             for i,s in enumerate(c["shots"]):
                 n=round((time+s["duration"])*30)-round(time*30);name=f"shot{i:02d}.mp4"
                 daily.ff("-ss",s["start"],"-threads",2,"-i",src[s["source"]],"-an","-vf","scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=30","-frames:v",n,"-c:v","libx264","-preset","ultrafast","-threads",3,"-crf",20,"-pix_fmt","yuv420p",name)
                 if int(daily.probe(name)["streams"][0].get("nb_frames",0))!=n: fail("Source shot too short")
                 files.append(f"file '{name}'")
-                caption+=daily.event(time,time+s["duration"],"Credit",960,1010,c["sources"][s["source"]]["credit"])
+                credit=c["sources"][s["source"]]["credit"]
+                caption+=daily.event(time,time+s["duration"],"Credit",960,1010,daily.editorial_graphics.wrap_credit(credit,1920) if enhanced else credit)
                 time+=s["duration"]
             Path("shots.txt").write_text("\n".join(files));Path("captions.ass").write_text(caption,encoding="utf-8")
             Path("voice.ogg").write_bytes(voice)
@@ -150,7 +154,7 @@ def render(m,loaded,total,out,work,qc=False):
     parts=[]
     for i,(c,t,voice) in enumerate(loaded,1):
         part=work/f"chapter-{i:02d}.mp4"
-        render_chapter(c,t,voice,part,cache);parts.append(part)
+        render_chapter(c,t,voice,part,cache,m.get("editorial",{}).get("visual_style","field_notes"));parts.append(part)
         if qc:
             draft=work/f"chapter-{i:02d}.json";draft.write_text(json.dumps(c,ensure_ascii=False),encoding="utf-8")
             subprocess.run([sys.executable,str(ROOT/"episodes/daily/audio_qc.py"),str(draft),str(part),"--out",str(work/f"chapter-{i:02d}-qc.json")],check=True)
