@@ -20,8 +20,8 @@ jobs:
       - name: Install local-only ASR and rendering tools
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y ffmpeg fonts-liberation
-          python -m pip install faster-whisper==1.1.1 requests
+          sudo apt-get install -y ffmpeg fonts-liberation fonts-dejavu-core
+          python -m pip install faster-whisper==1.1.1 requests pillow
       - name: Render and measure draft only
         env:
           HF_HUB_DISABLE_TELEMETRY: '1'
@@ -34,9 +34,20 @@ jobs:
           mkdir -p "$RUNNER_TEMP/qc"
           python episodes/daily/pipeline.py "${files[0]}" --preview --out "$RUNNER_TEMP/qc/preview.mp4"
           python episodes/daily/audio_qc.py "${files[0]}" "$RUNNER_TEMP/qc/preview.mp4" --out "$RUNNER_TEMP/qc/audio-qc.json"
+          mkdir -p "$RUNNER_TEMP/review-pack"
+          python episodes/compliance/audit.py --manifest "${files[0]}" --out "$RUNNER_TEMP/review-pack/editorial-report.json"
+          python episodes/compliance/review_pack.py --manifest "${files[0]}" --video "$RUNNER_TEMP/qc/preview.mp4" --out "$RUNNER_TEMP/review-pack" --qc-dir "$RUNNER_TEMP/qc"
+          python episodes/compliance/caption_repair.py --manifest "${files[0]}" --qc "$RUNNER_TEMP/qc/audio-qc.json" --out "$RUNNER_TEMP/review-pack/timing-repair.json"
+          cp "$RUNNER_TEMP/qc/audio-qc.json" "$RUNNER_TEMP/review-pack/"
       - uses: actions/upload-artifact@v4
         with:
           name: objective-qc-unapproved
           path: ${{ runner.temp }}/qc/
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compact-editorial-review
+          path: ${{ runner.temp }}/review-pack/
           if-no-files-found: error
           retention-days: 7
