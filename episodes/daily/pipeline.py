@@ -72,6 +72,8 @@ def validate(ep, require_review=True):
     eid=ep["id"]
     if not ID.fullmatch(eid): raise ValueError("Invalid episode ID")
     dt=datetime.strptime(eid,"%Y-%m-%d-%H%M").replace(tzinfo=TZ)
+    if ep.get("release_mode","scheduled") not in ("scheduled","catchup"): raise ValueError("Invalid release mode")
+    if ep.get("release_mode")=="catchup" and eid not in {"2026-12-26-0800","2026-12-26-1200"}: raise ValueError("Catch-up not authorized for slot")
     if ep["topic"] not in TOPICS: raise ValueError("Invalid topic")
     title=clean(ep["title"],100)
     desc=clean(ep["description"],4500)
@@ -186,7 +188,11 @@ def render(ep, out, *, approved=True, media_dir=None):
 
 def upload(ep, movie):
     dt,_,_=validate(ep)
-    if dt<=datetime.now(TZ): raise ValueError("Missed scheduled slot; do not publish late")
+    catchup=ep.get("release_mode")=="catchup"
+    now=datetime.now(TZ)
+    if catchup:
+        if now.date()!=dt.date() or dt>now: raise ValueError("Catch-up only for today's two missed slots")
+    elif dt<=now: raise ValueError("Missed scheduled slot; do not publish late")
     sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
     from connect_youtube import CHANNEL, ROOT, call, verify
     cfg=json.loads(os.environ["YOUTUBE_OAUTH"])
@@ -210,7 +216,7 @@ def upload(ep, movie):
         if not page: break
     when=dt.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
     metadata={"snippet":{"title":ep["title"],"description":ep["description"]+"\n\n"+tag,"categoryId":"28"},
-              "status":{"privacyStatus":"private","publishAt":when,"selfDeclaredMadeForKids":False}}
+              "status":({"privacyStatus":"public","selfDeclaredMadeForKids":False} if catchup else {"privacyStatus":"private","publishAt":when,"selfDeclaredMadeForKids":False})}
     headers,_=call(ROOT+"upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&notifySubscribers=false",token,json.dumps(metadata).encode())
     location=headers["Location"]
     p=urlsplit(location)
@@ -221,15 +227,16 @@ def upload(ep, movie):
     _,check=call(ROOT+"youtube/v3/videos?"+urlencode({"part":"status,snippet","id":vid}),token)
     item=check["items"][0]
     state=item["status"]
-    if item["snippet"]["channelId"]!=CHANNEL or state["privacyStatus"]!="private" or datetime.fromisoformat(state["publishAt"].replace("Z","+00:00"))!=dt:
+    if item["snippet"]["channelId"]!=CHANNEL or (state["privacyStatus"]!="public" if catchup else (state["privacyStatus"]!="private" or datetime.fromisoformat(state["publishAt"].replace("Z","+00:00"))!=dt)):
         raise ValueError("YouTube returned unexpected visibility or publishAt. Inspect Studio; do not retry.")
-    print("SCHEDULED",ep["id"],when,vid,flush=True)
-    receipt={"episode":ep["id"],"video_id":vid,"publish_at":when,"watch_url":"https://youtube.com/shorts/"+vid,"state":"scheduled"}
+    actual= datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z") if catchup else when
+    print("PUBLIC" if catchup else "SCHEDULED",ep["id"],actual,vid,flush=True)
+    receipt={"episode":ep["id"],"video_id":vid,"publish_at":actual,"watch_url":"https://youtube.com/shorts/"+vid,"state":"public" if catchup else "scheduled"}
     if os.getenv("RUNNER_TEMP"):
         Path(os.environ["RUNNER_TEMP"],"receipt.json").write_text(json.dumps(receipt))
     if os.getenv("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as summary:
-            summary.write(f"### Scheduled {ep['id']}\n{when} — [Watch]({receipt['watch_url']})\n")
+            summary.write(f"### {receipt['state']} {ep['id']}\n{actual} — [Watch]({receipt['watch_url']})\n")
 
 
 def main():
@@ -243,7 +250,7 @@ def main():
     ep=json.loads(args.manifest.read_text())
     if args.preview and args.upload: raise ValueError("No draft uploads")
     if args.upload and args.manifest.stem!=ep["id"]: raise ValueError("Queue filename mismatch")
-    if args.upload and validate(ep)[0]<=datetime.now(TZ): raise ValueError("Missed scheduled slot")
+    if args.upload and ep.get("release_mode")!="catchup" and validate(ep)[0]<=datetime.now(TZ): raise ValueError("Missed scheduled slot")
     result=render(ep,args.out,approved=not args.preview,media_dir=args.media_dir.resolve() if args.media_dir else None)
     if args.upload: upload(ep,result)
 
