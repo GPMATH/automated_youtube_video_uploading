@@ -8,6 +8,7 @@ from urllib.error import HTTPError, URLError
 CHANNEL = "UCFl7kh850ws6CjGeU84ISdw"
 ROOT = "https://www.googleapis.com/"
 SCOPES = [ROOT+"auth/youtube."+s for s in ("readonly", "upload")]
+ANALYTICS_SCOPES = [ROOT+"auth/youtube.readonly", ROOT+"auth/yt-analytics.readonly"]
 
 def call(url, token=None, data=None, mime="application/json", method=None):
     headers = {"Content-Type": mime}
@@ -76,9 +77,12 @@ def setup():
     config = json.loads(Path(path).read_text(encoding="utf-8"))["installed"]
     if config["token_uri"] != "https://oauth2.googleapis.com/token" or config["auth_uri"] != "https://accounts.google.com/o/oauth2/auth":
         raise SystemExit("Use the original Google desktop client JSON.")
-    flow = InstalledAppFlow.from_client_config({"installed":config}, SCOPES, autogenerate_code_verifier=True)
+    analytics_only=os.getenv("ONEBOLT_ANALYTICS_ONLY")=="1"
+    scopes=ANALYTICS_SCOPES if analytics_only else SCOPES
+    secret_name="YOUTUBE_ANALYTICS_OAUTH" if analytics_only else "YOUTUBE_OAUTH"
+    flow = InstalledAppFlow.from_client_config({"installed":config}, scopes, autogenerate_code_verifier=True)
     cred = authorize(flow)
-    if not cred.refresh_token or not set(SCOPES).issubset(cred.granted_scopes or cred.scopes):
+    if not cred.refresh_token or not set(scopes).issubset(cred.granted_scopes or cred.scopes):
         raise SystemExit("Missing permission or refresh token.")
     print("Checking YouTube channel...")
     verify(cred.token)
@@ -86,7 +90,7 @@ def setup():
                              refresh_token=cred.refresh_token), separators=(",",":"))
     import webbrowser
     webbrowser.open("https://github.com/GPMATH/automated_youtube_video_uploading/settings/secrets/actions/new")
-    input("Enter YOUTUBE_OAUTH as the secret name. Press Enter here to copy its value to the clipboard.")
+    input(f"Enter {secret_name} as the secret name (keep the existing upload secret unchanged). Press Enter here to copy its value to the clipboard.")
     subprocess.run(["clip.exe"], input=secret.encode("ascii"), check=True)
     input("Paste into Secret, click Add secret, then press Enter here to clear clipboard.")
     subprocess.run(["clip.exe"], input=b" ", check=True)
