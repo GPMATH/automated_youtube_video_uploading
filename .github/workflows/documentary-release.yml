@@ -1,0 +1,46 @@
+name: Schedule independently reviewed long documentaries
+on:
+  push:
+    branches: [main]
+    paths: ['episodes/documentaries/queue/*.json']
+permissions:
+  contents: read
+jobs:
+  publish:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - name: Identify exactly one new approved documentary
+        id: manifest
+        run: |
+          set -euo pipefail
+          mapfile -t files < <(git diff HEAD^ HEAD --name-only --diff-filter=A -- 'episodes/documentaries/queue/*.json')
+          test "${#files[@]}" -eq 1
+          [[ "${files[0]}" =~ ^episodes/documentaries/queue/[0-9]{4}-[0-9]{2}-[0-9]{2}\.json$ ]]
+          echo "path=${files[0]}" >> "$GITHUB_OUTPUT"
+      - name: Install documentary rendering tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-liberation
+      - name: Rebuild exact independently reviewed edit
+        env:
+          MANIFEST: ${{ steps.manifest.outputs.path }}
+        run: |
+          python episodes/documentaries/documentary.py "$MANIFEST" --out "$RUNNER_TEMP/documentary.mp4" --work "$RUNNER_TEMP/documentary-work"
+      - name: Schedule long video on verified YouTube channel
+        env:
+          MANIFEST: ${{ steps.manifest.outputs.path }}
+          YOUTUBE_OAUTH: ${{ secrets.YOUTUBE_OAUTH }}
+        run: |
+          python episodes/documentaries/documentary.py "$MANIFEST" --upload-existing --out "$RUNNER_TEMP/documentary.mp4" --work "$RUNNER_TEMP/documentary-work"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: documentary-schedule-receipt
+          path: ${{ runner.temp }}/documentary-receipt.json
+          if-no-files-found: warn
+          retention-days: 30
