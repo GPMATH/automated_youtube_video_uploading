@@ -13,7 +13,7 @@ def expected(now):
     for i in range(-4,3):
         d=today+dt.timedelta(days=i)
         if d<dt.date(2026,12,26):continue
-        for slot in ("0800","1200","2100") if d==dt.date(2026,12,26) else ("1200","2100"):
+        for slot in ("0800","1200","2100"):
             yield "daily",f"{d}-{slot}",dt.datetime.combine(d,dt.time(int(slot[:2])),TZ)
         if d==dt.date(2026,12,26):yield "documentaries",str(d),None
         elif (d-dt.date(2026,12,28)).days>=0 and (d-dt.date(2026,12,28)).days%2==0:
