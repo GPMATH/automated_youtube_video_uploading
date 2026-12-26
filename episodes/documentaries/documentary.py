@@ -163,6 +163,7 @@ def render(m,loaded,total,out,work,qc=False):
         evidence={"manifest_sha256":manifest_digest(m),"preview_sha256":sha(out),"duration":duration,"full_decode":True,"final_signal":signal(out),
                   "chapters":[{"file":p.name,"sha256":sha(p)} for p in parts]}
         (work/"final-qc.json").write_text(json.dumps(evidence,indent=2))
+    (work/"render-receipt.json").write_text(json.dumps({"manifest_sha256":manifest_digest(m),"video_sha256":sha(out),"duration":duration}))
     print("Validated documentary preview",duration,sha(out))
 def upload(m,movie,when):
     if when<=datetime.now(TZ): fail("Missed documentary slot, never publish late")
@@ -186,10 +187,10 @@ def upload(m,movie,when):
     at=when.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
     metadata={"snippet":{"title":m["title"],"description":m["description"]+"\n\n"+tag,"categoryId":"28"},
               "status":{"privacyStatus":"private","publishAt":at,"selfDeclaredMadeForKids":False}}
+    if Path(movie).stat().st_size>500*1024**2:fail("Output over conservative 500 MB limit; re-review a smaller render")
     headers,_=call(API+"upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&notifySubscribers=false",token,json.dumps(metadata).encode())
     location=headers["Location"];p=urlsplit(location)
     if p.scheme!="https" or p.hostname not in ("www.googleapis.com","youtube.googleapis.com"):fail("Unexpected upload host")
-    if Path(movie).stat().st_size>500*1024**2:fail("Output over conservative 500 MB limit; re-review a smaller render")
     _,result=call(location,token,Path(movie).read_bytes(),"video/mp4","PUT")
     vid=result["id"]
     print("Video ID",vid,flush=True)
@@ -207,6 +208,8 @@ def main():
     if a.upload_existing:
         if a.manifest.stem!=m["id"]:fail("Queue filename mismatch")
         if not a.out.is_file():fail("Missing validated same-run output")
+        receipt=json.loads((a.work/"render-receipt.json").read_text())
+        if receipt.get("manifest_sha256")!=manifest_digest(m) or receipt.get("video_sha256")!=sha(a.out):fail("Same-run render receipt mismatch")
         upload(m,a.out,when)
     else:
         render(m,loaded,total,a.out,a.work,a.qc)
