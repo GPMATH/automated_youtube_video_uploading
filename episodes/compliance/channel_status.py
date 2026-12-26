@@ -30,6 +30,13 @@ def state(expected_at,now,manifest,items):
         a=dt.datetime.fromisoformat(s["publishAt"].replace("Z","+00:00"))
         return "scheduled" if expected_at==a else "wrong_schedule"
     return "unexpected_visibility"
+def publication_readiness(slots,now):
+    # The next six future Shorts are the rolling two-day publication buffer.
+    future=sorted((x for x in slots if x["format"]=="daily" and x["expected_at"] and dt.datetime.fromisoformat(x["expected_at"])>now),key=lambda x:x["expected_at"])[:6]
+    scheduled=[x["id"] for x in future if x["status"]=="scheduled"]
+    buffer={"target":6,"confirmed_scheduled":len(scheduled),"scheduled_ids":scheduled,"gaps":[x["id"] for x in future if x["status"]!="scheduled"]}
+    risks=[{"id":x["id"],"format":x["format"],"expected_at":x["expected_at"],"status":x["status"]} for x in slots if x["expected_at"] and now<dt.datetime.fromisoformat(x["expected_at"])<=now+dt.timedelta(hours=4) and x["status"]!="scheduled"]
+    return buffer,risks
 def main():
     from connect_youtube import CHANNEL, ROOT as API,call,verify
     now=dt.datetime.now(TZ);cfg=json.loads(os.environ["YOUTUBE_OAUTH"])
@@ -59,10 +66,13 @@ def main():
         item={"format":kind,"id":eid,"expected_at":at.isoformat() if at else None,"queue_file":manifest,"status":status,"videos":[{"id":v["id"],"privacy":v["status"].get("privacyStatus"),"publishAt":v["status"].get("publishAt"),"api_publishedAt":v["snippet"].get("publishedAt"),"title":v["snippet"].get("title"),"views":v.get("statistics",{}).get("viewCount"),"duration":v.get("contentDetails",{}).get("duration")} for v in items]}
         report["slots"].append(item)
         if status in {"duplicate_tag","missing_video","not_public_after_slot","wrong_schedule","unexpected_visibility"} or (status=="no_queue" and at and at+dt.timedelta(minutes=30)<now and at.date()>=now.date()-dt.timedelta(days=1)):report["anomalies"].append(item)
+    report["shorts_buffer"],report["pre_deadline_risks"]=publication_readiness(report["slots"],now)
     out=Path(os.environ.get("RUNNER_TEMP","."))/"channel-status.json";out.write_text(json.dumps(report,indent=2))
     print("READ-ONLY CHECK:", len(report["slots"]),"slots;",len(report["anomalies"]),"anomalies")
     if os.getenv("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f:
             f.write(f"### Read-only channel audit: {len(report['anomalies'])} anomalies\n")
+            f.write(f"Future Shorts buffer: {report['shorts_buffer']['confirmed_scheduled']}/6 scheduled\n")
+            for x in report["pre_deadline_risks"]:f.write(f"- Upcoming risk: {x['id']}: {x['status']}\n")
             for x in report["anomalies"]:f.write(f"- {x['id']}: {x['status']}\n")
 if __name__=="__main__":main()
