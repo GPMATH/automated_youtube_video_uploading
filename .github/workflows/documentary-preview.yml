@@ -1,0 +1,49 @@
+name: Documentary preview and measured review (no publishing)
+on:
+  push:
+    branches: [main]
+    paths: ['episodes/documentaries/review-requests/*.json']
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Identify exactly one new review request
+        id: request
+        run: |
+          set -euo pipefail
+          mapfile -t files < <(git diff HEAD^ HEAD --name-only --diff-filter=A -- 'episodes/documentaries/review-requests/*.json')
+          test "${#files[@]}" -eq 1
+          [[ "${files[0]}" =~ ^episodes/documentaries/review-requests/[A-Za-z0-9_-]+\.json$ ]]
+          echo "path=${files[0]}" >> "$GITHUB_OUTPUT"
+      - name: Install local-only render and ASR tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-liberation
+          python -m pip install faster-whisper==1.1.1 requests
+      - name: Produce actual draft and chapter review measurements
+        env:
+          MANIFEST: ${{ steps.request.outputs.path }}
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+        run: |
+          mkdir -p "$RUNNER_TEMP/documentary-work"
+          python episodes/documentaries/documentary.py "$MANIFEST" --preview --qc --out "$RUNNER_TEMP/documentary-preview.mp4" --work "$RUNNER_TEMP/documentary-work"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: documentary-unapproved-preview
+          path: |
+            ${{ runner.temp }}/documentary-preview.mp4
+            ${{ runner.temp }}/documentary-work/*-qc.json
+            ${{ runner.temp }}/documentary-work/chapter-*.mp4
+          if-no-files-found: error
+          retention-days: 7
