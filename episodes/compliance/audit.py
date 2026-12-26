@@ -166,28 +166,30 @@ def validate_graphics(c, unit, total, desc, findings):
         finding(findings,'graphics_schema',unit,'Missing content-specific graphic list.')
         return []
     good = []
+    prev_end=0.0
     for j,g in enumerate(gs):
         k = f'{unit}:{j}'
         if not isinstance(g,dict):
             finding(findings,'graphics_schema',k,'Graphic must be an object.'); continue
         a,b = g.get('start'),g.get('end')
         kind, heading, lines, src = g.get('kind'),g.get('heading'),g.get('lines'),g.get('source_ref')
-        base = num(a) and num(b) and 0 <= a < b <= total+0.01 and b-a >= 1.0 and isinstance(kind,str) and kind in KINDS and text_ok(heading,75) and isinstance(lines,list) and 1<=len(lines)<=3 and all(text_ok(x,100) for x in lines) and url_ok(src) and src in desc
+        base = num(a) and num(b) and 0 <= a < b <= total+0.01 and a>=prev_end-.001 and 1.5<=b-a<=15 and isinstance(kind,str) and kind in KINDS and text_ok(heading,44) and isinstance(lines,list) and 1<=len(lines)<=3 and all(text_ok(x,42) for x in lines) and url_ok(src) and src in desc
         if not base:
-            finding(findings,'graphics_schema',k,'Require valid time (>=1s), type, topic heading, 1–3 short labels and HTTPS source reference included in description.'); continue
+            finding(findings,'graphics_schema',k,'Require nonoverlapping valid time (1.5–15s), type, topic heading, 1–3 short labels and HTTPS source reference included in description.'); continue
         if kind == 'comparison':
             vals = g.get('values')
-            if not (len(lines)==2 and isinstance(vals,list) and len(vals)==2 and all(num(x) and x >=0 for x in vals) and text_ok(g.get('unit'),30)):
+            if not (len(lines)==2 and isinstance(vals,list) and len(vals)==2 and all(num(x) and x >=0 for x in vals) and max(vals)>0 and text_ok(g.get('unit'),15)):
                 finding(findings,'graphics_comparison',k,'Comparison requires two labels, two finite nonnegative quantities and a unit.'); continue
         if kind == 'mechanism' and len(lines) not in (2,3):
             finding(findings,'graphics_mechanism',k,'Mechanism needs 2–3 short process labels.'); continue
-        if 'point' in g:
+        if kind == 'callout' or 'point' in g:
             pt = g['point']
-            if not (kind == 'callout' and isinstance(pt,list) and len(pt)==2 and all(num(x) and 0<=x<=1 for x in pt)):
-                finding(findings,'graphics_callout',k,'Callout point must be normalized [x,y] in 0..1.'); continue
+            if not (kind == 'callout' and isinstance(pt,list) and len(pt)==2 and all(num(x) for x in pt) and .03<=pt[0]<=.97 and .26<=pt[1]<=.68):
+                finding(findings,'graphics_callout',k,'Callout needs normalized [x,y] in the safe picture area.'); continue
         if norm(heading) in ('caption','subtitles','credit','source','like and subscribe','subscribe') or not norm(heading) or not all(norm(x) for x in lines):
             finding(findings,'graphics_meaning',k,'Caption, credit or promotion is not original explanatory graphic evidence.'); continue
         good.append(g)
+        prev_end=b
     return good
 
 
