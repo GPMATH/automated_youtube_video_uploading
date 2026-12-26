@@ -1,4 +1,4 @@
-"""Prepare unreviewed documentary voice and exact source inventory. Never upload."""
+"""Prepare unreviewed batch narration and exact source inventory for Shorts or documentaries. Never upload."""
 import json, sys, hashlib, subprocess
 from pathlib import Path
 from urllib.request import build_opener, Request
@@ -8,7 +8,7 @@ import pipeline as daily
 def main():
     request=Path(sys.argv[1]);out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
     spec=json.loads(request.read_text())
-    assert 5<=len(spec["chapters"])<=12 and 1<=len(spec["sources"])<=14
+    if not 1<=len(spec["chapters"])<=12 or not 1<=len(spec["sources"])<=20:raise ValueError("Invalid batch size")
     inventory=[]
     for i,source in enumerate(spec["sources"]):
         p=out/f"source-{i:02d}.mp4"
@@ -25,6 +25,6 @@ def main():
         (out/"inventory.json").write_text(json.dumps(inventory,indent=2))
     for i,ch in enumerate(spec["chapters"],1):
         p=out/f"chapter-{i:02d}.txt";p.write_text("\n".join(ch["lines"])+"\n")
-        subprocess.run([sys.executable,str(ROOT/"episodes/daily/narration_fallback.py"),"--voice",spec["voice"],"--input",str(p),"--out",str(out/f"chapter-{i:02d}")],check=True)
+        subprocess.run([sys.executable,str(ROOT/"episodes/daily/narration_fallback.py"),"--voice",ch.get("voice",spec["voice"]),"--speed",str(ch.get("speed",1.0)),"--input",str(p),"--out",str(out/f"chapter-{i:02d}")],check=True)
     (out/"request.json").write_text(json.dumps(spec,indent=2))
 if __name__=="__main__":main()
