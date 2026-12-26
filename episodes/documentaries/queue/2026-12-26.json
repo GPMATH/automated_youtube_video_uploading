@@ -1,0 +1,4794 @@
+{
+  "id": "2026-12-26",
+  "producer": "One Bolt Later Documentary Producer",
+  "title": "The Octopus That Waited Four Years",
+  "description": "A deep-sea octopus guarded her eggs for 53 months. A separate study of a warm-spring octopus nursery reveals a very different strategy. Real footage from NOAA expeditions (illustrative, not footage of the record mother or the Davidson Seamount garden unless explicitly identified). AI-generated narration.\n\nResearch: Robison et al., 2014, https://doi.org/10.1371/journal.pone.0103437 ; Barry et al., 2023, https://doi.org/10.1126/sciadv.adg3247 ; https://repository.library.noaa.gov/view/noaa/52346\n\nFootage credits:\nNOAA Ocean Exploration, Seascape Alaska (Nate Kenney, GFOE): https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2306-octopus-nursery/\nNOAA Ocean Exploration, 2023 Shakedown + EXPRESS West Coast Exploration | illustrative footage: https://oceanexplorer.noaa.gov/expedition-feature/okeanos-express-ex2301-features-eight-octopus/\nNOAA Ocean Exploration, Windows to the Deep 2019 | illustrative footage: https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-dailyupdates-july9-media-devoted-mother/\nNo endorsement implied.",
+  "original_contribution": "Contrast two distinct studies of brooding duration and ecological temperature, distinguish observational evidence from inference, explain development and maternal investment, and clearly label footage from separate expeditions.",
+  "narrative_arc": "Cold open with nursery; repeat observations established record; explain cold water development and guarding; reveal warm springs as a distinct strategy; contrast with scientific caveats; resolve how microhabitat changes developmental time.",
+  "chapters": [
+    {
+      "path": "episodes/documentaries/chapters/2026-12-26/01.json",
+      "sha256": "0a4dbb750905128650c9a305b5a5d9b31c6b12f62c058de45fe083b10dcefbe9"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-26/02.json",
+      "sha256": "51179d29929bfa3fe0a183f40ad8e2ea22fbf67483d29b24cbc8b2aac5cabbbc"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-26/03.json",
+      "sha256": "d5dd6416dcfa87721943cc3ef77167090ff79a1724306ded694762d47d0a8fde"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-26/04.json",
+      "sha256": "fcce73aa7bd57e784ee5832b829a8aa6b5d152444a3bbf0cf13df57343db5c09"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-26/05.json",
+      "sha256": "3d2f3e6bc2a5a91e766799ec15375ce744f258c7db7d412037085e8f2866c920"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-26/06.json",
+      "sha256": "89bd0ce5b57ca9de09f68a130aaf86619f2ad2b271937eab310351b8c8c2b05c"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-26/07.json",
+      "sha256": "9c6719be43dadf50372eb008f424afd04ccc1a62509933fba4950934cfc2fcd2"
+    }
+  ],
+  "review": {
+    "reviewer": "independent-documentary-reviewer",
+    "verdict": "APPROVED",
+    "review_mode": "measured",
+    "preview_run_id": 51944198561,
+    "manifest_sha256": "b2d45e2816f6d253b0bfe18108153a88767b513d5bf3f4f0d4ca606ce9e55df4",
+    "preview_sha256": "599b568fd7c44a9c9e3fce29756998406bf20d6ab3d93bfb1aa2fecd46bb2481",
+    "checks": {
+      "facts_and_context": true,
+      "commercial_rights_and_attribution": true,
+      "original_story_and_pacing": true,
+      "caption_and_visual_quality": true,
+      "audio_quality": true,
+      "title_description_and_disclosure": true,
+      "originality_and_inventory": true,
+      "advertiser_safety": true,
+      "chapter_transitions": true,
+      "watched_full_preview": false,
+      "listened_full_audio": false
+    },
+    "issues": [],
+    "visual_evidence": {
+      "preview_sha256": "599b568fd7c44a9c9e3fce29756998406bf20d6ab3d93bfb1aa2fecd46bb2481",
+      "full_decode": true,
+      "all_shots_cues_and_transitions_inspected": true,
+      "frames_inspected": 158,
+      "grid_frames": 145,
+      "shots_inspected": 30,
+      "caption_cues_inspected": 93,
+      "chapter_transitions_inspected": 6,
+      "frame_index_sha256": "d4f160b91d8a4b881c322c333190ec6e1f7e7405acb13e33aca67d23a9112f35",
+      "method": "exact-time FFmpeg seek samples across full final cut; 2-second grid plus cue/shot coverage and both sides of chapter transitions"
+    },
+    "chapter_audio_evidence": [
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "78cdd53d449dce098e25454fc6d1fd1c1073ee1c76b530b7f4889ad7cc9ee114",
+        "preview_sha256": "ec24e7aba1187f243ac7ccc06ba597f5ce9e5318a9271e7d2103fa1e91aadcb5",
+        "voice_sha256": "facda62917a3a099c1ba2ee7e04b5e550bffa255a654c2c91971e057bfb00b70",
+        "script_wer": 0.0238,
+        "caption_match_fraction": 0.9762,
+        "max_caption_offset_seconds": 0,
+        "min_cue_match_fraction": 0.7143,
+        "signal": {
+          "lufs": -17.21,
+          "true_peak_dbfs": -1.17,
+          "longest_silence_s": 1.05,
+          "duration_s": 40.3413125
+        },
+        "transcript": "Imagine spending four years waiting. Not for a season to change. Not for a migration to begin. For your eggs to hatch. Far beneath the surface of the ocean. A camera finds an octopus on a cliff. Pale clusters surround her arms. They look almost like stones. But these are developing lives. This nursery was filmed off Alaska. It is not the site of the famous record. That story began elsewhere. Where the question scientists could only answer. By coming back again and again.",
+        "segments": [
+          {
+            "text": " Imagine spending four years waiting.",
+            "start": 0.0,
+            "end": 2.28,
+            "avg_logprob": -0.1655341209946098,
+            "words": [
+              {
+                "word": " Imagine",
+                "start": 0.0,
+                "end": 0.78,
+                "probability": 0.5803475975990295
+              },
+              {
+                "word": " spending",
+                "start": 0.78,
+                "end": 1.16,
+                "probability": 0.9851111769676208
+              },
+              {
+                "word": " four",
+                "start": 1.16,
+                "end": 1.54,
+                "probability": 0.736585795879364
+              },
+              {
+                "word": " years",
+                "start": 1.54,
+                "end": 1.88,
+                "probability": 0.9982879757881165
+              },
+              {
+                "word": " waiting.",
+                "start": 1.88,
+                "end": 2.28,
+                "probability": 0.9898271560668945
+              }
+            ]
+          },
+          {
+            "text": " Not for a season to change.",
+            "start": 3.38,
+            "end": 4.84,
+            "avg_logprob": -0.1655341209946098,
+            "words": [
+              {
+                "word": " Not",
+                "start": 3.38,
+                "end": 3.58,
+                "probability": 0.9887330532073975
+              },
+              {
+                "word": " for",
+                "start": 3.58,
+                "end": 3.76,
+                "probability": 0.9984556436538696
+              },
+              {
+                "word": " a",
+                "start": 3.76,
+                "end": 3.9,
+                "probability": 0.9946296215057373
+              },
+              {
+                "word": " season",
+                "start": 3.9,
+                "end": 4.12,
+                "probability": 0.995686948299408
+              },
+              {
+                "word": " to",
+                "start": 4.12,
+                "end": 4.38,
+                "probability": 0.9983298182487488
+              },
+              {
+                "word": " change.",
+                "start": 4.38,
+                "end": 4.84,
+                "probability": 0.9993347525596619
+              }
+            ]
+          },
+          {
+            "text": " Not for a migration to begin.",
+            "start": 5.94,
+            "end": 7.68,
+            "avg_logprob": -0.1655341209946098,
+            "words": [
+              {
+                "word": " Not",
+                "start": 5.94,
+                "end": 6.18,
+                "probability": 0.9950889945030212
+              },
+              {
+                "word": " for",
+                "start": 6.18,
+                "end": 6.4,
+                "probability": 0.9990841150283813
+              },
+              {
+                "word": " a",
+                "start": 6.4,
+                "end": 6.52,
+                "probability": 0.9918248057365417
+              },
+              {
+                "word": " migration",
+                "start": 6.52,
+                "end": 6.96,
+                "probability": 0.9981608986854553
+              },
+              {
+                "word": " to",
+                "start": 6.96,
+                "end": 7.32,
+                "probability": 0.9985170960426331
+              },
+              {
+                "word": " begin.",
+                "start": 7.32,
+                "end": 7.68,
+                "probability": 0.9984118938446045
+              }
+            ]
+          },
+          {
+            "text": " For your eggs to hatch.",
+            "start": 8.8,
+            "end": 9.96,
+            "avg_logprob": -0.1655341209946098,
+            "words": [
+              {
+                "word": " For",
+                "start": 8.8,
+                "end": 8.96,
+                "probability": 0.990448534488678
+              },
+              {
+                "word": " your",
+                "start": 8.96,
+                "end": 9.12,
+                "probability": 0.997702419757843
+              },
+              {
+                "word": " eggs",
+                "start": 9.12,
+                "end": 9.42,
+                "probability": 0.9985888600349426
+              },
+              {
+                "word": " to",
+                "start": 9.42,
+                "end": 9.66,
+                "probability": 0.9988723397254944
+              },
+              {
+                "word": " hatch.",
+                "start": 9.66,
+                "end": 9.96,
+                "probability": 0.9991338849067688
+              }
+            ]
+          },
+          {
+            "text": " Far beneath the surface of the ocean.",
+            "start": 11.04,
+            "end": 12.94,
+            "avg_logprob": -0.1655341209946098,
+            "words": [
+              {
+                "word": " Far",
+                "start": 11.04,
+                "end": 11.32,
+                "probability": 0.9916075468063354
+              },
+              {
+                "word": " beneath",
+                "start": 11.32,
+                "end": 11.62,
+                "probability": 0.9958599209785461
+              },
+              {
+                "word": " the",
+                "start": 11.62,
+                "end": 11.9,
+                "probability": 0.9986360669136047
+              },
+              {
+                "word": " surface",
+                "start": 11.9,
+                "end": 12.14,
+                "probability": 0.9982342720031738
+              },
+              {
+                "word": " of",
+                "start": 12.14,
+                "end": 12.44,
+                "probability": 0.9984007477760315
+              },
+              {
+                "word": " the",
+                "start": 12.44,
+                "end": 12.54,
+                "probability": 0.9980619549751282
+              },
+              {
+                "word": " ocean.",
+                "start": 12.54,
+                "end": 12.94,
+                "probability": 0.9989068508148193
+              }
+            ]
+          },
+          {
+            "text": " A camera finds an octopus on a cliff.",
+            "start": 13.98,
+            "end": 16.3,
+            "avg_logprob": -0.1655341209946098,
+            "words": [
+              {
+                "word": " A",
+                "start": 13.98,
+                "end": 14.18,
+                "probability": 0.9964578747749329
+              },
+              {
+                "word": " camera",
+                "start": 14.18,
+                "end": 14.56,
+                "probability": 0.9978908896446228
+              },
+              {
+                "word": " finds",
+                "start": 14.56,
+                "end": 14.98,
+                "probability": 0.9917826652526855
+              },
+              {
+                "word": " an",
+                "start": 14.98,
+                "end": 15.16,
+                "probability": 0.9953872561454773
+              },
+              {
+                "word": " octopus",
+                "start": 15.16,
+                "end": 15.64,
+                "probability": 0.9882107973098755
+              },
+              {
+                "word": " on",
+                "start": 15.64,
+                "end": 15.86,
+                "probability": 0.997733473777771
+              },
+              {
+                "word": " a",
+                "start": 15.86,
+                "end": 16.0,
+                "probability": 0.9968211650848389
+              },
+              {
+                "word": " cliff.",
+                "start": 16.0,
+                "end": 16.3,
+                "probability": 0.9988590478897095
+              }
+            ]
+          },
+          {
+            "text": " Pale clusters surround her arms.",
+            "start": 17.64,
+            "end": 19.18,
+            "avg_logprob": -0.1655341209946098,
+            "words": [
+              {
+                "word": " Pale",
+                "start": 17.64,
+                "end": 17.66,
+                "probability": 0.9628432393074036
+              },
+              {
+                "word": " clusters",
+                "start": 17.66,
+                "end": 18.06,
+                "probability": 0.9950020909309387
+              },
+              {
+                "word": " surround",
+                "start": 18.06,
+                "end": 18.48,
+                "probability": 0.997717022895813
+              },
+              {
+                "word": " her",
+                "start": 18.48,
+                "end": 18.72,
+                "probability": 0.9964601397514343
+              },
+              {
+                "word": " arms.",
+                "start": 18.72,
+                "end": 19.18,
+                "probability": 0.9994934797286987
+              }
+            ]
+          },
+          {
+            "text": " They look almost like stones.",
+            "start": 20.08,
+            "end": 21.54,
+            "avg_logprob": -0.1655341209946098,
+            "words": [
+              {
+                "word": " They",
+                "start": 20.08,
+                "end": 20.34,
+                "probability": 0.9957809448242188
+              },
+              {
+                "word": " look",
+                "start": 20.34,
+                "end": 20.52,
+                "probability": 0.9987081289291382
+              },
+              {
+                "word": " almost",
+                "start": 20.52,
+                "end": 20.88,
+                "probability": 0.997463583946228
+              },
+              {
+                "word": " like",
+                "start": 20.88,
+                "end": 21.16,
+                "probability": 0.9994410872459412
+              },
+              {
+                "word": " stones.",
+                "start": 21.16,
+                "end": 21.54,
+                "probability": 0.9987187385559082
+              }
+            ]
+          },
+          {
+            "text": " But these are developing lives.",
+            "start": 22.64,
+            "end": 24.32,
+            "avg_logprob": -0.1655341209946098,
+            "words": [
+              {
+                "word": " But",
+                "start": 22.64,
+                "end": 22.86,
+                "probability": 0.993107259273529
+              },
+              {
+                "word": " these",
+                "start": 22.86,
+                "end": 23.14,
+                "probability": 0.9925813674926758
+              },
+              {
+                "word": " are",
+                "start": 23.14,
+                "end": 23.36,
+                "probability": 0.9985591769218445
+              },
+              {
+                "word": " developing",
+                "start": 23.36,
+                "end": 23.8,
+                "probability": 0.9985324144363403
+              },
+              {
+                "word": " lives.",
+                "start": 23.8,
+                "end": 24.32,
+                "probability": 0.998967170715332
+              }
+            ]
+          },
+          {
+            "text": " This nursery was filmed off Alaska.",
+            "start": 25.4,
+            "end": 27.5,
+            "avg_logprob": -0.1655341209946098,
+            "words": [
+              {
+                "word": " This",
+                "start": 25.4,
+                "end": 25.68,
+                "probability": 0.9953230023384094
+              },
+              {
+                "word": " nursery",
+                "start": 25.68,
+                "end": 26.08,
+                "probability": 0.9978929162025452
+              },
+              {
+                "word": " was",
+                "start": 26.08,
+                "end": 26.42,
+                "probability": 0.9981732368469238
+              },
+              {
+                "word": " filmed",
+                "start": 26.42,
+                "end": 26.76,
+                "probability": 0.9991427659988403
+              },
+              {
+                "word": " off",
+                "start": 26.76,
+                "end": 27.04,
+                "probability": 0.9914363026618958
+              },
+              {
+                "word": " Alaska.",
+                "start": 27.04,
+                "end": 27.5,
+                "probability": 0.9666533470153809
+              }
+            ]
+          },
+          {
+            "text": " It is not the site of the famous record.",
+            "start": 27.5,
+            "end": 30.78,
+            "avg_logprob": -0.356265936142359,
+            "words": [
+              {
+                "word": " It",
+                "start": 27.5,
+                "end": 28.06,
+                "probability": 0.5127900242805481
+              },
+              {
+                "word": " is",
+                "start": 28.06,
+                "end": 28.94,
+                "probability": 0.9873884916305542
+              },
+              {
+                "word": " not",
+                "start": 28.94,
+                "end": 29.16,
+                "probability": 0.9906163811683655
+              },
+              {
+                "word": " the",
+                "start": 29.16,
+                "end": 29.36,
+                "probability": 0.9934234619140625
+              },
+              {
+                "word": " site",
+                "start": 29.36,
+                "end": 29.64,
+                "probability": 0.801397442817688
+              },
+              {
+                "word": " of",
+                "start": 29.64,
+                "end": 29.8,
+                "probability": 0.997406542301178
+              },
+              {
+                "word": " the",
+                "start": 29.8,
+                "end": 29.92,
+                "probability": 0.9951506853103638
+              },
+              {
+                "word": " famous",
+                "start": 29.92,
+                "end": 30.26,
+                "probability": 0.9958829879760742
+              },
+              {
+                "word": " record.",
+                "start": 30.26,
+                "end": 30.78,
+                "probability": 0.9797856211662292
+              }
+            ]
+          },
+          {
+            "text": " That story began elsewhere.",
+            "start": 31.92,
+            "end": 33.4,
+            "avg_logprob": -0.356265936142359,
+            "words": [
+              {
+                "word": " That",
+                "start": 31.92,
+                "end": 32.1,
+                "probability": 0.9852582812309265
+              },
+              {
+                "word": " story",
+                "start": 32.1,
+                "end": 32.44,
+                "probability": 0.9968292117118835
+              },
+              {
+                "word": " began",
+                "start": 32.44,
+                "end": 32.84,
+                "probability": 0.9893131852149963
+              },
+              {
+                "word": " elsewhere.",
+                "start": 32.84,
+                "end": 33.4,
+                "probability": 0.9982787370681763
+              }
+            ]
+          },
+          {
+            "text": " Where the question scientists could only answer.",
+            "start": 34.5,
+            "end": 36.86,
+            "avg_logprob": -0.356265936142359,
+            "words": [
+              {
+                "word": " Where",
+                "start": 34.5,
+                "end": 34.62,
+                "probability": 0.5325410962104797
+              },
+              {
+                "word": " the",
+                "start": 34.62,
+                "end": 34.76,
+                "probability": 0.9936763644218445
+              },
+              {
+                "word": " question",
+                "start": 34.76,
+                "end": 35.08,
+                "probability": 0.9159855246543884
+              },
+              {
+                "word": " scientists",
+                "start": 35.08,
+                "end": 35.72,
+                "probability": 0.9286612272262573
+              },
+              {
+                "word": " could",
+                "start": 35.72,
+                "end": 36.08,
+                "probability": 0.9856897592544556
+              },
+              {
+                "word": " only",
+                "start": 36.08,
+                "end": 36.38,
+                "probability": 0.9950149655342102
+              },
+              {
+                "word": " answer.",
+                "start": 36.38,
+                "end": 36.86,
+                "probability": 0.9960361123085022
+              }
+            ]
+          },
+          {
+            "text": " By coming back again and again.",
+            "start": 37.9,
+            "end": 39.66,
+            "avg_logprob": -0.356265936142359,
+            "words": [
+              {
+                "word": " By",
+                "start": 37.9,
+                "end": 38.1,
+                "probability": 0.9469574093818665
+              },
+              {
+                "word": " coming",
+                "start": 38.1,
+                "end": 38.38,
+                "probability": 0.9822906851768494
+              },
+              {
+                "word": " back",
+                "start": 38.38,
+                "end": 38.7,
+                "probability": 0.9979370832443237
+              },
+              {
+                "word": " again",
+                "start": 38.7,
+                "end": 39.08,
+                "probability": 0.9932369589805603
+              },
+              {
+                "word": " and",
+                "start": 39.08,
+                "end": 39.32,
+                "probability": 0.9595061540603638
+              },
+              {
+                "word": " again.",
+                "start": 39.32,
+                "end": 39.66,
+                "probability": 0.9971513152122498
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "Imagine spending four years waiting.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Not for a season to change.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Not for a migration to begin.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "For your eggs to hatch.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Far beneath the surface of the ocean,",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "a camera finds an octopus on a cliff.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Pale clusters surround her arms.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "They look almost like stones.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "But these are developing lives.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "This nursery was filmed off Alaska.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "It is not the site of the famous record.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "That story began elsewhere,",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "with a question scientists could only answer",
+            "match_fraction": 0.7143,
+            "max_offset_s": 0
+          },
+          {
+            "text": "by coming back again and again.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      },
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "a5b93c571074755303004565bea558e174ce97d2b3f686d332fb3acd2e12aa43",
+        "preview_sha256": "9b2bfb56b3034ca1f0f224c604884c3bdb01acb404e51c10bd25a97f30097f3c",
+        "voice_sha256": "c80e9da584d1a3bf831d3a1e903f20c4936b22c8e2231ecb63c17f624d18600e",
+        "script_wer": 0.0238,
+        "caption_match_fraction": 0.9762,
+        "max_caption_offset_seconds": 0.73,
+        "min_cue_match_fraction": 0.7143,
+        "signal": {
+          "lufs": -17.22,
+          "true_peak_dbfs": -1.35,
+          "longest_silence_s": 1.05,
+          "duration_s": 40.704
+        },
+        "transcript": "In deep water off central California, a research team found a female octopus clinging to a rocky surface. They returned repeatedly over the years. The animal was guarding a clutch of eggs. The researchers could recognize her. The visits continued for 53 months. That is more than four years. When they eventually returned, the mother was gone and the eggs were empty. They found evidence of successful hatching. The long wait was a scientific record, not a guess based on a single photograph.",
+        "segments": [
+          {
+            "text": " In deep water off central California, a research team found a female octopus clinging to a",
+            "start": 0.0,
+            "end": 7.84,
+            "avg_logprob": -0.16274227334393396,
+            "words": [
+              {
+                "word": " In",
+                "start": 0.0,
+                "end": 0.54,
+                "probability": 0.8963216543197632
+              },
+              {
+                "word": " deep",
+                "start": 0.54,
+                "end": 0.74,
+                "probability": 0.991969645023346
+              },
+              {
+                "word": " water",
+                "start": 0.74,
+                "end": 1.16,
+                "probability": 0.9916549921035767
+              },
+              {
+                "word": " off",
+                "start": 1.16,
+                "end": 1.5,
+                "probability": 0.9367228746414185
+              },
+              {
+                "word": " central",
+                "start": 1.5,
+                "end": 1.94,
+                "probability": 0.5095575451850891
+              },
+              {
+                "word": " California,",
+                "start": 1.94,
+                "end": 2.64,
+                "probability": 0.9820944666862488
+              },
+              {
+                "word": " a",
+                "start": 3.68,
+                "end": 3.92,
+                "probability": 0.9907678961753845
+              },
+              {
+                "word": " research",
+                "start": 3.92,
+                "end": 4.28,
+                "probability": 0.9975427389144897
+              },
+              {
+                "word": " team",
+                "start": 4.28,
+                "end": 4.62,
+                "probability": 0.9991936087608337
+              },
+              {
+                "word": " found",
+                "start": 4.62,
+                "end": 4.94,
+                "probability": 0.9985632300376892
+              },
+              {
+                "word": " a",
+                "start": 4.94,
+                "end": 5.1,
+                "probability": 0.9974545836448669
+              },
+              {
+                "word": " female",
+                "start": 5.1,
+                "end": 5.44,
+                "probability": 0.9993892908096313
+              },
+              {
+                "word": " octopus",
+                "start": 5.44,
+                "end": 6.08,
+                "probability": 0.9948107302188873
+              },
+              {
+                "word": " clinging",
+                "start": 6.08,
+                "end": 7.38,
+                "probability": 0.6196924448013306
+              },
+              {
+                "word": " to",
+                "start": 7.38,
+                "end": 7.7,
+                "probability": 0.9992929697036743
+              },
+              {
+                "word": " a",
+                "start": 7.7,
+                "end": 7.84,
+                "probability": 0.9924781322479248
+              }
+            ]
+          },
+          {
+            "text": " rocky surface.",
+            "start": 7.84,
+            "end": 8.66,
+            "avg_logprob": -0.16274227334393396,
+            "words": [
+              {
+                "word": " rocky",
+                "start": 7.84,
+                "end": 8.08,
+                "probability": 0.9995965361595154
+              },
+              {
+                "word": " surface.",
+                "start": 8.08,
+                "end": 8.66,
+                "probability": 0.9996474981307983
+              }
+            ]
+          },
+          {
+            "text": " They returned repeatedly over the years.",
+            "start": 9.68,
+            "end": 11.98,
+            "avg_logprob": -0.16274227334393396,
+            "words": [
+              {
+                "word": " They",
+                "start": 9.68,
+                "end": 9.9,
+                "probability": 0.9962276220321655
+              },
+              {
+                "word": " returned",
+                "start": 9.9,
+                "end": 10.32,
+                "probability": 0.9975590705871582
+              },
+              {
+                "word": " repeatedly",
+                "start": 10.32,
+                "end": 11.0,
+                "probability": 0.9979643821716309
+              },
+              {
+                "word": " over",
+                "start": 11.0,
+                "end": 11.44,
+                "probability": 0.9973379969596863
+              },
+              {
+                "word": " the",
+                "start": 11.44,
+                "end": 11.6,
+                "probability": 0.9992351531982422
+              },
+              {
+                "word": " years.",
+                "start": 11.6,
+                "end": 11.98,
+                "probability": 0.999082088470459
+              }
+            ]
+          },
+          {
+            "text": " The animal was guarding a clutch of eggs.",
+            "start": 13.0,
+            "end": 15.14,
+            "avg_logprob": -0.16274227334393396,
+            "words": [
+              {
+                "word": " The",
+                "start": 13.0,
+                "end": 13.24,
+                "probability": 0.9982091188430786
+              },
+              {
+                "word": " animal",
+                "start": 13.24,
+                "end": 13.6,
+                "probability": 0.9991276860237122
+              },
+              {
+                "word": " was",
+                "start": 13.6,
+                "end": 13.88,
+                "probability": 0.9992353916168213
+              },
+              {
+                "word": " guarding",
+                "start": 13.88,
+                "end": 14.24,
+                "probability": 0.999427855014801
+              },
+              {
+                "word": " a",
+                "start": 14.24,
+                "end": 14.44,
+                "probability": 0.9988105297088623
+              },
+              {
+                "word": " clutch",
+                "start": 14.44,
+                "end": 14.58,
+                "probability": 0.9975109100341797
+              },
+              {
+                "word": " of",
+                "start": 14.58,
+                "end": 14.76,
+                "probability": 0.9988835453987122
+              },
+              {
+                "word": " eggs.",
+                "start": 14.76,
+                "end": 15.14,
+                "probability": 0.9989192485809326
+              }
+            ]
+          },
+          {
+            "text": " The researchers could recognize her.",
+            "start": 16.18,
+            "end": 18.08,
+            "avg_logprob": -0.16274227334393396,
+            "words": [
+              {
+                "word": " The",
+                "start": 16.18,
+                "end": 16.38,
+                "probability": 0.9983603358268738
+              },
+              {
+                "word": " researchers",
+                "start": 16.38,
+                "end": 16.76,
+                "probability": 0.9978243112564087
+              },
+              {
+                "word": " could",
+                "start": 16.76,
+                "end": 17.2,
+                "probability": 0.9994032382965088
+              },
+              {
+                "word": " recognize",
+                "start": 17.2,
+                "end": 17.72,
+                "probability": 0.990317702293396
+              },
+              {
+                "word": " her.",
+                "start": 17.72,
+                "end": 18.08,
+                "probability": 0.9994339346885681
+              }
+            ]
+          },
+          {
+            "text": " The visits continued for 53 months.",
+            "start": 19.08,
+            "end": 21.38,
+            "avg_logprob": -0.16274227334393396,
+            "words": [
+              {
+                "word": " The",
+                "start": 19.08,
+                "end": 19.24,
+                "probability": 0.9976388216018677
+              },
+              {
+                "word": " visits",
+                "start": 19.24,
+                "end": 19.5,
+                "probability": 0.9864696264266968
+              },
+              {
+                "word": " continued",
+                "start": 19.5,
+                "end": 20.1,
+                "probability": 0.9975536465644836
+              },
+              {
+                "word": " for",
+                "start": 20.1,
+                "end": 20.42,
+                "probability": 0.9991878867149353
+              },
+              {
+                "word": " 53",
+                "start": 20.42,
+                "end": 20.8,
+                "probability": 0.9663410782814026
+              },
+              {
+                "word": " months.",
+                "start": 20.8,
+                "end": 21.38,
+                "probability": 0.9970190525054932
+              }
+            ]
+          },
+          {
+            "text": " That is more than four years.",
+            "start": 22.36,
+            "end": 23.84,
+            "avg_logprob": -0.16274227334393396,
+            "words": [
+              {
+                "word": " That",
+                "start": 22.36,
+                "end": 22.66,
+                "probability": 0.9958431124687195
+              },
+              {
+                "word": " is",
+                "start": 22.66,
+                "end": 22.8,
+                "probability": 0.9963412880897522
+              },
+              {
+                "word": " more",
+                "start": 22.8,
+                "end": 23.04,
+                "probability": 0.996614396572113
+              },
+              {
+                "word": " than",
+                "start": 23.04,
+                "end": 23.24,
+                "probability": 0.998134434223175
+              },
+              {
+                "word": " four",
+                "start": 23.24,
+                "end": 23.52,
+                "probability": 0.8295021057128906
+              },
+              {
+                "word": " years.",
+                "start": 23.52,
+                "end": 23.84,
+                "probability": 0.9992876648902893
+              }
+            ]
+          },
+          {
+            "text": " When they eventually returned, the mother was gone and the eggs were empty.",
+            "start": 24.92,
+            "end": 29.88,
+            "avg_logprob": -0.16274227334393396,
+            "words": [
+              {
+                "word": " When",
+                "start": 24.92,
+                "end": 25.1,
+                "probability": 0.9962072372436523
+              },
+              {
+                "word": " they",
+                "start": 25.1,
+                "end": 25.26,
+                "probability": 0.9989340901374817
+              },
+              {
+                "word": " eventually",
+                "start": 25.26,
+                "end": 25.74,
+                "probability": 0.9987552165985107
+              },
+              {
+                "word": " returned,",
+                "start": 25.74,
+                "end": 26.38,
+                "probability": 0.9983525276184082
+              },
+              {
+                "word": " the",
+                "start": 27.14,
+                "end": 27.58,
+                "probability": 0.9969213008880615
+              },
+              {
+                "word": " mother",
+                "start": 27.58,
+                "end": 27.76,
+                "probability": 0.9970530271530151
+              },
+              {
+                "word": " was",
+                "start": 27.76,
+                "end": 28.06,
+                "probability": 0.9996053576469421
+              },
+              {
+                "word": " gone",
+                "start": 28.06,
+                "end": 28.38,
+                "probability": 0.9997031092643738
+              },
+              {
+                "word": " and",
+                "start": 28.38,
+                "end": 28.82,
+                "probability": 0.8297191262245178
+              },
+              {
+                "word": " the",
+                "start": 28.82,
+                "end": 28.94,
+                "probability": 0.9986041188240051
+              },
+              {
+                "word": " eggs",
+                "start": 28.94,
+                "end": 29.24,
+                "probability": 0.9995846152305603
+              },
+              {
+                "word": " were",
+                "start": 29.24,
+                "end": 29.46,
+                "probability": 0.9991298317909241
+              },
+              {
+                "word": " empty.",
+                "start": 29.46,
+                "end": 29.88,
+                "probability": 0.9997374415397644
+              }
+            ]
+          },
+          {
+            "text": " They found evidence of successful hatching.",
+            "start": 30.88,
+            "end": 33.24,
+            "avg_logprob": -0.3272103508313497,
+            "words": [
+              {
+                "word": " They",
+                "start": 30.770000000000003,
+                "end": 31.1,
+                "probability": 0.7561350464820862
+              },
+              {
+                "word": " found",
+                "start": 31.1,
+                "end": 31.42,
+                "probability": 0.9952817559242249
+              },
+              {
+                "word": " evidence",
+                "start": 31.42,
+                "end": 31.88,
+                "probability": 0.9987887740135193
+              },
+              {
+                "word": " of",
+                "start": 31.88,
+                "end": 32.2,
+                "probability": 0.9984986782073975
+              },
+              {
+                "word": " successful",
+                "start": 32.2,
+                "end": 32.66,
+                "probability": 0.9943022727966309
+              },
+              {
+                "word": " hatching.",
+                "start": 32.66,
+                "end": 33.24,
+                "probability": 0.9981230199337006
+              }
+            ]
+          },
+          {
+            "text": " The long wait was a scientific record, not a guess based on a single photograph.",
+            "start": 34.34,
+            "end": 39.92,
+            "avg_logprob": -0.3272103508313497,
+            "words": [
+              {
+                "word": " The",
+                "start": 34.34,
+                "end": 34.48,
+                "probability": 0.9804657697677612
+              },
+              {
+                "word": " long",
+                "start": 34.48,
+                "end": 34.76,
+                "probability": 0.9005709886550903
+              },
+              {
+                "word": " wait",
+                "start": 34.76,
+                "end": 35.06,
+                "probability": 0.9914175271987915
+              },
+              {
+                "word": " was",
+                "start": 35.06,
+                "end": 35.4,
+                "probability": 0.9967421889305115
+              },
+              {
+                "word": " a",
+                "start": 35.4,
+                "end": 35.62,
+                "probability": 0.9951562881469727
+              },
+              {
+                "word": " scientific",
+                "start": 35.62,
+                "end": 36.06,
+                "probability": 0.9982228875160217
+              },
+              {
+                "word": " record,",
+                "start": 36.06,
+                "end": 36.7,
+                "probability": 0.9987970590591431
+              },
+              {
+                "word": " not",
+                "start": 37.74,
+                "end": 37.9,
+                "probability": 0.993599534034729
+              },
+              {
+                "word": " a",
+                "start": 37.9,
+                "end": 38.02,
+                "probability": 0.9962255954742432
+              },
+              {
+                "word": " guess",
+                "start": 38.02,
+                "end": 38.32,
+                "probability": 0.9918789863586426
+              },
+              {
+                "word": " based",
+                "start": 38.32,
+                "end": 38.68,
+                "probability": 0.9799585938453674
+              },
+              {
+                "word": " on",
+                "start": 38.68,
+                "end": 38.92,
+                "probability": 0.9983736276626587
+              },
+              {
+                "word": " a",
+                "start": 38.92,
+                "end": 39.04,
+                "probability": 0.997071385383606
+              },
+              {
+                "word": " single",
+                "start": 39.04,
+                "end": 39.3,
+                "probability": 0.9993194341659546
+              },
+              {
+                "word": " photograph.",
+                "start": 39.3,
+                "end": 39.92,
+                "probability": 0.9974406957626343
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "In deep water off central California,",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "a research team found a female octopus",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "clinging to a rocky surface.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.73
+          },
+          {
+            "text": "They returned repeatedly over the years.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The animal was guarding a clutch of eggs.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The researchers could recognize her.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The visits continued for fifty-three months.",
+            "match_fraction": 0.7143,
+            "max_offset_s": 0
+          },
+          {
+            "text": "That is more than four years.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "When they eventually returned,",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "the mother was gone and the eggs were empty.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "They found evidence of successful hatching.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The long wait was a scientific record,",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "not a guess based on a single photograph.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      },
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "31366c0f770a8b5c08f6be2b5fc3a48057e41b27f378027d83fcb13c808896c0",
+        "preview_sha256": "803019350d749ab7c4fb4712741de4aebd8f1d107f2158556a027cc6be5447e4",
+        "voice_sha256": "dfb4d328781b12c68bf1a6823912bad3436353762cdaf4655fa12bfdea3fbae3",
+        "script_wer": 0.0,
+        "caption_match_fraction": 1.0,
+        "max_caption_offset_seconds": 0,
+        "min_cue_match_fraction": 1.0,
+        "signal": {
+          "lufs": -17.23,
+          "true_peak_dbfs": -1.22,
+          "longest_silence_s": 1.1,
+          "duration_s": 40.192
+        },
+        "transcript": "What could make an egg take so long? The deep sea is often extremely cold. These animals do not maintain a warm body, like a bird or mammal does. Their biological processes depend, in part, on the temperature around them. At low temperatures, development generally becomes slower. An egg is more than just a container. It is an entire developing system. Building a body takes energy and time. The mother's job is to protect that process, while the environment sets its pace.",
+        "segments": [
+          {
+            "text": " What could make an egg take so long?",
+            "start": 0.0,
+            "end": 2.06,
+            "avg_logprob": -0.10860578470592257,
+            "words": [
+              {
+                "word": " What",
+                "start": 0.0,
+                "end": 0.52,
+                "probability": 0.9388097524642944
+              },
+              {
+                "word": " could",
+                "start": 0.52,
+                "end": 0.68,
+                "probability": 0.9590241312980652
+              },
+              {
+                "word": " make",
+                "start": 0.68,
+                "end": 0.82,
+                "probability": 0.9983048439025879
+              },
+              {
+                "word": " an",
+                "start": 0.82,
+                "end": 0.96,
+                "probability": 0.9968162178993225
+              },
+              {
+                "word": " egg",
+                "start": 0.96,
+                "end": 1.16,
+                "probability": 0.9941961765289307
+              },
+              {
+                "word": " take",
+                "start": 1.16,
+                "end": 1.4,
+                "probability": 0.968268632888794
+              },
+              {
+                "word": " so",
+                "start": 1.4,
+                "end": 1.7,
+                "probability": 0.9976715445518494
+              },
+              {
+                "word": " long?",
+                "start": 1.7,
+                "end": 2.06,
+                "probability": 0.9995285272598267
+              }
+            ]
+          },
+          {
+            "text": " The deep sea is often extremely cold.",
+            "start": 3.0,
+            "end": 5.32,
+            "avg_logprob": -0.10860578470592257,
+            "words": [
+              {
+                "word": " The",
+                "start": 3.0,
+                "end": 3.24,
+                "probability": 0.9871691465377808
+              },
+              {
+                "word": " deep",
+                "start": 3.24,
+                "end": 3.4,
+                "probability": 0.9902275800704956
+              },
+              {
+                "word": " sea",
+                "start": 3.4,
+                "end": 3.66,
+                "probability": 0.982107937335968
+              },
+              {
+                "word": " is",
+                "start": 3.66,
+                "end": 3.86,
+                "probability": 0.9986056685447693
+              },
+              {
+                "word": " often",
+                "start": 3.86,
+                "end": 4.18,
+                "probability": 0.9986631870269775
+              },
+              {
+                "word": " extremely",
+                "start": 4.18,
+                "end": 4.74,
+                "probability": 0.9982132911682129
+              },
+              {
+                "word": " cold.",
+                "start": 4.74,
+                "end": 5.32,
+                "probability": 0.9995619654655457
+              }
+            ]
+          },
+          {
+            "text": " These animals do not maintain a warm body, like a bird or mammal does.",
+            "start": 6.36,
+            "end": 11.54,
+            "avg_logprob": -0.10860578470592257,
+            "words": [
+              {
+                "word": " These",
+                "start": 6.36,
+                "end": 6.56,
+                "probability": 0.9963335990905762
+              },
+              {
+                "word": " animals",
+                "start": 6.56,
+                "end": 6.96,
+                "probability": 0.9993614554405212
+              },
+              {
+                "word": " do",
+                "start": 6.96,
+                "end": 7.24,
+                "probability": 0.9952554106712341
+              },
+              {
+                "word": " not",
+                "start": 7.24,
+                "end": 7.44,
+                "probability": 0.9996453523635864
+              },
+              {
+                "word": " maintain",
+                "start": 7.44,
+                "end": 7.88,
+                "probability": 0.9989564418792725
+              },
+              {
+                "word": " a",
+                "start": 7.88,
+                "end": 8.1,
+                "probability": 0.9991074204444885
+              },
+              {
+                "word": " warm",
+                "start": 8.1,
+                "end": 8.4,
+                "probability": 0.9949697852134705
+              },
+              {
+                "word": " body,",
+                "start": 8.4,
+                "end": 8.84,
+                "probability": 0.9993809461593628
+              },
+              {
+                "word": " like",
+                "start": 9.76,
+                "end": 10.06,
+                "probability": 0.9808685779571533
+              },
+              {
+                "word": " a",
+                "start": 10.06,
+                "end": 10.22,
+                "probability": 0.9963904023170471
+              },
+              {
+                "word": " bird",
+                "start": 10.22,
+                "end": 10.54,
+                "probability": 0.9996597766876221
+              },
+              {
+                "word": " or",
+                "start": 10.54,
+                "end": 10.76,
+                "probability": 0.9950462579727173
+              },
+              {
+                "word": " mammal",
+                "start": 10.76,
+                "end": 11.06,
+                "probability": 0.9757781028747559
+              },
+              {
+                "word": " does.",
+                "start": 11.06,
+                "end": 11.54,
+                "probability": 0.992553174495697
+              }
+            ]
+          },
+          {
+            "text": " Their biological processes depend, in part, on the temperature around them.",
+            "start": 12.52,
+            "end": 18.0,
+            "avg_logprob": -0.10860578470592257,
+            "words": [
+              {
+                "word": " Their",
+                "start": 12.52,
+                "end": 12.72,
+                "probability": 0.9858973026275635
+              },
+              {
+                "word": " biological",
+                "start": 12.72,
+                "end": 13.22,
+                "probability": 0.9996082186698914
+              },
+              {
+                "word": " processes",
+                "start": 13.22,
+                "end": 14.02,
+                "probability": 0.9912759065628052
+              },
+              {
+                "word": " depend,",
+                "start": 14.02,
+                "end": 14.54,
+                "probability": 0.9983229041099548
+              },
+              {
+                "word": " in",
+                "start": 15.58,
+                "end": 15.9,
+                "probability": 0.9972856044769287
+              },
+              {
+                "word": " part,",
+                "start": 15.9,
+                "end": 16.22,
+                "probability": 0.9986853003501892
+              },
+              {
+                "word": " on",
+                "start": 16.34,
+                "end": 16.6,
+                "probability": 0.9988609552383423
+              },
+              {
+                "word": " the",
+                "start": 16.6,
+                "end": 16.72,
+                "probability": 0.9986604452133179
+              },
+              {
+                "word": " temperature",
+                "start": 16.72,
+                "end": 17.12,
+                "probability": 0.9987128973007202
+              },
+              {
+                "word": " around",
+                "start": 17.12,
+                "end": 17.58,
+                "probability": 0.9994377493858337
+              },
+              {
+                "word": " them.",
+                "start": 17.58,
+                "end": 18.0,
+                "probability": 0.9996702671051025
+              }
+            ]
+          },
+          {
+            "text": " At low temperatures, development generally becomes slower.",
+            "start": 18.84,
+            "end": 23.26,
+            "avg_logprob": -0.10860578470592257,
+            "words": [
+              {
+                "word": " At",
+                "start": 18.84,
+                "end": 19.12,
+                "probability": 0.9974621534347534
+              },
+              {
+                "word": " low",
+                "start": 19.12,
+                "end": 19.4,
+                "probability": 0.9976200461387634
+              },
+              {
+                "word": " temperatures,",
+                "start": 19.4,
+                "end": 20.04,
+                "probability": 0.9966514706611633
+              },
+              {
+                "word": " development",
+                "start": 21.16,
+                "end": 21.6,
+                "probability": 0.9980376362800598
+              },
+              {
+                "word": " generally",
+                "start": 21.6,
+                "end": 22.32,
+                "probability": 0.9970979690551758
+              },
+              {
+                "word": " becomes",
+                "start": 22.32,
+                "end": 22.74,
+                "probability": 0.9768866896629333
+              },
+              {
+                "word": " slower.",
+                "start": 22.74,
+                "end": 23.26,
+                "probability": 0.9987844824790955
+              }
+            ]
+          },
+          {
+            "text": " An egg is more than just a container.",
+            "start": 24.38,
+            "end": 26.48,
+            "avg_logprob": -0.10860578470592257,
+            "words": [
+              {
+                "word": " An",
+                "start": 24.38,
+                "end": 24.54,
+                "probability": 0.9956235289573669
+              },
+              {
+                "word": " egg",
+                "start": 24.54,
+                "end": 24.88,
+                "probability": 0.9992771744728088
+              },
+              {
+                "word": " is",
+                "start": 24.88,
+                "end": 25.16,
+                "probability": 0.9987087249755859
+              },
+              {
+                "word": " more",
+                "start": 25.16,
+                "end": 25.42,
+                "probability": 0.9993667006492615
+              },
+              {
+                "word": " than",
+                "start": 25.42,
+                "end": 25.64,
+                "probability": 0.9983953833580017
+              },
+              {
+                "word": " just",
+                "start": 25.64,
+                "end": 25.84,
+                "probability": 0.9982284903526306
+              },
+              {
+                "word": " a",
+                "start": 25.84,
+                "end": 26.0,
+                "probability": 0.9988113641738892
+              },
+              {
+                "word": " container.",
+                "start": 26.0,
+                "end": 26.48,
+                "probability": 0.999405026435852
+              }
+            ]
+          },
+          {
+            "text": " It is an entire developing system.",
+            "start": 26.48,
+            "end": 29.8,
+            "avg_logprob": -0.07300184055780753,
+            "words": [
+              {
+                "word": " It",
+                "start": 26.48,
+                "end": 27.4,
+                "probability": 0.7128550410270691
+              },
+              {
+                "word": " is",
+                "start": 27.4,
+                "end": 27.94,
+                "probability": 0.9744992852210999
+              },
+              {
+                "word": " an",
+                "start": 27.94,
+                "end": 28.14,
+                "probability": 0.9921884536743164
+              },
+              {
+                "word": " entire",
+                "start": 28.14,
+                "end": 28.74,
+                "probability": 0.989203155040741
+              },
+              {
+                "word": " developing",
+                "start": 28.74,
+                "end": 29.28,
+                "probability": 0.9344326853752136
+              },
+              {
+                "word": " system.",
+                "start": 29.28,
+                "end": 29.8,
+                "probability": 0.9975239634513855
+              }
+            ]
+          },
+          {
+            "text": " Building a body takes energy and time.",
+            "start": 30.98,
+            "end": 32.98,
+            "avg_logprob": -0.07300184055780753,
+            "words": [
+              {
+                "word": " Building",
+                "start": 30.98,
+                "end": 31.14,
+                "probability": 0.9905117154121399
+              },
+              {
+                "word": " a",
+                "start": 31.14,
+                "end": 31.38,
+                "probability": 0.998895525932312
+              },
+              {
+                "word": " body",
+                "start": 31.38,
+                "end": 31.66,
+                "probability": 0.9982238411903381
+              },
+              {
+                "word": " takes",
+                "start": 31.66,
+                "end": 31.94,
+                "probability": 0.9950565099716187
+              },
+              {
+                "word": " energy",
+                "start": 31.94,
+                "end": 32.32,
+                "probability": 0.9981271624565125
+              },
+              {
+                "word": " and",
+                "start": 32.32,
+                "end": 32.66,
+                "probability": 0.9954728484153748
+              },
+              {
+                "word": " time.",
+                "start": 32.66,
+                "end": 32.98,
+                "probability": 0.9995740056037903
+              }
+            ]
+          },
+          {
+            "text": " The mother's job is to protect that process, while the environment sets its pace.",
+            "start": 34.12,
+            "end": 39.46,
+            "avg_logprob": -0.07300184055780753,
+            "words": [
+              {
+                "word": " The",
+                "start": 34.12,
+                "end": 34.26,
+                "probability": 0.9959751963615417
+              },
+              {
+                "word": " mother's",
+                "start": 34.26,
+                "end": 34.64,
+                "probability": 0.8324891030788422
+              },
+              {
+                "word": " job",
+                "start": 34.64,
+                "end": 34.92,
+                "probability": 0.9988183379173279
+              },
+              {
+                "word": " is",
+                "start": 34.92,
+                "end": 35.22,
+                "probability": 0.9976106882095337
+              },
+              {
+                "word": " to",
+                "start": 35.22,
+                "end": 35.4,
+                "probability": 0.9980654120445251
+              },
+              {
+                "word": " protect",
+                "start": 35.4,
+                "end": 35.68,
+                "probability": 0.9992396831512451
+              },
+              {
+                "word": " that",
+                "start": 35.68,
+                "end": 35.98,
+                "probability": 0.996147871017456
+              },
+              {
+                "word": " process,",
+                "start": 35.98,
+                "end": 36.54,
+                "probability": 0.9987809062004089
+              },
+              {
+                "word": " while",
+                "start": 37.42,
+                "end": 37.86,
+                "probability": 0.9911289215087891
+              },
+              {
+                "word": " the",
+                "start": 37.86,
+                "end": 38.04,
+                "probability": 0.9989222288131714
+              },
+              {
+                "word": " environment",
+                "start": 38.04,
+                "end": 38.48,
+                "probability": 0.9981471300125122
+              },
+              {
+                "word": " sets",
+                "start": 38.48,
+                "end": 38.9,
+                "probability": 0.9885690212249756
+              },
+              {
+                "word": " its",
+                "start": 38.9,
+                "end": 39.14,
+                "probability": 0.978510856628418
+              },
+              {
+                "word": " pace.",
+                "start": 39.14,
+                "end": 39.46,
+                "probability": 0.9995864033699036
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "What could make an egg take so long?",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The deep sea is often extremely cold.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "These animals do not maintain a warm body",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "like a bird or mammal does.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Their biological processes depend",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "in part on the temperature around them.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "At low temperatures,",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "development generally becomes slower.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "An egg is more than just a container.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "It is an entire developing system.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Building a body takes energy and time.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The mother's job is to protect that process",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "while the environment sets its pace.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      },
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "e3f8b1ca8f8659c5af67fd6ab22d284f84d7fad7344b7f54d42027562234a1f8",
+        "preview_sha256": "9d4159148f460e314f9d5526a508578f0914e36ba987180f42bc2f8513daf371",
+        "voice_sha256": "cfff44137805c9d9b7e03afb1a1170dfc71440b5e3c97c82f542a4ada178a9a5",
+        "script_wer": 0.0,
+        "caption_match_fraction": 1.0,
+        "max_caption_offset_seconds": 0.605,
+        "min_cue_match_fraction": 1.0,
+        "signal": {
+          "lufs": -17.34,
+          "true_peak_dbfs": -1.38,
+          "longest_silence_s": 1.05,
+          "duration_s": 41.728
+        },
+        "transcript": "The longer an egg takes to develop, the longer it remains exposed to risk. A brooding octopus guards her clutch. She moves water around the eggs, helping provide oxygen, but investing so much time in one clutch also carries an extraordinary cost. The scientists did not observe the record. Mother feeding during their visits. That is not proof of every unseen moment. It does show the extraordinary commitment. That they could document. The ocean offers no guarantee. That the long investment will pay off.",
+        "segments": [
+          {
+            "text": " The longer an egg takes to develop, the longer it remains exposed to risk.",
+            "start": 0.0,
+            "end": 5.46,
+            "avg_logprob": -0.10399316862607613,
+            "words": [
+              {
+                "word": " The",
+                "start": 0.0,
+                "end": 0.5,
+                "probability": 0.8181657195091248
+              },
+              {
+                "word": " longer",
+                "start": 0.5,
+                "end": 0.8,
+                "probability": 0.9976671934127808
+              },
+              {
+                "word": " an",
+                "start": 0.8,
+                "end": 1.04,
+                "probability": 0.9842840433120728
+              },
+              {
+                "word": " egg",
+                "start": 1.04,
+                "end": 1.34,
+                "probability": 0.9966991543769836
+              },
+              {
+                "word": " takes",
+                "start": 1.34,
+                "end": 1.58,
+                "probability": 0.9951528310775757
+              },
+              {
+                "word": " to",
+                "start": 1.58,
+                "end": 1.82,
+                "probability": 0.9989075660705566
+              },
+              {
+                "word": " develop,",
+                "start": 1.82,
+                "end": 2.22,
+                "probability": 0.998161256313324
+              },
+              {
+                "word": " the",
+                "start": 3.16,
+                "end": 3.44,
+                "probability": 0.9807527661323547
+              },
+              {
+                "word": " longer",
+                "start": 3.44,
+                "end": 3.74,
+                "probability": 0.9983711838722229
+              },
+              {
+                "word": " it",
+                "start": 3.74,
+                "end": 3.94,
+                "probability": 0.9972518086433411
+              },
+              {
+                "word": " remains",
+                "start": 3.94,
+                "end": 4.3,
+                "probability": 0.9985374212265015
+              },
+              {
+                "word": " exposed",
+                "start": 4.3,
+                "end": 4.82,
+                "probability": 0.9982492923736572
+              },
+              {
+                "word": " to",
+                "start": 4.82,
+                "end": 5.14,
+                "probability": 0.9989857077598572
+              },
+              {
+                "word": " risk.",
+                "start": 5.14,
+                "end": 5.46,
+                "probability": 0.9978538155555725
+              }
+            ]
+          },
+          {
+            "text": " A brooding octopus guards her clutch.",
+            "start": 6.44,
+            "end": 8.44,
+            "avg_logprob": -0.10399316862607613,
+            "words": [
+              {
+                "word": " A",
+                "start": 6.44,
+                "end": 6.64,
+                "probability": 0.9956759810447693
+              },
+              {
+                "word": " brooding",
+                "start": 6.64,
+                "end": 6.96,
+                "probability": 0.9925422668457031
+              },
+              {
+                "word": " octopus",
+                "start": 6.96,
+                "end": 7.5,
+                "probability": 0.9878558218479156
+              },
+              {
+                "word": " guards",
+                "start": 7.5,
+                "end": 7.88,
+                "probability": 0.9968949556350708
+              },
+              {
+                "word": " her",
+                "start": 7.88,
+                "end": 8.12,
+                "probability": 0.9982983469963074
+              },
+              {
+                "word": " clutch.",
+                "start": 8.12,
+                "end": 8.44,
+                "probability": 0.9972057938575745
+              }
+            ]
+          },
+          {
+            "text": " She moves water around the eggs, helping provide oxygen,",
+            "start": 9.52,
+            "end": 13.9,
+            "avg_logprob": -0.10399316862607613,
+            "words": [
+              {
+                "word": " She",
+                "start": 9.52,
+                "end": 9.76,
+                "probability": 0.9976304769515991
+              },
+              {
+                "word": " moves",
+                "start": 9.76,
+                "end": 10.06,
+                "probability": 0.9975984692573547
+              },
+              {
+                "word": " water",
+                "start": 10.06,
+                "end": 10.38,
+                "probability": 0.9992959499359131
+              },
+              {
+                "word": " around",
+                "start": 10.38,
+                "end": 10.74,
+                "probability": 0.9989362359046936
+              },
+              {
+                "word": " the",
+                "start": 10.74,
+                "end": 10.92,
+                "probability": 0.998674750328064
+              },
+              {
+                "word": " eggs,",
+                "start": 10.92,
+                "end": 11.4,
+                "probability": 0.9969285130500793
+              },
+              {
+                "word": " helping",
+                "start": 12.44,
+                "end": 12.8,
+                "probability": 0.9805700182914734
+              },
+              {
+                "word": " provide",
+                "start": 12.8,
+                "end": 13.26,
+                "probability": 0.9885438084602356
+              },
+              {
+                "word": " oxygen,",
+                "start": 13.26,
+                "end": 13.9,
+                "probability": 0.9993072748184204
+              }
+            ]
+          },
+          {
+            "text": " but investing so much time in one clutch also carries an extraordinary cost.",
+            "start": 14.86,
+            "end": 20.3,
+            "avg_logprob": -0.10399316862607613,
+            "words": [
+              {
+                "word": " but",
+                "start": 14.86,
+                "end": 15.1,
+                "probability": 0.9903096556663513
+              },
+              {
+                "word": " investing",
+                "start": 15.1,
+                "end": 15.5,
+                "probability": 0.998618483543396
+              },
+              {
+                "word": " so",
+                "start": 15.5,
+                "end": 15.84,
+                "probability": 0.9991412162780762
+              },
+              {
+                "word": " much",
+                "start": 15.84,
+                "end": 16.04,
+                "probability": 0.9997612833976746
+              },
+              {
+                "word": " time",
+                "start": 16.04,
+                "end": 16.38,
+                "probability": 0.9977772831916809
+              },
+              {
+                "word": " in",
+                "start": 16.38,
+                "end": 16.56,
+                "probability": 0.9984655380249023
+              },
+              {
+                "word": " one",
+                "start": 16.56,
+                "end": 16.78,
+                "probability": 0.9979089498519897
+              },
+              {
+                "word": " clutch",
+                "start": 16.78,
+                "end": 17.3,
+                "probability": 0.9977587461471558
+              },
+              {
+                "word": " also",
+                "start": 17.3,
+                "end": 18.58,
+                "probability": 0.8811619281768799
+              },
+              {
+                "word": " carries",
+                "start": 18.58,
+                "end": 18.98,
+                "probability": 0.9985775947570801
+              },
+              {
+                "word": " an",
+                "start": 18.98,
+                "end": 19.18,
+                "probability": 0.9966385364532471
+              },
+              {
+                "word": " extraordinary",
+                "start": 19.18,
+                "end": 19.74,
+                "probability": 0.9990198612213135
+              },
+              {
+                "word": " cost.",
+                "start": 19.74,
+                "end": 20.3,
+                "probability": 0.9989055395126343
+              }
+            ]
+          },
+          {
+            "text": " The scientists did not observe the record.",
+            "start": 21.32,
+            "end": 23.56,
+            "avg_logprob": -0.10399316862607613,
+            "words": [
+              {
+                "word": " The",
+                "start": 21.32,
+                "end": 21.52,
+                "probability": 0.9980600476264954
+              },
+              {
+                "word": " scientists",
+                "start": 21.52,
+                "end": 22.02,
+                "probability": 0.9892480969429016
+              },
+              {
+                "word": " did",
+                "start": 22.02,
+                "end": 22.38,
+                "probability": 0.9957778453826904
+              },
+              {
+                "word": " not",
+                "start": 22.38,
+                "end": 22.58,
+                "probability": 0.9997472167015076
+              },
+              {
+                "word": " observe",
+                "start": 22.58,
+                "end": 22.92,
+                "probability": 0.9987000226974487
+              },
+              {
+                "word": " the",
+                "start": 22.92,
+                "end": 23.16,
+                "probability": 0.9992426633834839
+              },
+              {
+                "word": " record.",
+                "start": 23.16,
+                "end": 23.56,
+                "probability": 0.9994145631790161
+              }
+            ]
+          },
+          {
+            "text": " Mother feeding during their visits.",
+            "start": 24.74,
+            "end": 26.3,
+            "avg_logprob": -0.10399316862607613,
+            "words": [
+              {
+                "word": " Mother",
+                "start": 24.74,
+                "end": 24.9,
+                "probability": 0.9514903426170349
+              },
+              {
+                "word": " feeding",
+                "start": 24.9,
+                "end": 25.28,
+                "probability": 0.9913860559463501
+              },
+              {
+                "word": " during",
+                "start": 25.28,
+                "end": 25.66,
+                "probability": 0.9986624717712402
+              },
+              {
+                "word": " their",
+                "start": 25.66,
+                "end": 25.9,
+                "probability": 0.9964795708656311
+              },
+              {
+                "word": " visits.",
+                "start": 25.9,
+                "end": 26.3,
+                "probability": 0.9983363747596741
+              }
+            ]
+          },
+          {
+            "text": " That is not proof of every unseen moment.",
+            "start": 26.999999999999996,
+            "end": 29.76,
+            "avg_logprob": -0.08675605058670044,
+            "words": [
+              {
+                "word": " That",
+                "start": 26.999999999999996,
+                "end": 27.56,
+                "probability": 0.3325650691986084
+              },
+              {
+                "word": " is",
+                "start": 27.56,
+                "end": 27.7,
+                "probability": 0.9492163062095642
+              },
+              {
+                "word": " not",
+                "start": 27.7,
+                "end": 27.92,
+                "probability": 0.9920439124107361
+              },
+              {
+                "word": " proof",
+                "start": 27.92,
+                "end": 28.2,
+                "probability": 0.9973255395889282
+              },
+              {
+                "word": " of",
+                "start": 28.2,
+                "end": 28.42,
+                "probability": 0.995600700378418
+              },
+              {
+                "word": " every",
+                "start": 28.42,
+                "end": 28.76,
+                "probability": 0.9949778914451599
+              },
+              {
+                "word": " unseen",
+                "start": 28.76,
+                "end": 29.3,
+                "probability": 0.9907602071762085
+              },
+              {
+                "word": " moment.",
+                "start": 29.3,
+                "end": 29.76,
+                "probability": 0.9981237053871155
+              }
+            ]
+          },
+          {
+            "text": " It does show the extraordinary commitment.",
+            "start": 30.86,
+            "end": 32.88,
+            "avg_logprob": -0.08675605058670044,
+            "words": [
+              {
+                "word": " It",
+                "start": 30.86,
+                "end": 31.06,
+                "probability": 0.9880840182304382
+              },
+              {
+                "word": " does",
+                "start": 31.06,
+                "end": 31.28,
+                "probability": 0.997819185256958
+              },
+              {
+                "word": " show",
+                "start": 31.28,
+                "end": 31.54,
+                "probability": 0.9974096417427063
+              },
+              {
+                "word": " the",
+                "start": 31.54,
+                "end": 31.72,
+                "probability": 0.9937633872032166
+              },
+              {
+                "word": " extraordinary",
+                "start": 31.72,
+                "end": 32.38,
+                "probability": 0.9962934851646423
+              },
+              {
+                "word": " commitment.",
+                "start": 32.38,
+                "end": 32.88,
+                "probability": 0.9966840147972107
+              }
+            ]
+          },
+          {
+            "text": " That they could document.",
+            "start": 34.02,
+            "end": 35.26,
+            "avg_logprob": -0.08675605058670044,
+            "words": [
+              {
+                "word": " That",
+                "start": 34.02,
+                "end": 34.22,
+                "probability": 0.9765182137489319
+              },
+              {
+                "word": " they",
+                "start": 34.22,
+                "end": 34.46,
+                "probability": 0.9928713440895081
+              },
+              {
+                "word": " could",
+                "start": 34.46,
+                "end": 34.66,
+                "probability": 0.9939602613449097
+              },
+              {
+                "word": " document.",
+                "start": 34.66,
+                "end": 35.26,
+                "probability": 0.9642837643623352
+              }
+            ]
+          },
+          {
+            "text": " The ocean offers no guarantee.",
+            "start": 36.32,
+            "end": 38.02,
+            "avg_logprob": -0.08675605058670044,
+            "words": [
+              {
+                "word": " The",
+                "start": 36.32,
+                "end": 36.54,
+                "probability": 0.9724640250205994
+              },
+              {
+                "word": " ocean",
+                "start": 36.54,
+                "end": 36.82,
+                "probability": 0.9333575367927551
+              },
+              {
+                "word": " offers",
+                "start": 36.82,
+                "end": 37.26,
+                "probability": 0.9969196319580078
+              },
+              {
+                "word": " no",
+                "start": 37.26,
+                "end": 37.56,
+                "probability": 0.997631311416626
+              },
+              {
+                "word": " guarantee.",
+                "start": 37.56,
+                "end": 38.02,
+                "probability": 0.9913739562034607
+              }
+            ]
+          },
+          {
+            "text": " That the long investment will pay off.",
+            "start": 39.22,
+            "end": 41.18,
+            "avg_logprob": -0.08675605058670044,
+            "words": [
+              {
+                "word": " That",
+                "start": 39.22,
+                "end": 39.42,
+                "probability": 0.9866678714752197
+              },
+              {
+                "word": " the",
+                "start": 39.42,
+                "end": 39.58,
+                "probability": 0.9926691055297852
+              },
+              {
+                "word": " long",
+                "start": 39.58,
+                "end": 39.86,
+                "probability": 0.9968622922897339
+              },
+              {
+                "word": " investment",
+                "start": 39.86,
+                "end": 40.38,
+                "probability": 0.9938452839851379
+              },
+              {
+                "word": " will",
+                "start": 40.38,
+                "end": 40.64,
+                "probability": 0.9975395202636719
+              },
+              {
+                "word": " pay",
+                "start": 40.64,
+                "end": 40.9,
+                "probability": 0.9966877102851868
+              },
+              {
+                "word": " off.",
+                "start": 40.9,
+                "end": 41.18,
+                "probability": 0.9972610473632812
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "The longer an egg takes to develop,",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "the longer it remains exposed to risk.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "A brooding octopus guards her clutch.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "She moves water around the eggs,",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "helping provide oxygen.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "But investing so much time in one clutch",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "also carries an extraordinary cost.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.605
+          },
+          {
+            "text": "The scientists did not observe the record",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "mother feeding during their visits.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "That is not proof of every unseen moment.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.07
+          },
+          {
+            "text": "It does show the extraordinary commitment",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "that they could document.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The ocean offers no guarantee",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "that the long investment will pay off.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      },
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "444880c722da4202aa340699fad9243fb84a052bb421dacfac8d2fd26306e6b4",
+        "preview_sha256": "a23f964a23f702731c9a815bfdd9e9e7bd423b17a893eca52c304636bb6aefdc",
+        "voice_sha256": "04ac3bcac912378c36bae57984e5d953e3976c2ea3b2d3d0bec36163003819d0",
+        "script_wer": 0.0253,
+        "caption_match_fraction": 0.9747,
+        "max_caption_offset_seconds": 0.025,
+        "min_cue_match_fraction": 0.7143,
+        "signal": {
+          "lufs": -17.14,
+          "true_peak_dbfs": -1.37,
+          "longest_silence_s": 1.05,
+          "duration_s": 41.1946875
+        },
+        "transcript": "Now comes the unexpected part. Not every deep sea octopus waits as long. At a different location off California, scientists studied another species. Near warm springs on the seafloor, thousands of octopuses gathered there. The animals concentrated around places, where warmer water emerged from the rock. The nearby footage here is other octopuses. Not that particular garden, but the study revealed an important clue. The cold, deep ocean is not uniform. A small patch of warmth can matter.",
+        "segments": [
+          {
+            "text": " Now comes the unexpected part.",
+            "start": 0.0,
+            "end": 2.22,
+            "avg_logprob": -0.12744847978099008,
+            "words": [
+              {
+                "word": " Now",
+                "start": 0.0,
+                "end": 0.56,
+                "probability": 0.4691380560398102
+              },
+              {
+                "word": " comes",
+                "start": 0.56,
+                "end": 0.9,
+                "probability": 0.9534496068954468
+              },
+              {
+                "word": " the",
+                "start": 0.9,
+                "end": 1.08,
+                "probability": 0.9950363039970398
+              },
+              {
+                "word": " unexpected",
+                "start": 1.08,
+                "end": 1.64,
+                "probability": 0.9933339953422546
+              },
+              {
+                "word": " part.",
+                "start": 1.64,
+                "end": 2.22,
+                "probability": 0.9978737831115723
+              }
+            ]
+          },
+          {
+            "text": " Not every deep sea octopus waits as long.",
+            "start": 3.34,
+            "end": 5.78,
+            "avg_logprob": -0.12744847978099008,
+            "words": [
+              {
+                "word": " Not",
+                "start": 3.34,
+                "end": 3.42,
+                "probability": 0.9908217191696167
+              },
+              {
+                "word": " every",
+                "start": 3.42,
+                "end": 3.76,
+                "probability": 0.9930579662322998
+              },
+              {
+                "word": " deep",
+                "start": 3.76,
+                "end": 4.04,
+                "probability": 0.9908328652381897
+              },
+              {
+                "word": " sea",
+                "start": 4.04,
+                "end": 4.32,
+                "probability": 0.6245349049568176
+              },
+              {
+                "word": " octopus",
+                "start": 4.32,
+                "end": 4.84,
+                "probability": 0.997453361749649
+              },
+              {
+                "word": " waits",
+                "start": 4.84,
+                "end": 5.12,
+                "probability": 0.9988154172897339
+              },
+              {
+                "word": " as",
+                "start": 5.12,
+                "end": 5.4,
+                "probability": 0.9928293824195862
+              },
+              {
+                "word": " long.",
+                "start": 5.4,
+                "end": 5.78,
+                "probability": 0.999716579914093
+              }
+            ]
+          },
+          {
+            "text": " At a different location off California,",
+            "start": 6.78,
+            "end": 8.96,
+            "avg_logprob": -0.12744847978099008,
+            "words": [
+              {
+                "word": " At",
+                "start": 6.78,
+                "end": 6.98,
+                "probability": 0.9926683306694031
+              },
+              {
+                "word": " a",
+                "start": 6.98,
+                "end": 7.1,
+                "probability": 0.9957780838012695
+              },
+              {
+                "word": " different",
+                "start": 7.1,
+                "end": 7.32,
+                "probability": 0.9993539452552795
+              },
+              {
+                "word": " location",
+                "start": 7.32,
+                "end": 7.94,
+                "probability": 0.9992852807044983
+              },
+              {
+                "word": " off",
+                "start": 7.94,
+                "end": 8.26,
+                "probability": 0.9420806169509888
+              },
+              {
+                "word": " California,",
+                "start": 8.26,
+                "end": 8.96,
+                "probability": 0.960240364074707
+              }
+            ]
+          },
+          {
+            "text": " scientists studied another species.",
+            "start": 10.24,
+            "end": 11.78,
+            "avg_logprob": -0.12744847978099008,
+            "words": [
+              {
+                "word": " scientists",
+                "start": 10.24,
+                "end": 10.46,
+                "probability": 0.9551210999488831
+              },
+              {
+                "word": " studied",
+                "start": 10.46,
+                "end": 10.98,
+                "probability": 0.9781572222709656
+              },
+              {
+                "word": " another",
+                "start": 10.98,
+                "end": 11.24,
+                "probability": 0.9961057305335999
+              },
+              {
+                "word": " species.",
+                "start": 11.24,
+                "end": 11.78,
+                "probability": 0.9984196424484253
+              }
+            ]
+          },
+          {
+            "text": " Near warm springs on the seafloor,",
+            "start": 13.02,
+            "end": 14.86,
+            "avg_logprob": -0.12744847978099008,
+            "words": [
+              {
+                "word": " Near",
+                "start": 13.02,
+                "end": 13.2,
+                "probability": 0.9841315150260925
+              },
+              {
+                "word": " warm",
+                "start": 13.2,
+                "end": 13.58,
+                "probability": 0.8748998641967773
+              },
+              {
+                "word": " springs",
+                "start": 13.58,
+                "end": 13.9,
+                "probability": 0.9865661263465881
+              },
+              {
+                "word": " on",
+                "start": 13.9,
+                "end": 14.14,
+                "probability": 0.9964855909347534
+              },
+              {
+                "word": " the",
+                "start": 14.14,
+                "end": 14.26,
+                "probability": 0.9993155002593994
+              },
+              {
+                "word": " seafloor,",
+                "start": 14.26,
+                "end": 14.86,
+                "probability": 0.7742941578229269
+              }
+            ]
+          },
+          {
+            "text": " thousands of octopuses gathered there.",
+            "start": 16.02,
+            "end": 18.16,
+            "avg_logprob": -0.12744847978099008,
+            "words": [
+              {
+                "word": " thousands",
+                "start": 16.02,
+                "end": 16.32,
+                "probability": 0.9926002621650696
+              },
+              {
+                "word": " of",
+                "start": 16.32,
+                "end": 16.54,
+                "probability": 0.9995601773262024
+              },
+              {
+                "word": " octopuses",
+                "start": 16.54,
+                "end": 17.12,
+                "probability": 0.9961006244023641
+              },
+              {
+                "word": " gathered",
+                "start": 17.12,
+                "end": 17.52,
+                "probability": 0.9866145253181458
+              },
+              {
+                "word": " there.",
+                "start": 17.52,
+                "end": 18.16,
+                "probability": 0.9977898597717285
+              }
+            ]
+          },
+          {
+            "text": " The animals concentrated around places,",
+            "start": 19.0,
+            "end": 21.32,
+            "avg_logprob": -0.12744847978099008,
+            "words": [
+              {
+                "word": " The",
+                "start": 19.0,
+                "end": 19.18,
+                "probability": 0.9955683350563049
+              },
+              {
+                "word": " animals",
+                "start": 19.18,
+                "end": 19.6,
+                "probability": 0.9979203343391418
+              },
+              {
+                "word": " concentrated",
+                "start": 19.6,
+                "end": 20.3,
+                "probability": 0.9971289038658142
+              },
+              {
+                "word": " around",
+                "start": 20.3,
+                "end": 20.72,
+                "probability": 0.9991230368614197
+              },
+              {
+                "word": " places,",
+                "start": 20.72,
+                "end": 21.32,
+                "probability": 0.9973978996276855
+              }
+            ]
+          },
+          {
+            "text": " where warmer water emerged from the rock.",
+            "start": 22.06,
+            "end": 24.52,
+            "avg_logprob": -0.12744847978099008,
+            "words": [
+              {
+                "word": " where",
+                "start": 22.06,
+                "end": 22.6,
+                "probability": 0.9921672940254211
+              },
+              {
+                "word": " warmer",
+                "start": 22.6,
+                "end": 22.96,
+                "probability": 0.996498703956604
+              },
+              {
+                "word": " water",
+                "start": 22.96,
+                "end": 23.42,
+                "probability": 0.999553382396698
+              },
+              {
+                "word": " emerged",
+                "start": 23.42,
+                "end": 23.86,
+                "probability": 0.9968346953392029
+              },
+              {
+                "word": " from",
+                "start": 23.86,
+                "end": 24.14,
+                "probability": 0.9988621473312378
+              },
+              {
+                "word": " the",
+                "start": 24.14,
+                "end": 24.26,
+                "probability": 0.998542308807373
+              },
+              {
+                "word": " rock.",
+                "start": 24.26,
+                "end": 24.52,
+                "probability": 0.997490406036377
+              }
+            ]
+          },
+          {
+            "text": " The nearby footage here is other octopuses.",
+            "start": 25.52,
+            "end": 28.1,
+            "avg_logprob": -0.12744847978099008,
+            "words": [
+              {
+                "word": " The",
+                "start": 25.52,
+                "end": 25.72,
+                "probability": 0.9954730868339539
+              },
+              {
+                "word": " nearby",
+                "start": 25.72,
+                "end": 25.98,
+                "probability": 0.9968681931495667
+              },
+              {
+                "word": " footage",
+                "start": 25.98,
+                "end": 26.38,
+                "probability": 0.9985533356666565
+              },
+              {
+                "word": " here",
+                "start": 26.38,
+                "end": 26.76,
+                "probability": 0.9907981157302856
+              },
+              {
+                "word": " is",
+                "start": 26.76,
+                "end": 27.1,
+                "probability": 0.9888039231300354
+              },
+              {
+                "word": " other",
+                "start": 27.1,
+                "end": 27.42,
+                "probability": 0.9984367489814758
+              },
+              {
+                "word": " octopuses.",
+                "start": 27.42,
+                "end": 28.1,
+                "probability": 0.9984455307324728
+              }
+            ]
+          },
+          {
+            "text": " Not that particular garden,",
+            "start": 29.1,
+            "end": 30.82,
+            "avg_logprob": -0.08530189708257332,
+            "words": [
+              {
+                "word": " Not",
+                "start": 29.1,
+                "end": 29.46,
+                "probability": 0.5522299408912659
+              },
+              {
+                "word": " that",
+                "start": 29.46,
+                "end": 29.8,
+                "probability": 0.9929603934288025
+              },
+              {
+                "word": " particular",
+                "start": 29.8,
+                "end": 30.26,
+                "probability": 0.9970287680625916
+              },
+              {
+                "word": " garden,",
+                "start": 30.26,
+                "end": 30.82,
+                "probability": 0.9788950681686401
+              }
+            ]
+          },
+          {
+            "text": " but the study revealed an important clue.",
+            "start": 31.6,
+            "end": 34.18,
+            "avg_logprob": -0.08530189708257332,
+            "words": [
+              {
+                "word": " but",
+                "start": 31.6,
+                "end": 32.02,
+                "probability": 0.9875583648681641
+              },
+              {
+                "word": " the",
+                "start": 32.02,
+                "end": 32.16,
+                "probability": 0.9943650960922241
+              },
+              {
+                "word": " study",
+                "start": 32.16,
+                "end": 32.52,
+                "probability": 0.9983463287353516
+              },
+              {
+                "word": " revealed",
+                "start": 32.52,
+                "end": 33.06,
+                "probability": 0.9964930415153503
+              },
+              {
+                "word": " an",
+                "start": 33.06,
+                "end": 33.3,
+                "probability": 0.9970027804374695
+              },
+              {
+                "word": " important",
+                "start": 33.3,
+                "end": 33.72,
+                "probability": 0.9992825388908386
+              },
+              {
+                "word": " clue.",
+                "start": 33.72,
+                "end": 34.18,
+                "probability": 0.9978634715080261
+              }
+            ]
+          },
+          {
+            "text": " The cold, deep ocean is not uniform.",
+            "start": 35.28,
+            "end": 37.48,
+            "avg_logprob": -0.08530189708257332,
+            "words": [
+              {
+                "word": " The",
+                "start": 35.28,
+                "end": 35.44,
+                "probability": 0.9408076405525208
+              },
+              {
+                "word": " cold,",
+                "start": 35.44,
+                "end": 35.74,
+                "probability": 0.9627837538719177
+              },
+              {
+                "word": " deep",
+                "start": 35.84,
+                "end": 36.02,
+                "probability": 0.998965859413147
+              },
+              {
+                "word": " ocean",
+                "start": 36.02,
+                "end": 36.42,
+                "probability": 0.9954860806465149
+              },
+              {
+                "word": " is",
+                "start": 36.42,
+                "end": 36.7,
+                "probability": 0.9935512542724609
+              },
+              {
+                "word": " not",
+                "start": 36.7,
+                "end": 36.92,
+                "probability": 0.9989232420921326
+              },
+              {
+                "word": " uniform.",
+                "start": 36.92,
+                "end": 37.48,
+                "probability": 0.9972231388092041
+              }
+            ]
+          },
+          {
+            "text": " A small patch of warmth can matter.",
+            "start": 38.58,
+            "end": 40.5,
+            "avg_logprob": -0.08530189708257332,
+            "words": [
+              {
+                "word": " A",
+                "start": 38.58,
+                "end": 38.78,
+                "probability": 0.9920914173126221
+              },
+              {
+                "word": " small",
+                "start": 38.78,
+                "end": 39.1,
+                "probability": 0.998559296131134
+              },
+              {
+                "word": " patch",
+                "start": 39.1,
+                "end": 39.42,
+                "probability": 0.9984239339828491
+              },
+              {
+                "word": " of",
+                "start": 39.42,
+                "end": 39.62,
+                "probability": 0.9990589022636414
+              },
+              {
+                "word": " warmth",
+                "start": 39.62,
+                "end": 39.9,
+                "probability": 0.9982617497444153
+              },
+              {
+                "word": " can",
+                "start": 39.9,
+                "end": 40.14,
+                "probability": 0.9982501864433289
+              },
+              {
+                "word": " matter.",
+                "start": 40.14,
+                "end": 40.5,
+                "probability": 0.9994329810142517
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "Now comes the unexpected part.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Not every deep sea octopus waits as long.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "At a different location off California,",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "scientists studied another species",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "near warm springs on the sea floor.",
+            "match_fraction": 0.7143,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Thousands of octopuses gathered there.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The animals concentrated around places",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "where warmer water emerged from the rock.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.025
+          },
+          {
+            "text": "The nearby footage here is other octopuses,",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "not that particular garden.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "But the study revealed an important clue:",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "the cold deep ocean is not uniform.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "A small patch of warmth can matter.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      },
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "67a61c80ddbe69a25e29297d82e78f7ed4d02f5cb88d4d702a227ffc8f2d4256",
+        "preview_sha256": "5ee834cd3b10e2709c90499fa2f39f4c104748c4a8ec594af352932ece61b809",
+        "voice_sha256": "1613eb5d1b058b43eb146b657c2f7c9daef46e2f42f6357099d68c01afc46201",
+        "script_wer": 0.0706,
+        "caption_match_fraction": 0.9294,
+        "max_caption_offset_seconds": 0.725,
+        "min_cue_match_fraction": 0.5,
+        "signal": {
+          "lufs": -17.15,
+          "true_peak_dbfs": -1.3,
+          "longest_silence_s": 1.15,
+          "duration_s": 41.0026875
+        },
+        "transcript": "researchers monitored developing eggs. At that warm spring nursery, they estimated a brooding period of about 1.8 years. That is still an incredibly long time, but it is shorter than 53 months. The species and locations are different, so those numbers are not a controlled test of temperature on the same animal. The warm spring study itself links warmth. With faster development in that nursery, suddenly where an octopus lays its eggs can be as important as how it guards them.",
+        "segments": [
+          {
+            "text": " researchers monitored developing eggs. At that warm spring nursery, they estimated a",
+            "start": 0.0,
+            "end": 7.54,
+            "avg_logprob": -0.15957808414021055,
+            "words": [
+              {
+                "word": " researchers",
+                "start": 0.0,
+                "end": 0.78,
+                "probability": 0.018753327429294586
+              },
+              {
+                "word": " monitored",
+                "start": 0.78,
+                "end": 1.6,
+                "probability": 0.7394593954086304
+              },
+              {
+                "word": " developing",
+                "start": 1.6,
+                "end": 2.22,
+                "probability": 0.9377043843269348
+              },
+              {
+                "word": " eggs.",
+                "start": 2.22,
+                "end": 2.72,
+                "probability": 0.9922544956207275
+              },
+              {
+                "word": " At",
+                "start": 3.9,
+                "end": 4.0,
+                "probability": 0.9648580551147461
+              },
+              {
+                "word": " that",
+                "start": 4.0,
+                "end": 4.26,
+                "probability": 0.9746836423873901
+              },
+              {
+                "word": " warm",
+                "start": 4.26,
+                "end": 4.56,
+                "probability": 0.6194389462471008
+              },
+              {
+                "word": " spring",
+                "start": 4.56,
+                "end": 4.9,
+                "probability": 0.9523441195487976
+              },
+              {
+                "word": " nursery,",
+                "start": 4.9,
+                "end": 5.4,
+                "probability": 0.9931309819221497
+              },
+              {
+                "word": " they",
+                "start": 6.68,
+                "end": 6.72,
+                "probability": 0.9867983460426331
+              },
+              {
+                "word": " estimated",
+                "start": 6.72,
+                "end": 7.26,
+                "probability": 0.9913350939750671
+              },
+              {
+                "word": " a",
+                "start": 7.26,
+                "end": 7.54,
+                "probability": 0.9965092539787292
+              }
+            ]
+          },
+          {
+            "text": " brooding period of about 1.8 years. That is still an incredibly long time, but it",
+            "start": 7.54,
+            "end": 15.48,
+            "avg_logprob": -0.15957808414021055,
+            "words": [
+              {
+                "word": " brooding",
+                "start": 7.54,
+                "end": 7.88,
+                "probability": 0.9809563755989075
+              },
+              {
+                "word": " period",
+                "start": 7.88,
+                "end": 8.32,
+                "probability": 0.9884139895439148
+              },
+              {
+                "word": " of",
+                "start": 8.32,
+                "end": 9.52,
+                "probability": 0.8942782282829285
+              },
+              {
+                "word": " about",
+                "start": 9.52,
+                "end": 9.74,
+                "probability": 0.9845654368400574
+              },
+              {
+                "word": " 1",
+                "start": 9.74,
+                "end": 10.1,
+                "probability": 0.9735655784606934
+              },
+              {
+                "word": ".8",
+                "start": 10.1,
+                "end": 10.6,
+                "probability": 0.9940322935581207
+              },
+              {
+                "word": " years.",
+                "start": 10.6,
+                "end": 10.96,
+                "probability": 0.9914212822914124
+              },
+              {
+                "word": " That",
+                "start": 12.0,
+                "end": 12.24,
+                "probability": 0.9813491702079773
+              },
+              {
+                "word": " is",
+                "start": 12.24,
+                "end": 12.4,
+                "probability": 0.9868528246879578
+              },
+              {
+                "word": " still",
+                "start": 12.4,
+                "end": 12.58,
+                "probability": 0.9885741472244263
+              },
+              {
+                "word": " an",
+                "start": 12.58,
+                "end": 12.74,
+                "probability": 0.9908502101898193
+              },
+              {
+                "word": " incredibly",
+                "start": 12.74,
+                "end": 13.3,
+                "probability": 0.9947432279586792
+              },
+              {
+                "word": " long",
+                "start": 13.3,
+                "end": 13.7,
+                "probability": 0.9983905553817749
+              },
+              {
+                "word": " time,",
+                "start": 13.7,
+                "end": 14.18,
+                "probability": 0.9988893866539001
+              },
+              {
+                "word": " but",
+                "start": 15.18,
+                "end": 15.4,
+                "probability": 0.997771680355072
+              },
+              {
+                "word": " it",
+                "start": 15.4,
+                "end": 15.48,
+                "probability": 0.9825291633605957
+              }
+            ]
+          },
+          {
+            "text": " is shorter than 53 months. The species and locations are different, so those",
+            "start": 15.48,
+            "end": 22.14,
+            "avg_logprob": -0.15957808414021055,
+            "words": [
+              {
+                "word": " is",
+                "start": 15.48,
+                "end": 15.68,
+                "probability": 0.9917904138565063
+              },
+              {
+                "word": " shorter",
+                "start": 15.68,
+                "end": 15.98,
+                "probability": 0.9981666803359985
+              },
+              {
+                "word": " than",
+                "start": 15.98,
+                "end": 16.28,
+                "probability": 0.9943878054618835
+              },
+              {
+                "word": " 53",
+                "start": 16.28,
+                "end": 16.72,
+                "probability": 0.9912665486335754
+              },
+              {
+                "word": " months.",
+                "start": 16.72,
+                "end": 17.2,
+                "probability": 0.9956138134002686
+              },
+              {
+                "word": " The",
+                "start": 18.36,
+                "end": 18.52,
+                "probability": 0.9918264150619507
+              },
+              {
+                "word": " species",
+                "start": 18.52,
+                "end": 18.96,
+                "probability": 0.9965884685516357
+              },
+              {
+                "word": " and",
+                "start": 18.96,
+                "end": 19.22,
+                "probability": 0.9955716133117676
+              },
+              {
+                "word": " locations",
+                "start": 19.22,
+                "end": 19.78,
+                "probability": 0.9849779605865479
+              },
+              {
+                "word": " are",
+                "start": 19.78,
+                "end": 20.14,
+                "probability": 0.9986686706542969
+              },
+              {
+                "word": " different,",
+                "start": 20.14,
+                "end": 20.64,
+                "probability": 0.9978160858154297
+              },
+              {
+                "word": " so",
+                "start": 21.36,
+                "end": 21.9,
+                "probability": 0.9964014291763306
+              },
+              {
+                "word": " those",
+                "start": 21.9,
+                "end": 22.14,
+                "probability": 0.9930137991905212
+              }
+            ]
+          },
+          {
+            "text": " numbers are not a controlled test of temperature on the same animal. The warm",
+            "start": 22.14,
+            "end": 28.36,
+            "avg_logprob": -0.15957808414021055,
+            "words": [
+              {
+                "word": " numbers",
+                "start": 22.14,
+                "end": 22.52,
+                "probability": 0.9987918734550476
+              },
+              {
+                "word": " are",
+                "start": 22.52,
+                "end": 22.8,
+                "probability": 0.9963800311088562
+              },
+              {
+                "word": " not",
+                "start": 22.8,
+                "end": 22.96,
+                "probability": 0.9990010857582092
+              },
+              {
+                "word": " a",
+                "start": 22.96,
+                "end": 23.08,
+                "probability": 0.9973315000534058
+              },
+              {
+                "word": " controlled",
+                "start": 23.08,
+                "end": 23.48,
+                "probability": 0.992982029914856
+              },
+              {
+                "word": " test",
+                "start": 23.48,
+                "end": 24.04,
+                "probability": 0.9974020719528198
+              },
+              {
+                "word": " of",
+                "start": 24.04,
+                "end": 25.2,
+                "probability": 0.9325015544891357
+              },
+              {
+                "word": " temperature",
+                "start": 25.2,
+                "end": 25.64,
+                "probability": 0.9922115802764893
+              },
+              {
+                "word": " on",
+                "start": 25.64,
+                "end": 25.94,
+                "probability": 0.9943147301673889
+              },
+              {
+                "word": " the",
+                "start": 25.94,
+                "end": 26.1,
+                "probability": 0.9985291957855225
+              },
+              {
+                "word": " same",
+                "start": 26.1,
+                "end": 26.4,
+                "probability": 0.9991914629936218
+              },
+              {
+                "word": " animal.",
+                "start": 26.4,
+                "end": 26.9,
+                "probability": 0.9980879426002502
+              },
+              {
+                "word": " The",
+                "start": 27.84,
+                "end": 28.1,
+                "probability": 0.9910842180252075
+              },
+              {
+                "word": " warm",
+                "start": 28.1,
+                "end": 28.36,
+                "probability": 0.7480313181877136
+              }
+            ]
+          },
+          {
+            "text": " spring study itself links warmth. With faster development in that nursery,",
+            "start": 28.36,
+            "end": 33.5,
+            "avg_logprob": -0.1685030303067631,
+            "words": [
+              {
+                "word": " spring",
+                "start": 28.36,
+                "end": 28.64,
+                "probability": 0.1266251504421234
+              },
+              {
+                "word": " study",
+                "start": 28.64,
+                "end": 29.04,
+                "probability": 0.9368083477020264
+              },
+              {
+                "word": " itself",
+                "start": 29.04,
+                "end": 29.4,
+                "probability": 0.9957992434501648
+              },
+              {
+                "word": " links",
+                "start": 29.4,
+                "end": 29.76,
+                "probability": 0.9565862417221069
+              },
+              {
+                "word": " warmth.",
+                "start": 29.76,
+                "end": 30.22,
+                "probability": 0.9982936978340149
+              },
+              {
+                "word": " With",
+                "start": 31.3,
+                "end": 31.48,
+                "probability": 0.9870645999908447
+              },
+              {
+                "word": " faster",
+                "start": 31.48,
+                "end": 31.96,
+                "probability": 0.9942348599433899
+              },
+              {
+                "word": " development",
+                "start": 31.96,
+                "end": 32.44,
+                "probability": 0.9980000853538513
+              },
+              {
+                "word": " in",
+                "start": 32.44,
+                "end": 32.8,
+                "probability": 0.9925171136856079
+              },
+              {
+                "word": " that",
+                "start": 32.8,
+                "end": 33.02,
+                "probability": 0.9897246360778809
+              },
+              {
+                "word": " nursery,",
+                "start": 33.02,
+                "end": 33.5,
+                "probability": 0.9980674386024475
+              }
+            ]
+          },
+          {
+            "text": " suddenly where an octopus lays its eggs can be as important as how it guards them.",
+            "start": 35.06,
+            "end": 40.34,
+            "avg_logprob": -0.1685030303067631,
+            "words": [
+              {
+                "word": " suddenly",
+                "start": 35.06,
+                "end": 35.06,
+                "probability": 0.9966332316398621
+              },
+              {
+                "word": " where",
+                "start": 35.06,
+                "end": 35.46,
+                "probability": 0.7050670385360718
+              },
+              {
+                "word": " an",
+                "start": 35.46,
+                "end": 35.56,
+                "probability": 0.9904223680496216
+              },
+              {
+                "word": " octopus",
+                "start": 35.56,
+                "end": 36.02,
+                "probability": 0.986906111240387
+              },
+              {
+                "word": " lays",
+                "start": 36.02,
+                "end": 36.3,
+                "probability": 0.9954706430435181
+              },
+              {
+                "word": " its",
+                "start": 36.3,
+                "end": 36.54,
+                "probability": 0.9805423021316528
+              },
+              {
+                "word": " eggs",
+                "start": 36.54,
+                "end": 36.96,
+                "probability": 0.9943139553070068
+              },
+              {
+                "word": " can",
+                "start": 36.96,
+                "end": 38.18,
+                "probability": 0.6970980763435364
+              },
+              {
+                "word": " be",
+                "start": 38.18,
+                "end": 38.38,
+                "probability": 0.9984857439994812
+              },
+              {
+                "word": " as",
+                "start": 38.38,
+                "end": 38.56,
+                "probability": 0.9973364472389221
+              },
+              {
+                "word": " important",
+                "start": 38.56,
+                "end": 39.04,
+                "probability": 0.9987050294876099
+              },
+              {
+                "word": " as",
+                "start": 39.04,
+                "end": 39.38,
+                "probability": 0.995707631111145
+              },
+              {
+                "word": " how",
+                "start": 39.38,
+                "end": 39.58,
+                "probability": 0.9970274567604065
+              },
+              {
+                "word": " it",
+                "start": 39.58,
+                "end": 39.72,
+                "probability": 0.9978628754615784
+              },
+              {
+                "word": " guards",
+                "start": 39.72,
+                "end": 40.06,
+                "probability": 0.9976586103439331
+              },
+              {
+                "word": " them.",
+                "start": 40.06,
+                "end": 40.34,
+                "probability": 0.9983668923377991
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "The researchers monitored developing eggs",
+            "match_fraction": 0.8,
+            "max_offset_s": 0
+          },
+          {
+            "text": "at that warm spring nursery.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "They estimated a brooding period",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "of about one point eight years.",
+            "match_fraction": 0.5,
+            "max_offset_s": 0.695
+          },
+          {
+            "text": "That is still an incredibly long time.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "But it is shorter than fifty-three months.",
+            "match_fraction": 0.75,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The species and locations are different,",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "so those numbers are not a controlled test",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "of temperature on the same animal.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.625
+          },
+          {
+            "text": "The warm spring study itself links warmth",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "with faster development in that nursery.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Suddenly, where an octopus lays its eggs",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "can be as important as how it guards them.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.725
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      },
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "c7069e907de868070edafc1e8c0c32f07fe35ad04ced35562b7f31f58e6fc564",
+        "preview_sha256": "1006f5157aeb0d88cab64306fdd4f4bb3621748f6f187b3138f92d965a10d4e7",
+        "voice_sha256": "ef94fc9bd43a6f949e3cc08143ec9907b25a9956e07b3e2f268c97c31169414a",
+        "script_wer": 0.0353,
+        "caption_match_fraction": 0.9765,
+        "max_caption_offset_seconds": 0.235,
+        "min_cue_match_fraction": 0.8571,
+        "signal": {
+          "lufs": -17.16,
+          "true_peak_dbfs": -1.25,
+          "longest_silence_s": 1.15,
+          "duration_s": 43.2
+        },
+        "transcript": "Two separate studies offer two answers to the problem of raising young in darkness. One reveals what prolonged protection can look like in the cold deep ocean. The other reveals how a warm micro habitat can change the time available for development. The animals here are real octopuses, but their footage comes from separate divies. The lesson is not that one mother failed. And another discovered a perfect solution. Both studies reveal different strategies for surviving an unforgiving environment. In the deep, even time becomes habitat.",
+        "segments": [
+          {
+            "text": " Two separate studies offer two answers",
+            "start": 0.0,
+            "end": 2.46,
+            "avg_logprob": -0.2668880923934605,
+            "words": [
+              {
+                "word": " Two",
+                "start": 0.0,
+                "end": 0.58,
+                "probability": 0.9417179822921753
+              },
+              {
+                "word": " separate",
+                "start": 0.58,
+                "end": 0.96,
+                "probability": 0.9879611134529114
+              },
+              {
+                "word": " studies",
+                "start": 0.96,
+                "end": 1.38,
+                "probability": 0.997525155544281
+              },
+              {
+                "word": " offer",
+                "start": 1.38,
+                "end": 1.64,
+                "probability": 0.9802053570747375
+              },
+              {
+                "word": " two",
+                "start": 1.64,
+                "end": 1.94,
+                "probability": 0.9913575649261475
+              },
+              {
+                "word": " answers",
+                "start": 1.94,
+                "end": 2.46,
+                "probability": 0.9976773858070374
+              }
+            ]
+          },
+          {
+            "text": " to the problem of raising young in darkness.",
+            "start": 3.24,
+            "end": 5.86,
+            "avg_logprob": -0.2668880923934605,
+            "words": [
+              {
+                "word": " to",
+                "start": 3.24,
+                "end": 3.72,
+                "probability": 0.4529705047607422
+              },
+              {
+                "word": " the",
+                "start": 3.72,
+                "end": 3.84,
+                "probability": 0.9884864091873169
+              },
+              {
+                "word": " problem",
+                "start": 3.84,
+                "end": 4.18,
+                "probability": 0.9962313771247864
+              },
+              {
+                "word": " of",
+                "start": 4.18,
+                "end": 4.38,
+                "probability": 0.9988818764686584
+              },
+              {
+                "word": " raising",
+                "start": 4.38,
+                "end": 4.76,
+                "probability": 0.9907070398330688
+              },
+              {
+                "word": " young",
+                "start": 4.76,
+                "end": 5.18,
+                "probability": 0.9969947338104248
+              },
+              {
+                "word": " in",
+                "start": 5.18,
+                "end": 5.4,
+                "probability": 0.9857181310653687
+              },
+              {
+                "word": " darkness.",
+                "start": 5.4,
+                "end": 5.86,
+                "probability": 0.991753339767456
+              }
+            ]
+          },
+          {
+            "text": " One reveals what prolonged protection",
+            "start": 6.94,
+            "end": 9.02,
+            "avg_logprob": -0.2668880923934605,
+            "words": [
+              {
+                "word": " One",
+                "start": 6.94,
+                "end": 7.24,
+                "probability": 0.9962221384048462
+              },
+              {
+                "word": " reveals",
+                "start": 7.24,
+                "end": 7.68,
+                "probability": 0.9991118311882019
+              },
+              {
+                "word": " what",
+                "start": 7.68,
+                "end": 7.96,
+                "probability": 0.9968580007553101
+              },
+              {
+                "word": " prolonged",
+                "start": 7.96,
+                "end": 8.38,
+                "probability": 0.9978263974189758
+              },
+              {
+                "word": " protection",
+                "start": 8.38,
+                "end": 9.02,
+                "probability": 0.9966313242912292
+              }
+            ]
+          },
+          {
+            "text": " can look like in the cold deep ocean.",
+            "start": 9.72,
+            "end": 11.96,
+            "avg_logprob": -0.2668880923934605,
+            "words": [
+              {
+                "word": " can",
+                "start": 9.72,
+                "end": 10.18,
+                "probability": 0.9888482093811035
+              },
+              {
+                "word": " look",
+                "start": 10.18,
+                "end": 10.38,
+                "probability": 0.9988952875137329
+              },
+              {
+                "word": " like",
+                "start": 10.38,
+                "end": 10.64,
+                "probability": 0.9991642236709595
+              },
+              {
+                "word": " in",
+                "start": 10.64,
+                "end": 10.8,
+                "probability": 0.9973061084747314
+              },
+              {
+                "word": " the",
+                "start": 10.8,
+                "end": 10.92,
+                "probability": 0.9908558130264282
+              },
+              {
+                "word": " cold",
+                "start": 10.92,
+                "end": 11.22,
+                "probability": 0.9888936877250671
+              },
+              {
+                "word": " deep",
+                "start": 11.22,
+                "end": 11.52,
+                "probability": 0.4915043115615845
+              },
+              {
+                "word": " ocean.",
+                "start": 11.52,
+                "end": 11.96,
+                "probability": 0.9950807094573975
+              }
+            ]
+          },
+          {
+            "text": " The other reveals how a warm micro habitat",
+            "start": 13.02,
+            "end": 15.6,
+            "avg_logprob": -0.2668880923934605,
+            "words": [
+              {
+                "word": " The",
+                "start": 13.02,
+                "end": 13.22,
+                "probability": 0.9960460066795349
+              },
+              {
+                "word": " other",
+                "start": 13.22,
+                "end": 13.44,
+                "probability": 0.9995902180671692
+              },
+              {
+                "word": " reveals",
+                "start": 13.44,
+                "end": 13.88,
+                "probability": 0.9985483288764954
+              },
+              {
+                "word": " how",
+                "start": 13.88,
+                "end": 14.12,
+                "probability": 0.997734546661377
+              },
+              {
+                "word": " a",
+                "start": 14.12,
+                "end": 14.26,
+                "probability": 0.995912492275238
+              },
+              {
+                "word": " warm",
+                "start": 14.26,
+                "end": 14.64,
+                "probability": 0.9986400008201599
+              },
+              {
+                "word": " micro",
+                "start": 14.64,
+                "end": 15.08,
+                "probability": 0.9746237397193909
+              },
+              {
+                "word": " habitat",
+                "start": 15.08,
+                "end": 15.6,
+                "probability": 0.17739874124526978
+              }
+            ]
+          },
+          {
+            "text": " can change the time available for development.",
+            "start": 16.36,
+            "end": 19.08,
+            "avg_logprob": -0.2668880923934605,
+            "words": [
+              {
+                "word": " can",
+                "start": 16.36,
+                "end": 16.86,
+                "probability": 0.9895732998847961
+              },
+              {
+                "word": " change",
+                "start": 16.86,
+                "end": 17.2,
+                "probability": 0.9995805621147156
+              },
+              {
+                "word": " the",
+                "start": 17.2,
+                "end": 17.46,
+                "probability": 0.9995872378349304
+              },
+              {
+                "word": " time",
+                "start": 17.46,
+                "end": 17.82,
+                "probability": 0.9994447827339172
+              },
+              {
+                "word": " available",
+                "start": 17.82,
+                "end": 18.24,
+                "probability": 0.9985867738723755
+              },
+              {
+                "word": " for",
+                "start": 18.24,
+                "end": 18.6,
+                "probability": 0.9992044568061829
+              },
+              {
+                "word": " development.",
+                "start": 18.6,
+                "end": 19.08,
+                "probability": 0.9980633854866028
+              }
+            ]
+          },
+          {
+            "text": " The animals here are real octopuses,",
+            "start": 20.1,
+            "end": 22.42,
+            "avg_logprob": -0.2668880923934605,
+            "words": [
+              {
+                "word": " The",
+                "start": 20.1,
+                "end": 20.36,
+                "probability": 0.9958900809288025
+              },
+              {
+                "word": " animals",
+                "start": 20.36,
+                "end": 20.74,
+                "probability": 0.9975727200508118
+              },
+              {
+                "word": " here",
+                "start": 20.74,
+                "end": 21.1,
+                "probability": 0.9948745369911194
+              },
+              {
+                "word": " are",
+                "start": 21.1,
+                "end": 21.46,
+                "probability": 0.9927220940589905
+              },
+              {
+                "word": " real",
+                "start": 21.46,
+                "end": 21.76,
+                "probability": 0.9979223608970642
+              },
+              {
+                "word": " octopuses,",
+                "start": 21.76,
+                "end": 22.42,
+                "probability": 0.9912642041842142
+              }
+            ]
+          },
+          {
+            "text": " but their footage comes from separate divies.",
+            "start": 23.0,
+            "end": 25.8,
+            "avg_logprob": -0.2668880923934605,
+            "words": [
+              {
+                "word": " but",
+                "start": 23.0,
+                "end": 23.7,
+                "probability": 0.997141420841217
+              },
+              {
+                "word": " their",
+                "start": 23.7,
+                "end": 23.86,
+                "probability": 0.9901249408721924
+              },
+              {
+                "word": " footage",
+                "start": 23.86,
+                "end": 24.24,
+                "probability": 0.9981527924537659
+              },
+              {
+                "word": " comes",
+                "start": 24.24,
+                "end": 24.56,
+                "probability": 0.9969141483306885
+              },
+              {
+                "word": " from",
+                "start": 24.56,
+                "end": 24.84,
+                "probability": 0.9993634819984436
+              },
+              {
+                "word": " separate",
+                "start": 24.84,
+                "end": 25.24,
+                "probability": 0.9976477026939392
+              },
+              {
+                "word": " divies.",
+                "start": 25.24,
+                "end": 25.8,
+                "probability": 0.6312686204910278
+              }
+            ]
+          },
+          {
+            "text": " The lesson is not that one mother failed.",
+            "start": 26.74,
+            "end": 28.96,
+            "avg_logprob": -0.2668880923934605,
+            "words": [
+              {
+                "word": " The",
+                "start": 26.74,
+                "end": 27.02,
+                "probability": 0.9960682392120361
+              },
+              {
+                "word": " lesson",
+                "start": 27.02,
+                "end": 27.28,
+                "probability": 0.9987541437149048
+              },
+              {
+                "word": " is",
+                "start": 27.28,
+                "end": 27.52,
+                "probability": 0.9992353916168213
+              },
+              {
+                "word": " not",
+                "start": 27.52,
+                "end": 27.76,
+                "probability": 0.9979034662246704
+              },
+              {
+                "word": " that",
+                "start": 27.76,
+                "end": 27.96,
+                "probability": 0.9987978935241699
+              },
+              {
+                "word": " one",
+                "start": 27.96,
+                "end": 28.24,
+                "probability": 0.9938589930534363
+              },
+              {
+                "word": " mother",
+                "start": 28.24,
+                "end": 28.5,
+                "probability": 0.9976990818977356
+              },
+              {
+                "word": " failed.",
+                "start": 28.5,
+                "end": 28.96,
+                "probability": 0.9993502497673035
+              }
+            ]
+          },
+          {
+            "text": " And another discovered a perfect solution.",
+            "start": 29.96,
+            "end": 32.24,
+            "avg_logprob": -0.3499409959122941,
+            "words": [
+              {
+                "word": " And",
+                "start": 29.82,
+                "end": 30.22,
+                "probability": 0.07773850113153458
+              },
+              {
+                "word": " another",
+                "start": 30.22,
+                "end": 30.56,
+                "probability": 0.9758400321006775
+              },
+              {
+                "word": " discovered",
+                "start": 30.56,
+                "end": 31.06,
+                "probability": 0.992074728012085
+              },
+              {
+                "word": " a",
+                "start": 31.06,
+                "end": 31.3,
+                "probability": 0.9972221851348877
+              },
+              {
+                "word": " perfect",
+                "start": 31.3,
+                "end": 31.58,
+                "probability": 0.9936954379081726
+              },
+              {
+                "word": " solution.",
+                "start": 31.58,
+                "end": 32.24,
+                "probability": 0.9987677335739136
+              }
+            ]
+          },
+          {
+            "text": " Both studies reveal different strategies",
+            "start": 33.46,
+            "end": 35.52,
+            "avg_logprob": -0.3499409959122941,
+            "words": [
+              {
+                "word": " Both",
+                "start": 33.46,
+                "end": 33.64,
+                "probability": 0.9950904846191406
+              },
+              {
+                "word": " studies",
+                "start": 33.64,
+                "end": 34.04,
+                "probability": 0.9984525442123413
+              },
+              {
+                "word": " reveal",
+                "start": 34.04,
+                "end": 34.44,
+                "probability": 0.7423510551452637
+              },
+              {
+                "word": " different",
+                "start": 34.44,
+                "end": 34.88,
+                "probability": 0.9989475607872009
+              },
+              {
+                "word": " strategies",
+                "start": 34.88,
+                "end": 35.52,
+                "probability": 0.9985711574554443
+              }
+            ]
+          },
+          {
+            "text": " for surviving an unforgiving environment.",
+            "start": 36.52,
+            "end": 38.9,
+            "avg_logprob": -0.3499409959122941,
+            "words": [
+              {
+                "word": " for",
+                "start": 36.36,
+                "end": 36.76,
+                "probability": 0.3570307791233063
+              },
+              {
+                "word": " surviving",
+                "start": 36.76,
+                "end": 37.22,
+                "probability": 0.9971145391464233
+              },
+              {
+                "word": " an",
+                "start": 37.22,
+                "end": 37.54,
+                "probability": 0.9883521199226379
+              },
+              {
+                "word": " unforgiving",
+                "start": 37.54,
+                "end": 38.34,
+                "probability": 0.9969667196273804
+              },
+              {
+                "word": " environment.",
+                "start": 38.34,
+                "end": 38.9,
+                "probability": 0.9977428913116455
+              }
+            ]
+          },
+          {
+            "text": " In the deep, even time becomes habitat.",
+            "start": 40.18,
+            "end": 42.36,
+            "avg_logprob": -0.3499409959122941,
+            "words": [
+              {
+                "word": " In",
+                "start": 40.18,
+                "end": 40.3,
+                "probability": 0.9922323226928711
+              },
+              {
+                "word": " the",
+                "start": 40.3,
+                "end": 40.42,
+                "probability": 0.9899925589561462
+              },
+              {
+                "word": " deep,",
+                "start": 40.42,
+                "end": 40.74,
+                "probability": 0.9870952367782593
+              },
+              {
+                "word": " even",
+                "start": 41.06,
+                "end": 41.2,
+                "probability": 0.9978982210159302
+              },
+              {
+                "word": " time",
+                "start": 41.2,
+                "end": 41.56,
+                "probability": 0.997080385684967
+              },
+              {
+                "word": " becomes",
+                "start": 41.56,
+                "end": 41.94,
+                "probability": 0.9905924201011658
+              },
+              {
+                "word": " habitat.",
+                "start": 41.94,
+                "end": 42.36,
+                "probability": 0.9779324531555176
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "Two separate studies offer two answers",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "to the problem of raising young in darkness.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.04
+          },
+          {
+            "text": "One reveals what prolonged protection",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "can look like in the cold deep ocean.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The other reveals how a warm microhabitat",
+            "match_fraction": 0.8571,
+            "max_offset_s": 0
+          },
+          {
+            "text": "can change the time available for development.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The animals here are real octopuses,",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "but their footage comes from separate dives.",
+            "match_fraction": 0.8571,
+            "max_offset_s": 0.235
+          },
+          {
+            "text": "The lesson is not that one mother failed",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "and another discovered a perfect solution.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Both studies reveal different strategies",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "for surviving an unforgiving environment.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "In the deep, even time becomes habitat.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      }
+    ],
+    "final_signal": {
+      "lufs": -17.22,
+      "true_peak_dbfs": -1.17,
+      "longest_silence_s": 1.15,
+      "duration_s": 288.512
+    },
+    "review_notes": [
+      "Independent local ffmpeg full media decode exited 0; final audio signal independently reproduced exactly. Video Tool returned frames but active model did not support audio playback; no direct audio listening or continuous playback claimed.",
+      "Source-specific NOAA credit and public-domain status checked against the three NOAA source pages and multimedia policy; two separate primary studies verified. Eight source SHA-256s and seven chapter SHA-256s verified. Script and footage provide meaningful new comparative context beyond previous Short; opening Alaska source is reused, with seven additional source clips and non-overlapping cuts within documentary.",
+      "ASR has minor word/number token discrepancies (e.g. with a/where the, seafloor, 53, 1.8, microhabitat, dives); no material factual changes. All chapter WER/coverage/timing and signal pass established gates; direct pronunciation confirmation unavailable.",
+      "A passing fish partly occludes first source shot for about 2 seconds, then clears. Illustrative footage labels retained throughout relevant sections and documented in description. Audio source packet DTS verified strictly increasing; local downsampling emitted several nonfatal rounding warnings, but exact measured signal matched GHA and full media decode passed."
+    ]
+  }
+}
