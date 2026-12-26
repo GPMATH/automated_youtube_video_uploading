@@ -1,0 +1,189 @@
+{
+  "id": "2026-12-26",
+  "producer": "One Bolt Later Documentary Producer",
+  "title": "The Octopus That Waited Four Years",
+  "description": "A deep-sea octopus guarded her eggs for 53 months. A separate study of a warm-spring octopus nursery reveals a very different strategy. Real footage from NOAA expeditions (illustrative, not footage of the record mother or the Davidson Seamount garden unless explicitly identified). AI-generated narration.\n\nResearch: Robison et al., 2014, https://doi.org/10.1371/journal.pone.0103437 ; Barry et al., 2023, https://doi.org/10.1126/sciadv.adg3247 ; https://repository.library.noaa.gov/view/noaa/52346\n\nFootage credits:\nNOAA Ocean Exploration, Seascape Alaska (Nate Kenney, GFOE): https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2306-octopus-nursery/\nNOAA Ocean Exploration, 2023 Shakedown + EXPRESS West Coast Exploration: https://oceanexplorer.noaa.gov/expedition-feature/okeanos-express-ex2301-features-eight-octopus/\nNOAA Ocean Exploration, Windows to the Deep 2019: https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-dailyupdates-july9-media-devoted-mother/\nNo endorsement implied.",
+  "original_contribution": "Contrast two distinct studies of brooding duration and ecological temperature, distinguish observational evidence from inference, explain development and maternal investment, and clearly label footage from separate expeditions.",
+  "narrative_arc": "Cold open with nursery; repeat observations established record; explain cold water development and guarding; reveal warm springs as a distinct strategy; contrast with scientific caveats; resolve how microhabitat changes developmental time.",
+  "voice": "am_michael",
+  "sources": [
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/10/dive12-nursery-640x360-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2306-octopus-nursery/",
+      "credit": "NOAA Ocean Exploration, Seascape Alaska",
+      "rights_evidence": "Official NOAA Ocean Exploration source page caption credit, no copyright designation; NOAA Ocean Exploration media kit https://oceanexplorer.noaa.gov/about/media-kit/ and https://oceanexplorer.noaa.gov/about/kit-specs/ provide public-domain default subject to exceptions. Retain captions and actual credits, remove source audio only, avoid implied endorsement. Independent reviewer must verify before release. Original end-card producer credit Nate Kenney, GFOE; include in description. Use actual ROV footage between seconds 5–52 only."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/04/ex2301-dive04-octopus-1-1920x1080-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/expedition-feature/okeanos-express-ex2301-features-eight-octopus/",
+      "credit": "NOAA Ocean Exploration, 2023 Shakedown + EXPRESS West Coast Exploration",
+      "rights_evidence": "Official NOAA Ocean Exploration source page caption credit, no copyright designation; NOAA Ocean Exploration media kit https://oceanexplorer.noaa.gov/about/media-kit/ and https://oceanexplorer.noaa.gov/about/kit-specs/ provide public-domain default subject to exceptions. Retain captions and actual credits, remove source audio only, avoid implied endorsement. Independent reviewer must verify before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/04/ex2301-dive04-octopus-2-1920x1080-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/expedition-feature/okeanos-express-ex2301-features-eight-octopus/",
+      "credit": "NOAA Ocean Exploration, 2023 Shakedown + EXPRESS West Coast Exploration",
+      "rights_evidence": "Official NOAA Ocean Exploration source page caption credit, no copyright designation; NOAA Ocean Exploration media kit https://oceanexplorer.noaa.gov/about/media-kit/ and https://oceanexplorer.noaa.gov/about/kit-specs/ provide public-domain default subject to exceptions. Retain captions and actual credits, remove source audio only, avoid implied endorsement. Independent reviewer must verify before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/04/ex2301-dive04-octopus-3-1920x1080-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/expedition-feature/okeanos-express-ex2301-features-eight-octopus/",
+      "credit": "NOAA Ocean Exploration, 2023 Shakedown + EXPRESS West Coast Exploration",
+      "rights_evidence": "Official NOAA Ocean Exploration source page caption credit, no copyright designation; NOAA Ocean Exploration media kit https://oceanexplorer.noaa.gov/about/media-kit/ and https://oceanexplorer.noaa.gov/about/kit-specs/ provide public-domain default subject to exceptions. Retain captions and actual credits, remove source audio only, avoid implied endorsement. Independent reviewer must verify before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/04/ex2301-dive04-octopus4-1920x1080-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/expedition-feature/okeanos-express-ex2301-features-eight-octopus/",
+      "credit": "NOAA Ocean Exploration, 2023 Shakedown + EXPRESS West Coast Exploration",
+      "rights_evidence": "Official NOAA Ocean Exploration source page caption credit, no copyright designation; NOAA Ocean Exploration media kit https://oceanexplorer.noaa.gov/about/media-kit/ and https://oceanexplorer.noaa.gov/about/kit-specs/ provide public-domain default subject to exceptions. Retain captions and actual credits, remove source audio only, avoid implied endorsement. Independent reviewer must verify before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/04/ex2301-dive07-octopus1-1920x1080-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/expedition-feature/okeanos-express-ex2301-features-eight-octopus/",
+      "credit": "NOAA Ocean Exploration, 2023 Shakedown + EXPRESS West Coast Exploration",
+      "rights_evidence": "Official NOAA Ocean Exploration source page caption credit, no copyright designation; NOAA Ocean Exploration media kit https://oceanexplorer.noaa.gov/about/media-kit/ and https://oceanexplorer.noaa.gov/about/kit-specs/ provide public-domain default subject to exceptions. Retain captions and actual credits, remove source audio only, avoid implied endorsement. Independent reviewer must verify before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/04/ex2301-dive07-octopus3-1920x1080-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/expedition-feature/okeanos-express-ex2301-features-eight-octopus/",
+      "credit": "NOAA Ocean Exploration, 2023 Shakedown + EXPRESS West Coast Exploration",
+      "rights_evidence": "Official NOAA Ocean Exploration source page caption credit, no copyright designation; NOAA Ocean Exploration media kit https://oceanexplorer.noaa.gov/about/media-kit/ and https://oceanexplorer.noaa.gov/about/kit-specs/ provide public-domain default subject to exceptions. Retain captions and actual credits, remove source audio only, avoid implied endorsement. Independent reviewer must verify before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/07/devoted-mother-1920x1080-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-dailyupdates-july9-media-devoted-mother/",
+      "credit": "NOAA Ocean Exploration, Windows to the Deep 2019",
+      "rights_evidence": "Official NOAA Ocean Exploration source page caption credit, no copyright designation; NOAA Ocean Exploration media kit https://oceanexplorer.noaa.gov/about/media-kit/ and https://oceanexplorer.noaa.gov/about/kit-specs/ provide public-domain default subject to exceptions. Retain captions and actual credits, remove source audio only, avoid implied endorsement. Independent reviewer must verify before release."
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_title": "The question",
+      "lines": [
+        "Imagine spending four years waiting.",
+        "Not for a season to change.",
+        "Not for a migration to begin.",
+        "For your eggs to hatch.",
+        "Far beneath the surface of the ocean,",
+        "a camera finds an octopus on a cliff.",
+        "Pale clusters surround her arms.",
+        "They look almost like stones.",
+        "But these are developing lives.",
+        "This nursery was filmed off Alaska.",
+        "It is not the site of the famous record.",
+        "That story began elsewhere,",
+        "with a question scientists could only answer",
+        "by coming back again and again."
+      ]
+    },
+    {
+      "chapter_title": "The record",
+      "lines": [
+        "In deep water off central California,",
+        "a research team found a female octopus",
+        "clinging to a rocky surface.",
+        "They returned repeatedly over the years.",
+        "The animal was guarding a clutch of eggs.",
+        "The researchers could recognize her.",
+        "The visits continued for fifty-three months.",
+        "That is more than four years.",
+        "When they eventually returned,",
+        "the mother was gone and the eggs were empty.",
+        "They found evidence of successful hatching.",
+        "The long wait was a scientific record,",
+        "not a guess based on a single photograph."
+      ]
+    },
+    {
+      "chapter_title": "Why time slows",
+      "lines": [
+        "What could make an egg take so long?",
+        "The deep sea is often extremely cold.",
+        "These animals do not maintain a warm body",
+        "like a bird or mammal does.",
+        "Their biological processes depend",
+        "in part on the temperature around them.",
+        "At low temperatures,",
+        "development generally becomes slower.",
+        "An egg is more than just a container.",
+        "It is an entire developing system.",
+        "Building a body takes energy and time.",
+        "The mother's job is to protect that process",
+        "while the environment sets its pace."
+      ]
+    },
+    {
+      "chapter_title": "The cost of guarding",
+      "lines": [
+        "The longer an egg takes to develop,",
+        "the longer it remains exposed to risk.",
+        "A brooding octopus guards her clutch.",
+        "She moves water around the eggs,",
+        "helping provide oxygen.",
+        "But investing so much time in one clutch",
+        "also carries an extraordinary cost.",
+        "The scientists did not observe the record",
+        "mother feeding during their visits.",
+        "That is not proof of every unseen moment.",
+        "It does show the extraordinary commitment",
+        "that they could document.",
+        "The ocean offers no guarantee",
+        "that the long investment will pay off."
+      ]
+    },
+    {
+      "chapter_title": "The unexpected alternative",
+      "lines": [
+        "Now comes the unexpected part.",
+        "Not every deep sea octopus waits as long.",
+        "At a different location off California,",
+        "scientists studied another species",
+        "near warm springs on the sea floor.",
+        "Thousands of octopuses gathered there.",
+        "The animals concentrated around places",
+        "where warmer water emerged from the rock.",
+        "The nearby footage here is other octopuses,",
+        "not that particular garden.",
+        "But the study revealed an important clue:",
+        "the cold deep ocean is not uniform.",
+        "A small patch of warmth can matter."
+      ]
+    },
+    {
+      "chapter_title": "A warmer nursery",
+      "lines": [
+        "The researchers monitored developing eggs",
+        "at that warm spring nursery.",
+        "They estimated a brooding period",
+        "of about one point eight years.",
+        "That is still an incredibly long time.",
+        "But it is shorter than fifty-three months.",
+        "The species and locations are different,",
+        "so those numbers are not a controlled test",
+        "of temperature on the same animal.",
+        "The warm spring study itself links warmth",
+        "with faster development in that nursery.",
+        "Suddenly, where an octopus lays its eggs",
+        "can be as important as how it guards them."
+      ]
+    },
+    {
+      "chapter_title": "What the ocean teaches",
+      "lines": [
+        "Two separate studies offer two answers",
+        "to the problem of raising young in darkness.",
+        "One reveals what prolonged protection",
+        "can look like in the cold deep ocean.",
+        "The other reveals how a warm microhabitat",
+        "can change the time available for development.",
+        "The animals here are real octopuses,",
+        "but their footage comes from separate dives.",
+        "The lesson is not that one mother failed",
+        "and another discovered a perfect solution.",
+        "Both studies reveal different strategies",
+        "for surviving an unforgiving environment.",
+        "In the deep, even time becomes habitat."
+      ]
+    }
+  ]
+}
