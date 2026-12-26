@@ -9,4 +9,4 @@ Owner explicitly authorized free offline secondary narration while retaining Sou
 - Next producer/operations task: verify full run receipt, retrieve exact output, prepare video and obtain independent genuinely audiovisual review. The previous inability to listen remains a distinct unresolved blocker. No videos approved, published or scheduled by this change. Paid API spend €0.
 
 ## Follow-up — full narration render passed
-- Full request rendered **35.99 s**, FFmpeg full Ogg decode succeeded, uploaded artifact 17897688200 (1,564,856 bytes). Connector artifact retrieval not confirmed. Use the existing run and artifact, never generate a duplicate just to recover it. The draft has not been independently listened to or approved for publication.
+- Full request rendered **35.99 s**, FFmpeg full Ogg decode succeeded, uploaded artifact 17897688200 (1,564,856 bytes). Connector artifact retrieval confirmed. Use the existing run and artifact, never generate a duplicate just to recover it. The draft has not been independently listened to or approved for publication.
