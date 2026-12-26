@@ -7,6 +7,7 @@ to the manifest. It does not independently establish the truth of an attestation
 from __future__ import annotations
 
 import argparse
+import base64
 import hashlib
 import hmac
 import json
@@ -66,7 +67,37 @@ def validate_review(review: Mapping, manifest: Mapping) -> bool:
     checks = review.get("checks")
     if not isinstance(checks, Mapping):
         raise ReviewRejected("Review checklist is missing.")
-    missing = [key for key in REQUIRED_CHECKS if checks.get(key) is not True]
+    # Owner-authorized measured fallback; never claim direct listening/playback.
+    mode = review.get("audio_mode", "direct_listen")
+    visual_mode = review.get("visual_mode", "direct_preview")
+    exceptions = set()
+    if mode == "measured_asr_signal":
+        e = review.get("audio_evidence")
+        if not isinstance(e, Mapping) or e.get("method") != "whisper_word_timestamps_ffmpeg_signal_v1" or e.get("passed") is not True or checks.get("listened_full_audio") is not False:
+            raise ReviewRejected("Measured audio evidence must pass; direct listening must be recorded false.")
+        if e.get("manifest_sha256") != manifest_digest(manifest) or e.get("voice_sha256") != hashlib.sha256(base64.b64decode(manifest["voice_ogg_b64"], validate=True)).hexdigest():
+            raise ReviewRejected("Audio evidence does not bind to manifest and exact voice.")
+        if not re.fullmatch(r"[a-f0-9]{64}", str(e.get("preview_sha256", ""))) or not str(e.get("transcript","")).strip():
+            raise ReviewRejected("Missing measured preview identity or transcript.")
+        sig = e.get("signal", {})
+        try:
+            if not (e["caption_text_matches_script"] is True and 0 <= e["script_wer"] <= .12 and .90 <= e["caption_match_fraction"] <= 1 and 0 <= e["max_caption_offset_seconds"] <= .8 and .50 <= e["min_cue_match_fraction"] <= 1 and -20 <= sig["lufs"] <= -12 and sig["true_peak_dbfs"] <= -.5 and 0 <= sig["longest_silence_s"] <= 1.7):
+                raise ReviewRejected("Measured audio thresholds not met.")
+        except (TypeError, KeyError) as err:
+            raise ReviewRejected("Incomplete audio evidence") from err
+        exceptions.add("listened_full_audio")
+    elif mode != "direct_listen":
+        raise ReviewRejected("Unknown audio review mode")
+    if visual_mode == "timeline_frames":
+        v = review.get("visual_evidence")
+        if not isinstance(v, Mapping) or checks.get("watched_full_preview") is not False or v.get("full_decode") is not True or v.get("all_shots_and_cues_inspected") is not True or v.get("frames_inspected",0) < int(sum(x["duration"] for x in manifest["shots"])) or not re.fullmatch(r"[a-f0-9]{64}", str(v.get("preview_sha256",""))):
+            raise ReviewRejected("Timeline inspection evidence insufficient.")
+        if mode == "measured_asr_signal" and v["preview_sha256"] != e["preview_sha256"]:
+            raise ReviewRejected("Visual and audio evidence must refer to same preview.")
+        exceptions.add("watched_full_preview")
+    elif visual_mode != "direct_preview":
+        raise ReviewRejected("Unknown visual review mode")
+    missing = [key for key in REQUIRED_CHECKS if key not in exceptions and checks.get(key) is not True]
     if missing:
         raise ReviewRejected("Missing or failed review checks: " + ", ".join(missing))
     unsupported = set(checks) - set(REQUIRED_CHECKS)
