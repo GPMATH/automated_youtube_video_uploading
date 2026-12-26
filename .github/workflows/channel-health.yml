@@ -1,0 +1,30 @@
+name: Read-only channel health
+on:
+  schedule:
+    - cron: '35 10,19 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/channel-health.yml'
+      - 'episodes/compliance/channel_status.py'
+permissions:
+  contents: read
+jobs:
+  health:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check actual YouTube visibility and publication schedule
+        env:
+          YOUTUBE_OAUTH: ${{ secrets.YOUTUBE_OAUTH }}
+        run: python3 episodes/compliance/channel_status.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: channel-health
+          path: ${{ runner.temp }}/channel-status.json
+          if-no-files-found: error
+          retention-days: 30
