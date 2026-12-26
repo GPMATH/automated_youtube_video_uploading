@@ -1,6 +1,6 @@
-# Daily production and scheduled release
+> **New releases from 2026-12-27:** Follow [editorial compliance](../compliance/README.md) in addition to this page. Required: source-linked original graphics, meaningful shot/narrative variation, independent compliance approval sidecar, exact approved preview Actions run and SHA. Use compact-editorial-review and batch preproduction artifacts; do not rely on the older re-render-only workflow description below. The release workflow uploads only approved preview bytes.\n\n# Daily production and scheduled release
 
-The owner authorized automatic publication of up to three approved Shorts daily at 08:00, 12:00 and 21:00 Lithuania local time (Europe/Vilnius). Prepare them in advance. YouTube publishes at the scheduled timestamp even when the laptop is off. Summer time is handled by Python zoneinfo. No late uploads or duplicate retries. Hold failed or unreviewed content; prioritize editorial quality.
+The earlier owner-authorized maximum was three daily Shorts at 08:00, 12:00 and 21:00. Effective Dec 27 the quality pilot targets at most two new Shorts per day at 12:00 and 21:00 Europe/Vilnius; preserve already scheduled videos and count them toward the cap. See EDITORIAL.md. Prepare them in advance. YouTube publishes at the scheduled timestamp even when the laptop is off. Summer time is handled by Python zoneinfo. No late uploads or duplicate retries. Hold failed or unreviewed content; prioritize editorial quality.
 
 ## Producer / independent quality manager
 
