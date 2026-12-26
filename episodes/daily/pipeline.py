@@ -17,6 +17,8 @@ from urllib.error import HTTPError, URLError
 from zoneinfo import ZoneInfo
 
 from quality import validate_review
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"compliance"))
+import graphics as editorial_graphics
 TZ = ZoneInfo("Europe/Vilnius")
 SLOTS = {"0800", "1200", "2100"}
 TOPICS = {"science", "nature", "engineering", "history"}
@@ -101,6 +103,7 @@ def validate(ep, require_review=True):
         if not 0<=x<=1: raise ValueError("Center position")
         total+=dur
     if not 20<=total<=58: raise ValueError("Duration must be 20–58s")
+    editorial_graphics.validate_graphics(ep.get("graphics",[]),total,desc)
     cues=ep["captions"]
     end=0
     for c in cues:
@@ -152,9 +155,11 @@ def render(ep, out, *, approved=True, media_dir=None):
                 else: fetch(s,dest)
                 if not any(x["codec_type"]=="video" for x in probe(dest)["streams"]): raise ValueError("No video")
             files=[]
-            captions=ASS_HEADER
+            enhanced=bool(ep.get("graphics"))
+            captions=editorial_graphics.add_style(ASS_HEADER.replace("Style: Sub,Liberation Sans,56","Style: Sub,Liberation Sans,48")) if enhanced else ASS_HEADER
             for c in ep["captions"]:
-                captions+=event(c["start"],c["end"],"Sub",338,920,c["text"])
+                captions+=event(c["start"],c["end"],"Sub",360 if enhanced else 338,920,editorial_graphics.wrap_caption(c["text"]) if enhanced else c["text"])
+            if enhanced: captions+=editorial_graphics.render_events(ep["graphics"],720,1280,ep.get("editorial",{}).get("visual_style","field_notes"))
             time=0
             for i,s in enumerate(ep["shots"]):
                 n=round((time+s["duration"])*30)-round(time*30)
@@ -170,7 +175,8 @@ def render(ep, out, *, approved=True, media_dir=None):
                 frames=int(probe(output)["streams"][0].get("nb_frames",0))
                 if frames!=n: raise ValueError(f"Source shot {i} too short")
                 files.append(f"file '{output}'")
-                captions+=event(time,time+s["duration"],"Credit",340,1080,ep["sources"][s["source"]]["credit"])
+                credit=ep["sources"][s["source"]]["credit"]
+                captions+=event(time,time+s["duration"],"Credit",360 if enhanced else 340,1080,editorial_graphics.wrap_credit(credit) if enhanced else credit)
                 time+=s["duration"]
             Path("shots.txt").write_text("\n".join(files))
             Path("captions.ass").write_text(captions,encoding="utf-8")
