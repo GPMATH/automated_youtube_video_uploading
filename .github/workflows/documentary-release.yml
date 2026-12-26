@@ -31,6 +31,10 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y ffmpeg fonts-liberation
+      - name: Enforce independent editorial compliance
+        env:
+          MANIFEST: ${{ steps.manifest.outputs.path }}
+        run: python3 episodes/compliance/audit.py --manifest "$MANIFEST" --require-approval --out "$RUNNER_TEMP/editorial-release-report.json"
       - name: Download exact independently reviewed artifact
         uses: actions/download-artifact@v4
         with:
@@ -54,5 +58,12 @@ jobs:
         with:
           name: documentary-schedule-receipt
           path: ${{ runner.temp }}/documentary-receipt.json
+          if-no-files-found: warn
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: editorial-release-report
+          path: ${{ runner.temp }}/editorial-release-report.json
           if-no-files-found: warn
           retention-days: 30
