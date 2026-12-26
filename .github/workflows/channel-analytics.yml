@@ -1,0 +1,31 @@
+name: YouTube audience analytics (read only)
+on:
+  schedule:
+    - cron: '15 9 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/channel-analytics.yml'
+      - 'episodes/compliance/channel_analytics.py'
+permissions:
+  contents: read
+jobs:
+  analytics:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Retrieve channel statistics and audience reports
+        env:
+          YOUTUBE_OAUTH: ${{ secrets.YOUTUBE_OAUTH }}
+          YOUTUBE_ANALYTICS_OAUTH: ${{ secrets.YOUTUBE_ANALYTICS_OAUTH }}
+        run: python3 episodes/compliance/channel_analytics.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: channel-analytics
+          path: ${{ runner.temp }}/channel-analytics.json
+          if-no-files-found: error
+          retention-days: 30
