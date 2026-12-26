@@ -1,0 +1,50 @@
+name: Offline narration fallback (no publishing)
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/narration-fallback.yml'
+      - 'episodes/daily/narration_fallback.py'
+      - 'episodes/daily/narration-requests/*.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  narration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install local CPU-only narration engine
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng libsndfile1
+          python -m pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
+          python -m pip install --quiet kokoro==0.9.4 soundfile
+      - name: Render an unreviewed narration artifact
+        env:
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+        run: |
+          set -euo pipefail
+          mapfile -t requests < <(git diff HEAD^ HEAD --name-only --diff-filter=A -- 'episodes/daily/narration-requests/*.txt')
+          if [ "${#requests[@]}" -gt 1 ]; then echo "Exactly one new request per commit"; exit 1; fi
+          if [ "${#requests[@]}" -eq 1 ]; then
+            [[ "${requests[0]}" =~ ^episodes/daily/narration-requests/[A-Za-z0-9_-]+\.txt$ ]]
+            python episodes/daily/narration_fallback.py --input "${requests[0]}" --out "$RUNNER_TEMP/narration"
+          else
+            python episodes/daily/narration_fallback.py --smoke --out "$RUNNER_TEMP/narration"
+          fi
+          cat "$RUNNER_TEMP/narration/narration.json" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: narration-unreviewed
+          path: ${{ runner.temp }}/narration/
+          if-no-files-found: error
+          retention-days: 7
