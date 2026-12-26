@@ -1,0 +1,42 @@
+name: Objective editorial audio QC (no publishing)
+on:
+  push:
+    branches: [main]
+    paths: ['episodes/daily/qc-requests/*.json']
+permissions:
+  contents: read
+jobs:
+  qc:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install local-only ASR and rendering tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-liberation
+          python -m pip install faster-whisper==1.1.1 requests
+      - name: Render and measure draft only
+        env:
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+        run: |
+          set -euo pipefail
+          mapfile -t files < <(git diff HEAD^ HEAD --name-only --diff-filter=A -- 'episodes/daily/qc-requests/*.json')
+          test "${#files[@]}" -eq 1
+          [[ "${files[0]}" =~ ^episodes/daily/qc-requests/[A-Za-z0-9_-]+\.json$ ]]
+          mkdir -p "$RUNNER_TEMP/qc"
+          python episodes/daily/pipeline.py "${files[0]}" --preview --out "$RUNNER_TEMP/qc/preview.mp4"
+          python episodes/daily/audio_qc.py "${files[0]}" "$RUNNER_TEMP/qc/preview.mp4" --out "$RUNNER_TEMP/qc/audio-qc.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: objective-qc-unapproved
+          path: ${{ runner.temp }}/qc/
+          if-no-files-found: error
+          retention-days: 7
