@@ -1,4 +1,4 @@
-# One Bolt Later — long-form documentaries
+> **New releases from 2026-12-27:** Follow [editorial compliance](../compliance/README.md) in addition to this page. Independent compliance approval sidecar, original graphic moments and varied story/shot design, and the compact-editorial-review bundle are mandatory for all new releases. Use exact approved preview artifact and separate reviewer. Production cadence remains every two days.\n\n# One Bolt Later — long-form documentaries
 
 Separate from the Shorts production, queue and upload workflows. The owner authorizes one independently approved 16:9 documentary every two days at 19:00 Europe/Vilnius, beginning 2026-12-28 (then Dec 30, Jan 1, etc.). Prepare the day before. The owner additionally authorizes a one-time immediate premiere under ID 2026-12-26, once independently approved, before the first normal release slot on Dec 28 at 19:00. It uses the same preview/approval requirements and publishes directly as public; all following dates use scheduled private uploads. Never rush an unapproved release or publish twice for a missed time.
 
