@@ -11,6 +11,7 @@ import pipeline as daily
 from quality import manifest_digest
 TZ=ZoneInfo("Europe/Vilnius")
 ANCHOR=date(2026,12,28)
+LAUNCH_ID="2026-12-26"
 SHA=re.compile(r"[a-f0-9]{64}")
 CHECKS=("facts_and_context","commercial_rights_and_attribution","original_story_and_pacing",
         "caption_and_visual_quality","audio_quality","title_description_and_disclosure",
@@ -22,6 +23,7 @@ def fail(msg): raise ValueError(msg)
 def scheduled_date(s):
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}",s): fail("Invalid documentary date")
     d=date.fromisoformat(s)
+    if s==LAUNCH_ID: return None  # one owner-authorized immediate launch
     if d<ANCHOR or (d-ANCHOR).days%2: fail("Documentary slots every second day, starting 2026-12-28")
     return datetime.combine(d,time(19),TZ)
 def chapter_validate(c,description):
@@ -166,7 +168,9 @@ def render(m,loaded,total,out,work,qc=False):
     (work/"render-receipt.json").write_text(json.dumps({"manifest_sha256":manifest_digest(m),"video_sha256":sha(out),"duration":duration}))
     print("Validated documentary preview",duration,sha(out))
 def upload(m,movie,when):
-    if when<=datetime.now(TZ): fail("Missed documentary slot, never publish late")
+    immediate=m["id"]==LAUNCH_ID and when is None
+    if immediate and datetime.now(TZ)>=datetime.combine(ANCHOR,time(19),TZ): fail("Immediate launch window closed; use regular slots")
+    if not immediate and (when is None or when<=datetime.now(TZ)): fail("Missed documentary slot, never publish late")
     sys.path.insert(0,str(ROOT))
     from connect_youtube import CHANNEL, ROOT as API, call, verify
     cfg=json.loads(os.environ["YOUTUBE_OAUTH"])
@@ -184,9 +188,10 @@ def upload(m,movie,when):
                 print("Duplicate detected, skipping",it["contentDetails"]["videoId"]);return
         page=data.get("nextPageToken")
         if not page:break
-    at=when.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
+    at=None if immediate else when.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
     metadata={"snippet":{"title":m["title"],"description":m["description"]+"\n\n"+tag,"categoryId":"28"},
-              "status":{"privacyStatus":"private","publishAt":at,"selfDeclaredMadeForKids":False}}
+              "status":{"privacyStatus":"public" if immediate else "private","selfDeclaredMadeForKids":False}}
+    if not immediate: metadata["status"]["publishAt"]=at
     if Path(movie).stat().st_size>500*1024**2:fail("Output over conservative 500 MB limit; re-review a smaller render")
     headers,_=call(API+"upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&notifySubscribers=false",token,json.dumps(metadata).encode())
     location=headers["Location"];p=urlsplit(location)
@@ -196,10 +201,13 @@ def upload(m,movie,when):
     print("Video ID",vid,flush=True)
     _,check=call(API+"youtube/v3/videos?"+urlencode({"part":"status,snippet","id":vid}),token)
     item=check["items"][0];st=item["status"]
-    if item["snippet"]["channelId"]!=CHANNEL or st["privacyStatus"]!="private" or datetime.fromisoformat(st["publishAt"].replace("Z","+00:00"))!=when:fail("Unexpected YouTube status; inspect Studio, do not retry")
-    receipt={"documentary":m["id"],"video_id":vid,"publish_at":at,"watch_url":"https://www.youtube.com/watch?v="+vid,"state":"scheduled"}
+    if item["snippet"]["channelId"]!=CHANNEL:fail("Unexpected channel; inspect Studio, do not retry")
+    if immediate:
+        if st["privacyStatus"]!="public":fail("Immediate launch not public; inspect Studio, do not retry")
+    elif st["privacyStatus"]!="private" or datetime.fromisoformat(st["publishAt"].replace("Z","+00:00"))!=when:fail("Unexpected YouTube status; inspect Studio, do not retry")
+    receipt={"documentary":m["id"],"video_id":vid,"publish_at":at,"watch_url":"https://www.youtube.com/watch?v="+vid,"state":"public" if immediate else "scheduled"}
     Path(os.environ.get("RUNNER_TEMP","."),"documentary-receipt.json").write_text(json.dumps(receipt))
-    print("SCHEDULED",receipt,flush=True)
+    print("PUBLIC" if immediate else "SCHEDULED",receipt,flush=True)
 def main():
     p=argparse.ArgumentParser();p.add_argument("manifest",type=Path);p.add_argument("--out",type=Path,required=True);p.add_argument("--work",type=Path,required=True);p.add_argument("--preview",action="store_true");p.add_argument("--qc",action="store_true");p.add_argument("--upload-existing",action="store_true");a=p.parse_args()
     if a.preview and a.upload_existing:fail("Draft cannot publish")
