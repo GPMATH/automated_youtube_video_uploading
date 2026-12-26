@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-26",
+  "producer": "One Bolt Later Documentary Producer",
+  "title": "The Octopus That Waited Four Years",
+  "description": "A deep-sea octopus guarded her eggs for 53 months. A separate study of a warm-spring octopus nursery reveals a very different strategy. Real footage from NOAA expeditions (illustrative, not footage of the record mother or the Davidson Seamount garden unless explicitly identified). AI-generated narration.\n\nResearch: Robison et al., 2014, https://doi.org/10.1371/journal.pone.0103437 ; Barry et al., 2023, https://doi.org/10.1126/sciadv.adg3247 ; https://repository.library.noaa.gov/view/noaa/52346\n\nFootage credits:\nNOAA Ocean Exploration, Seascape Alaska (Nate Kenney, GFOE): https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2306-octopus-nursery/\nNOAA Ocean Exploration, 2023 Shakedown + EXPRESS West Coast Exploration | illustrative footage: https://oceanexplorer.noaa.gov/expedition-feature/okeanos-express-ex2301-features-eight-octopus/\nNOAA Ocean Exploration, Windows to the Deep 2019 | illustrative footage: https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-dailyupdates-july9-media-devoted-mother/\nNo endorsement implied.",
+  "original_contribution": "Contrast two distinct studies of brooding duration and ecological temperature, distinguish observational evidence from inference, explain development and maternal investment, and clearly label footage from separate expeditions.",
+  "narrative_arc": "Cold open with nursery; repeat observations established record; explain cold water development and guarding; reveal warm springs as a distinct strategy; contrast with scientific caveats; resolve how microhabitat changes developmental time.",
+  "chapters": [
+    {
+      "path": "episodes/documentaries/chapters/2026-12-26/01.json",
+      "sha256": "0ab3e2ee5dcbd449a6d0e97c2b1b9ce3c7a6b3d2b134755144871dc813bb126b"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-26/02.json",
+      "sha256": "51179d29929bfa3fe0a183f40ad8e2ea22fbf67483d29b24cbc8b2aac5cabbbc"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-26/03.json",
+      "sha256": "80b929cd63288ee581c9ae93fd7cfad5cd8a6a53c1d4d9ff7bf16c70b394d55e"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-26/04.json",
+      "sha256": "fcce73aa7bd57e784ee5832b829a8aa6b5d152444a3bbf0cf13df57343db5c09"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-26/05.json",
+      "sha256": "3d2f3e6bc2a5a91e766799ec15375ce744f258c7db7d412037085e8f2866c920"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-26/06.json",
+      "sha256": "89bd0ce5b57ca9de09f68a130aaf86619f2ad2b271937eab310351b8c8c2b05c"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-26/07.json",
+      "sha256": "9c6719be43dadf50372eb008f424afd04ccc1a62509933fba4950934cfc2fcd2"
+    }
+  ]
+}
