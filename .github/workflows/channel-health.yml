@@ -1,7 +1,8 @@
 name: Read-only channel health
 on:
   schedule:
-    - cron: '35 10,19 * * *'
+    # UTC, before 06/10/17/19/23 Europe/Vilnius checks in both seasons.
+    - cron: '35 2,6,13,15,19 * * *'
   workflow_dispatch:
   push:
     branches: [main]
