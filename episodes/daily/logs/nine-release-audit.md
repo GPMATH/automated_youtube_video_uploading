@@ -1,61 +1,34 @@
 # Nine regular public-release audit — independent ledger
 
-**Audit start:** 2026-12-26 12:11 Europe/Vilnius (UTC+02). **Latest check:** 2026-12-26 14:06–14:08 (see checkpoints below). Target = nine distinct, verified *regular* public YouTube IDs after the owner's Dec 26 recovery request, not merely nine scheduled attempts; extend the slot table as necessary until nine IDs are verified. Two one-time catch-ups are recorded separately and excluded. Prior baseline ocean videos also excluded. No upload or retry is authorized by this ledger.
-
-## Summary
-- Regular verified public: **0/9**; confirmed regular scheduled: 0; regular duplicate/failed publishing attempts observed: 0. Both recovery uploads are now verified separately. Queue contains exactly two catch-up manifests, no regular manifest. This is not proof of no independently/manually scheduled private videos.
-- Dec 26 08:00 and 12:00 were missed according to producer/manager HOLD and fresh channel/Actions checks. Treat them as pre-audit incident/baseline until exact recovery ordering is reconciled; first still-future regular slot at start is Dec 26 21:00. Do not silently backfill regular slots.
-- Producer and operations tasks both enabled; latest producer run completed 02:03 local with HOLD; operations run completed 10:36 local with fixed narration, real preview v2 still HOLD. No apparent ordinary producer in progress. A concurrent foreground recovery effort has fresh commits; do not race or submit duplicate narration/queue files.
-- Public evidence at 12:12: direct HTTP 200 on channel Shorts page and on both watch pages, player status OK, correct channel ID, isPrivate=false, isUnlisted=false. Latest visible IDs are only the baseline listed below. No new public release present. Actual streaming playback not performed (page metadata/playability only); no Studio analytics access.
+**Target:** nine distinct verified regular public YouTube Shorts after Dec 26 recovery. **Latest check:** 2026-12-26 23:11:39 Europe/Vilnius (UTC+02). **Progress: 0/9.** Count by distinct actual public video IDs, not upload attempts or private scheduled videos. From Dec 27: up to three releases per date (08:00/12:00/21:00); retain already scheduled prior slots if they become public. Exclude catch-ups 2026-12-26-0800/1200, Dec 25 baseline, and documentaries. Extend until nine qualifying public IDs; do not backfill, publish, or retry via this audit.
 
 ## Regular slot ledger (Europe/Vilnius)
-No actual time, delay, approval method, QC or video ID can be attributed to an unpublished slot. Upcoming statuses HOLD/UNCONFIRMED are distinct from a YouTube-confirmed schedule. A past HOLD without public receipt is a MISS, not a workflow publishing failure. Preserve evidence and extend as needed.
 
-| Planned local slot | State | Video ID | Actual public time | Delay | Approval method / QC | Root cause / correction |
-|---|---|---|---|---|---|---|
-| 2026-12-26 08:00 | MISSED (pre-audit) | — | — | — | HOLD | Sound unavailable, no independent complete preview; backup narration restored later. |
-| 2026-12-26 12:00 | MISSED (at audit start) | — | — | — | HOLD | No compliant approved/scheduled candidate; objective fallback under development. |
-| 2026-12-26 21:00 | Unconfirmed future / at risk | — | — | — | No approved manifest observed | Recovery complete; manager to prepare an independently reviewed regular Short before 21:00, no late backfill. |
-| 2026-12-27 08:00 | Unconfirmed future | — | — | — | Not approved | Pillow lava used for catch-up; must select new unique episode. No regular reserve yet. |
-| 2026-12-27 12:00 | Unconfirmed future | — | — | — | — | Verify inventory and schedule receipt. |
-| 2026-12-27 21:00 | Unconfirmed future | — | — | — | — | Same. |
-| 2026-12-28 08:00 | Unconfirmed future | — | — | — | — | Same. |
-| 2026-12-28 12:00 | Unconfirmed future | — | — | — | — | Same. |
-| 2026-12-28 21:00 | Unconfirmed future | — | — | — | — | Same. |
-| 2026-12-29 08:00 | Unconfirmed future | — | — | — | — | Same. |
-| 2026-12-29 12:00 | Unconfirmed future | — | — | — | — | Same. |
+| Expected slot / episode ID | State | Video ID | Actual public time | Root cause / repair |
+|---|---|---|---|---|
+| 2026-12-26 21:00 / 2026-12-26-2100 | CONFIRMED MISS (no_queue) | — | — | No approved queue file or matching video at 23:11. Earlier producer HOLD and independent review shortage documented; specific post-recovery cause not established, not an upload failure. Skip late backfill. Operations/producer to ensure earliest future eligible slot has approved candidate and verified receipt. |
+| 2026-12-27 08:00 / 2026-12-27-0800 | Not prepared | — | — | Future; morning cadence restored, producer run pending. |
+| 2026-12-27 12:00 / 2026-12-27-1200 | Not prepared | — | — | Future. |
+| 2026-12-27 21:00 / 2026-12-27-2100 | Not prepared | — | — | Future. |
+| 2026-12-28 08:00 / 2026-12-28-0800 | Not prepared | — | — | Future. |
+| 2026-12-28 12:00 / 2026-12-28-1200 | Not prepared | — | — | Future. |
+| 2026-12-28 21:00 / 2026-12-28-2100 | Not prepared | — | — | Future. |
+| 2026-12-29 08:00 / 2026-12-29-0800 | Future; not checked | — | — | Outside latest report horizon. |
+| 2026-12-29 12:00 / 2026-12-29-1200 | Future; not checked | — | — | Same. |
+| 2026-12-29 21:00 / 2026-12-29-2100 | Future; not checked | — | — | Same. |
 
-### Two recovery releases (not part of 9)
-| Recovery item | Public ID | State | Evidence |
+**Evidence:** latest successful [read-only Python channel-health run 52009285199](https://github.com/GPMATH/automated_youtube_video_uploading/actions/runs/52009285199), artifact 17935812960, checked at 23:11:39.913499+02, expected channel UCFl7kh850ws6CjGeU84ISdw. Its sole anomaly is 2026-12-26-2100 with queue_file=false, videos=[]; all six Dec 27–28 future Short slots are not_prepared. Health report alone is not proof of editorial or technical quality. No new public qualifying IDs or regular schedule receipts present in latest artifact inventory. No new technical/editorial review required by audit.
+
+## Exclusions / verified recovery receipts
+
+| Episode ID | Actual public time | Public YouTube ID | Receipt |
 |---|---|---|---|
-| Catch-up 0800 | [prlwsoo6M2Q](https://www.youtube.com/shorts/prlwsoo6M2Q) | VERIFIED PUBLIC | Workflow 51933990786, independent measured review, watch and channel confirmation; 12:22:52 local metadata (4h22m52s late). |
-| Catch-up 1200 | [a2hrbbDGJ98](https://www.youtube.com/shorts/a2hrbbDGJ98) | VERIFIED PUBLIC | Workflow 51933677465, independent measured review, watch and channel confirmation; 12:19:54 local metadata (19m54s late). |
+| 2026-12-26-0800 (catch-up) | Dec 26 12:22:52 | [prlwsoo6M2Q](https://youtube.com/shorts/prlwsoo6M2Q) | [51933990786](https://github.com/GPMATH/automated_youtube_video_uploading/actions/runs/51933990786), artifact 17906921000 (API-confirmed public at 12:22:24); reverified by latest health |
+| 2026-12-26-1200 (catch-up) | Dec 26 12:19:54 | [a2hrbbDGJ98](https://youtube.com/shorts/a2hrbbDGJ98) | [51933677465](https://github.com/GPMATH/automated_youtube_video_uploading/actions/runs/51933677465), artifact 17906980286 (API-confirmed public at 12:19:29); reverified by latest health |
 
-Do not confuse the two **Dec 25** previously public ocean Shorts with the newly requested Dec 26 catch-ups:
-| Baseline ID | Title | Public time Europe/Vilnius | Views at 12:12 Dec 26 | Duration |
-|---|---|---|---:|---:|
-| [PUT6nkF7_Z8](https://www.youtube.com/watch?v=PUT6nkF7_Z8) | Which Fish Is Hunting the Sharks? #Shorts | Dec 25 17:53:23 | 1,552 | 34s |
-| [B-Qly7vm5pI](https://www.youtube.com/watch?v=B-Qly7vm5pI) | How Did This Lobster Catch a Squid? #Shorts | Dec 25 17:53:25 | 2,728 | 32s |
+Baseline Dec 25 IDs PUT6nkF7_Z8 and B-Qly7vm5pI excluded. Documentary VzIsn0_sbhg public, excluded (not a Short). Prior detailed technical recovery evidence and checkpoint remain available in [previous ledger version](https://github.com/GPMATH/automated_youtube_video_uploading/blob/1a34b41b5f25bbf1dbe234c3e30498d6f25f232e/episodes/daily/logs/nine-release-audit.md); no duplicated review.
 
-Watch metadata includes NOAA credits, linked sources and AI-generated narration disclosure. Counts are page snapshots, not retention or analytics. [Channel](https://www.youtube.com/channel/UCFl7kh850ws6CjGeU84ISdw/shorts); [Dec 25 one-time workflow](https://github.com/GPMATH/automated_youtube_video_uploading/actions/runs/51810076394).
-
-## Objective technical preflight / handoff to producer and operations manager
-Owner expressly permits independent objective ASR/timing/signal QC where direct listening is unavailable; this is not a waiver of all other editorial/rights checks. At 12:13 the foreground recovery effort added audio_qc.py (bd0441ea) and fixed FFmpeg PCM input (73d70f3f). Audit independently reproduced the PyAV metadata_errors mismatch, then bypassed it safely by decoding exact audio to mono 16 kHz PCM with FFmpeg and feeding an ndarray to local faster-whisper small.en (CPU int8, no paid API). This proves objective transcription works. Do not claim direct listening or turn `listened_full_audio` true when no listening occurred; make the fallback method explicit in approval protocol and ensure validation binds evidence to exact final audio/video manifest and independent reviewer. Existing QUALITY.md still required listening at read time; foreground work may update it. Do not overwrite that concurrent work.
-
-**Pillow-lava exact draft narration only**, not final rendered MP4: Ogg SHA256 5d48e9d0a87d3ef70b79ec053d378e56923b896025c648f14e79bc939196a19a agrees with recovery log. FFmpeg full decode 35.995s, -25.96 LUFS integrated, -6.55 dBTP, -26.71 dBFS RMS, longest silence at -40 dB approximately .927s, no NaNs/Infs. Unprompted local ASR word timing (beam 5, previous-text conditioning off): normalized 80 words, 1 substitution, WER 1.25%, coverage 98.75%, minimum cue match 88.89%, estimated worst caption boundary discrepancy .835 s (word 'More' alignment around 28.18–29.50; check actual signal onset ~29.34). Scientific term 'crust' decoded as 'crest' at 25.20–25.40 with .93 probability: investigate pronunciation and rerender/recheck if needed; do not ignore just because WER low. Final mix may be normalized differently; measure on EXACT rendered video, not this source. No independent complete final-media approval issued by audit. Prior reviewer fixed two clipped captions in V2 but HOLD remained for audio/full review.
-
-Octopus request non-publishing [run 51932861802](https://github.com/GPMATH/automated_youtube_video_uploading/actions/runs/51932861802) rechecked from in progress to success at 12:13; it is narration only, not a release. Use its existing artifact, do not request duplicate. Pillow-lava [run 51911146975](https://github.com/GPMATH/automated_youtube_video_uploading/actions/runs/51911146975) success; smoke test [51910918413](https://github.com/GPMATH/automated_youtube_video_uploading/actions/runs/51910918413) success. Existing draft inventory: pillow-lava and octopus nursery; source and factual review remains required for both.
-
-### Coordination and next action
-Foreground recovery is actively implementing objective gate and preparing two distinct catch-ups. Producer/manager: read this ledger and foreground logs before work; reconcile public IDs, receipts and private scheduled slots, and use only future regular slots; count daily cap and keep catch-ups explicitly tagged separately. If catch-up upload might have completed, STOP before retry. Use a separate independent reviewer to check exact preview with authorized fallback, full visual inspection and rights/facts/metadata/inventory checklist, recording QC evidence hashes and method. Recheck queue and latest Actions after any fixes. No paid service, no live queue write or upload by audit; €0. Next audit: verify foreground recovery outcomes, check fresh public watch metadata and receipts, update persistent ledger (same path) without adding duplicate IDs.
-
-Evidence: [producer log](https://github.com/GPMATH/automated_youtube_video_uploading/blob/main/episodes/daily/logs/2026-12-26.md), [operations log](https://github.com/GPMATH/automated_youtube_video_uploading/blob/main/episodes/daily/logs/manager-2026-12-26-1035.md), [narration recovery](https://github.com/GPMATH/automated_youtube_video_uploading/blob/main/episodes/daily/logs/recovery-2026-12-26-narration.md), [objective QC code](https://github.com/GPMATH/automated_youtube_video_uploading/blob/73d70f3fb67180737252540bd6c2a2fe80081bb6/episodes/daily/audio_qc.py), [all Actions](https://github.com/GPMATH/automated_youtube_video_uploading/actions).
-
-
-## Checkpoint — Dec 26 14:06–14:08 local
-Fresh GitHub checks: both live queue files have explicit `release_mode=catchup`, APPROVED independent reviewer and measured ASR/signal plus timeline-frame evidence; no other queue file. Both daily workflow jobs succeeded on rendering, validating, and the YouTube step; job logs explicitly verify the correct channel and PUBLIC receipt:
-- 1200 [run 51933677465](https://github.com/GPMATH/automated_youtube_video_uploading/actions/runs/51933677465), job 160568223779, receipt artifact 17906980286, API-confirmed PUBLIC 12:19:29, public page publishDate 12:19:54 (25 s difference, preserve both). Octopus 34.24 s measured audio, WER 5.48%, caption match 94.52%, min cue match 71.43%, max offset 0.0 s, −16.31 LUFS, −1.41 dBTP, longest silence 0.9 s, 35 inspected frames/7 shots/14 cues; NOAA acronym ASR ambiguity and “In the deep sea” resolved/recorded by reviewer. Preview SHA d17cd4aa5a56a355a252d2ae50f2b08cb4c96df96200edbe22807b4f3d4d46bf.
-- 0800 [run 51933990786](https://github.com/GPMATH/automated_youtube_video_uploading/actions/runs/51933990786), job 160569208178, receipt artifact 17906921000, API-confirmed PUBLIC 12:22:24, public page publishDate 12:22:52 (28 s difference). Pillow lava 36.352 s measured, WER 0%, caption match 100%, max offset 0.175 s, −16.59 LUFS, −1.47 dBTP, longest silence 0.9 s, 37 frames/9 shots/17 cues. V2 “crust”/“crest” defect fixed with “solid shell forms”; re-review approved. Preview SHA 4a9e3f84543c98ae3b65b88880d9dbea1df0220153a6467d092eac0ca6efebf1.
-- Independent public HTTPS watch checks returned player OK, isPrivate=false, isUnlisted=false, Shorts eligible and correct channel on both. Channel Shorts listing returned exactly four distinct IDs (both baseline and both catch-ups). Titles, source links/credits, AI narration disclosure, unique episode markers and distinction between separate expeditions/observations visible. Actual streaming playback not performed by audit; no claim of direct listening. Objective final-media independent review is documented in manifests and checked via workflow success. Public page snapshots: octopus 145 views / 2 likes, pillow lava 116 views / 3 likes; no Studio retention or impressions accessible. Not a forecast, counts may lag.
-- Documentary-only Actions 51936095758, 51943256609, 51944198561 are successful non-publishing workflows, not Shorts and not counted. No regular Shorts publishing attempt or confirmed reserve found.
-- Producer enabled (last run 02:00 HOLD), operations manager enabled (10:30 run completed; next 18:30), updated production prompt supports objective QC and longer future stories/alternate vetted narration. 21:00 still future and at risk, not missed yet. Manager handoff: prioritize one new distinct 21:00 candidate and schedule only if independent rights/editorial and exact-cut QC pass, then build 24–48 h reserve. No duplicate pillow lava/octopus, no extra posts (catch-ups consume two of today's slots); verify receipts before any write. Do not retry either catch-up. Existing brine-pool candidate is only research, not rights-cleared. Audit does not write live queue or create additional uploads; no paid costs incurred. Next check verify 21:00 schedule, escalate only if actual miss or permission blocker. Regular public count remains 0/9.
+## Operations / producer handoff — Dec 26 23:15
+- Confirmed Dec 26 21:00 missed; no late upload, no retry. Dec 27 cadence is restored in recent repository commits ([43e8872f](https://github.com/GPMATH/automated_youtube_video_uploading/commit/43e8872f0b1dc72bbde36755dd3275c50630e977) and preceding related commits). Restoration fixes cadence configuration, not today's missed release or future inventory.
+- Read [producer Dec 26 log](https://github.com/GPMATH/automated_youtube_video_uploading/blob/main/episodes/daily/logs/2026-12-26.md), [operations Dec 26 log](https://github.com/GPMATH/automated_youtube_video_uploading/blob/main/episodes/daily/logs/manager-2026-12-26-1035.md), and latest health before work. Both producer and operations tasks are enabled. No newer dated log found. Dec 27 08:00 is at risk without approved reserve; pending production batch should prioritize earliest unoccupied future slot, then remaining qualified slots. Require separate technical and editorial approval and actual schedule receipts; no bypass, late posts, or duplicate catch-ups.
+- Audit remains active, no paid API or publishing. Next check use latest health and verified receipts only; record any public IDs and actual/expected times, flag new confirmed anomalies, extend beyond Dec 29 if needed.
