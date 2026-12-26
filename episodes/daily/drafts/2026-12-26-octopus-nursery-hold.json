@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-27-1200",
+  "producer": "One Bolt Later Operations manager — recovery candidate",
+  "topic": "animal behavior",
+  "title": "This Octopus Can Guard Its Eggs for Years #Shorts",
+  "description": "In 2023, NOAA observed deep-sea octopuses brooding eggs in Noyes Canyon, Alaska. A separate 2014 study reported a 53-month brooding period in the same species. This footage is not from the record-setting individual. Cold water slows development, and extended embryonic growth may produce better-developed hatchlings. AI-generated narration.\nFootage: NOAA Ocean Exploration, Seascape Alaska; produced by Nate Kenney, GFOE. https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2306-octopus-nursery/\nResearch: Robison et al., PLOS ONE (2014), DOI: https://doi.org/10.1371/journal.pone.0103437",
+  "script": "These pale shapes aren't stones. They're octopus eggs. A mother guards them on a cliff more than one and a half kilometers deep. NOAA filmed this nursery in Alaska. In a separate study, researchers watched another octopus of the same species guard her eggs for fifty-three months. That's over four years. Cold water slows embryo development. Longer development can produce more developed hatchlings. In the deep sea, survival may start with patience.",
+  "original_contribution": "Show actual eggs and brooding behavior; distinguish the NOAA 2023 nursery from the independently measured 53-month brooding study; explain the slow-development tradeoff in cold deep water rather than asserting a common duration or identifying the animals as the record-setting individual.",
+  "sources": [
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/10/dive12-nursery-640x360-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2306-octopus-nursery/",
+      "sha256": "b90634fbd58c74c4be4a2c56d23b3136ea4a2bcecc8c8509630ddae365d78440",
+      "credit": "NOAA Ocean Exploration, Seascape Alaska",
+      "rights_evidence": "2026-12-26: official source caption credits NOAA Ocean Exploration, Seascape Alaska and does not specify copyright. NOAA policy https://oceanexplorer.noaa.gov/about/media-kit/ states exception assets are marked copyright and requires caption credit; https://oceanexplorer.noaa.gov/about/kit-specs/ establishes public-domain default. Downloaded exact 22,744,407-byte SD MP4 and verified hash, sampled 3s frame grid. Select raw ROV footage between seconds 5–52 only; excludes introduction, outro, and unrelated later juvenile, no human likeness. Source audio discarded. End-card producer credit Nate Kenney, GFOE, included in description; keep credited NOAA source visible and exact editorial credit; no endorsement. Final reviewer must confirm all selected footage and rights; no independent approval yet."
+    }
+  ],
+  "draft_status": "UNREVIEWED — no upload; catch-up candidate only if separate owner-authorized workflow is used; date is a provisional future slot",
+  "caption_phrases": [
+    "These pale shapes aren't stones.",
+    "They're octopus eggs.",
+    "A mother guards them on a cliff",
+    "more than one and a half kilometers deep.",
+    "NOAA filmed this nursery in Alaska.",
+    "In a separate study, researchers watched",
+    "another octopus of the same species",
+    "guard her eggs for fifty-three months.",
+    "That's over four years.",
+    "Cold water slows embryo development.",
+    "Longer development can produce",
+    "more developed hatchlings.",
+    "In the deep sea,",
+    "survival may start with patience."
+  ],
+  "narration_request": "episodes/daily/narration-requests/2026-12-26-octopus-nursery.txt",
+  "shot_plan": [
+    {
+      "source": 0,
+      "start": 27,
+      "end": 34,
+      "mode": "wide",
+      "note": "Hook: eggs and parent clearly visible"
+    },
+    {
+      "source": 0,
+      "start": 18,
+      "end": 25,
+      "mode": "wide",
+      "note": "Wider group of brooding animals; introduces location"
+    },
+    {
+      "source": 0,
+      "start": 34,
+      "end": 45,
+      "mode": "wide",
+      "note": "Egg cluster close-ups under arms for separate study"
+    },
+    {
+      "source": 0,
+      "start": 8,
+      "end": 17,
+      "mode": "wide",
+      "note": "Brooding animal arms and suction cups"
+    },
+    {
+      "source": 0,
+      "start": 45,
+      "end": 51,
+      "mode": "wide",
+      "note": "Close-out with court of eggs and wide view"
+    }
+  ],
+  "timing_note": "Use exact measured phrase boundaries from returned narration receipt and split shots to fit, staying within identified clear raw footage. Preserve width/attribution, inspect shot transitions and visual subject; review actual final preview. No voice in this draft; cannot pass validation."
+}
