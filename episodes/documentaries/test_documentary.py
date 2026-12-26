@@ -25,6 +25,8 @@ class TestDocumentary(unittest.TestCase):
                      "preview_sha256":"a"*64,"review_mode":"direct","checks":dict.fromkeys(d.CHECKS,True)}
         return m
     def test_schedule(self):
+        self.assertIsNone(d.scheduled_date("2026-12-26"))
+        with self.assertRaises(ValueError):d.scheduled_date("2026-12-27")
         self.assertEqual(d.scheduled_date("2026-12-28").hour,19)
         self.assertEqual(d.scheduled_date("2026-12-30").hour,19)
         with self.assertRaises(ValueError):d.scheduled_date("2026-12-29")
