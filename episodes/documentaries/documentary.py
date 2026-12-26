@@ -209,15 +209,23 @@ def upload(m,movie,when):
     Path(os.environ.get("RUNNER_TEMP","."),"documentary-receipt.json").write_text(json.dumps(receipt))
     print("PUBLIC" if immediate else "SCHEDULED",receipt,flush=True)
 def main():
-    p=argparse.ArgumentParser();p.add_argument("manifest",type=Path);p.add_argument("--out",type=Path,required=True);p.add_argument("--work",type=Path,required=True);p.add_argument("--preview",action="store_true");p.add_argument("--qc",action="store_true");p.add_argument("--upload-existing",action="store_true");a=p.parse_args()
-    if a.preview and a.upload_existing:fail("Draft cannot publish")
+    p=argparse.ArgumentParser();p.add_argument("manifest",type=Path);p.add_argument("--out",type=Path,required=True);p.add_argument("--work",type=Path,required=True);p.add_argument("--preview",action="store_true");p.add_argument("--qc",action="store_true");p.add_argument("--upload-existing",action="store_true");p.add_argument("--verify-reviewed-preview",action="store_true");a=p.parse_args()
+    if a.preview and (a.upload_existing or a.verify_reviewed_preview):fail("Draft cannot publish")
+    if a.upload_existing and a.verify_reviewed_preview:fail("Separate offline verification from credentialed upload")
     if a.qc and not a.preview:fail("QC belongs to draft review")
     m,loaded,when,total=load_manifest(a.manifest,approved=not a.preview)
-    if a.upload_existing:
+    if a.verify_reviewed_preview:
+        if a.manifest.stem!=m["id"] or not a.out.is_file() or sha(a.out)!=m["review"]["preview_sha256"]:fail("Reviewed video SHA mismatch")
+        a.work.mkdir(parents=True,exist_ok=True)
+        q=daily.probe(a.out);v=q["streams"];duration=float(q["format"]["duration"])
+        if len(v)!=2 or (v[0]["width"],v[0]["height"],v[0]["codec_name"],v[1]["codec_name"])!=(1920,1080,"h264","aac") or abs(duration-total)>1:fail("Reviewed video format mismatch")
+        daily.ff("-xerror","-i",a.out,"-f","null","-")
+        (a.work/"render-receipt.json").write_text(json.dumps({"manifest_sha256":manifest_digest(m),"video_sha256":sha(a.out),"duration":duration}))
+    elif a.upload_existing:
         if a.manifest.stem!=m["id"]:fail("Queue filename mismatch")
         if not a.out.is_file():fail("Missing validated same-run output")
         receipt=json.loads((a.work/"render-receipt.json").read_text())
-        if receipt.get("manifest_sha256")!=manifest_digest(m) or receipt.get("video_sha256")!=sha(a.out):fail("Same-run render receipt mismatch")
+        if receipt.get("manifest_sha256")!=manifest_digest(m) or receipt.get("video_sha256")!=sha(a.out) or sha(a.out)!=m["review"]["preview_sha256"]:fail("Same-run render receipt mismatch")
         upload(m,a.out,when)
     else:
         render(m,loaded,total,a.out,a.work,a.qc)
