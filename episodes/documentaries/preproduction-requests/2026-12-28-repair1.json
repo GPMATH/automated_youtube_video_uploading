@@ -1,0 +1,30 @@
+{
+  "voice": "am_michael",
+  "sources": [
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2018/06/dive3.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/edu-themes-cold-seeps-media-video-multimedia-northeast/",
+      "credit": "NOAA Ocean Exploration, Northeast U.S. Canyons Expedition 2013",
+      "rights_evidence": "Checked 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states site material is public domain and freely distributable unless otherwise noted; media kit https://oceanexplorer.noaa.gov/about/media-kit/ requires exact caption credit. This media page credits NOAA Ocean Exploration and the named expedition with no copyright notice. Use video only, mute all original audio, preserve visible credits and marks; inspect footage for third-party elements before release."
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_title": "After the fuel changes",
+      "lines": [
+        "Research on Gulf of Mexico seeps describes how these communities can change with time.",
+        "As methane delivery declines, methane dependent mussels may disappear.",
+        "Tube worms may persist where sulfide remains available.",
+        "When seepage stops, the carbonate rock can still provide habitat.",
+        "Corals and sponges may settle there and feed from the water above.",
+        "There is no universal clock for this succession.",
+        "Different sites follow different histories.",
+        "But the clues reveal a principle: an ecosystem may inherit the landscape built by earlier inhabitants.",
+        "At the bottom of the Gulf, a shoreline is not simply a border between two liquids.",
+        "It can record the changing relationship between rock, chemistry and life."
+      ],
+      "voice": "am_michael",
+      "speed": 0.98
+    }
+  ]
+}
