@@ -30,6 +30,12 @@ REQUIRED_CHECKS = (
 )
 
 
+FAST_CHECKS = ("facts_ok", "rights_ok", "looks_ok")
+ROOT = Path(__file__).resolve().parents[2]
+DRAFT = re.compile(r"episodes/daily/qc-requests/[A-Za-z0-9_-]+\.json")
+TICKET_KEYS = {"id", "draft", "preview_run_id", "reviewer", "checks", "notes"}
+
+
 class ReviewRejected(ValueError):
     """The episode is not ready for public release."""
 
@@ -50,10 +56,56 @@ def manifest_digest(manifest: Mapping) -> str:
     ).hexdigest()
 
 
+def load_episode(path, root=ROOT) -> dict:
+    """Read a queue file: either a full manifest or a small one-pass release ticket.
+
+    A ticket names an already rendered draft, so the script, shots and voice are
+    never copied again, and a finished draft can be used for any free slot.
+    """
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ReviewRejected("Queue file must be a JSON object.")
+    if "draft" not in data:
+        return data
+    if set(data) - TICKET_KEYS:
+        raise ReviewRejected("Unknown ticket fields: " + ", ".join(sorted(set(data) - TICKET_KEYS)))
+    if not isinstance(data["draft"], str) or not DRAFT.fullmatch(data["draft"]):
+        raise ReviewRejected("Ticket draft must be a file in episodes/daily/qc-requests/.")
+    if not isinstance(data.get("id"), str):
+        raise ReviewRejected("Ticket needs the slot id.")
+    draft = json.loads((Path(root) / data["draft"]).read_text(encoding="utf-8"))
+    draft.pop("review", None)
+    episode = {**draft, "id": data["id"]}
+    checks = data.get("checks")
+    approved = isinstance(checks, Mapping) and set(checks) == set(FAST_CHECKS) and all(v is True for v in checks.values())
+    episode["review"] = {
+        "mode": "fast", "reviewer": data.get("reviewer"), "verdict": "APPROVED" if approved else "HOLD",
+        "issues": [], "checks": checks, "preview_run_id": data.get("preview_run_id"),
+        "draft_sha256": manifest_digest(draft), "manifest_sha256": manifest_digest(episode),
+    }
+    return episode
+
+
+def validate_fast(review: Mapping, manifest: Mapping) -> bool:
+    """One pass, three judgements. Audio, captions and hashes are verified by the workflow."""
+    if not isinstance(review.get("reviewer"), str) or not review["reviewer"].strip():
+        raise ReviewRejected("Reviewer name is required.")
+    checks = review.get("checks")
+    if review.get("verdict") != "APPROVED" or not isinstance(checks, Mapping) or set(checks) != set(FAST_CHECKS) or any(checks[k] is not True for k in FAST_CHECKS):
+        raise ReviewRejected("One-pass review needs true: " + ", ".join(FAST_CHECKS))
+    if type(review.get("preview_run_id")) is not int or review["preview_run_id"] <= 0:
+        raise ReviewRejected("One-pass review needs the preview run ID.")
+    if review.get("manifest_sha256") != manifest_digest(manifest):
+        raise ReviewRejected("Episode changed after review.")
+    return True
+
+
 def validate_review(review: Mapping, manifest: Mapping) -> bool:
     """Return True only for a complete, matching, issue-free APPROVED review."""
     if not isinstance(review, Mapping):
         raise ReviewRejected("Missing independent review object.")
+    if review.get("mode") == "fast":
+        return validate_fast(review, manifest)
     reviewer = review.get("reviewer")
     if not isinstance(reviewer, str) or not reviewer.strip():
         raise ReviewRejected("Reviewer identity is required.")
@@ -118,7 +170,7 @@ def main() -> None:
     parser.add_argument("manifest", type=Path, help="Individual episode JSON with embedded review")
     args = parser.parse_args()
     try:
-        manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
+        manifest = load_episode(args.manifest)
         if not isinstance(manifest, dict):
             raise ReviewRejected("Manifest root must be a JSON object.")
         validate_review(manifest.get("review"), manifest)

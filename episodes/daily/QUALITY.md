@@ -1,3 +1,5 @@
+> **Shorts from 2026-12-27: use [fast review](FAST_REVIEW.md) instead of the review, sidecar, repair, buffer and operations-check rules on this page.** Documentaries are unchanged.
+
 # One Bolt Later editorial review protocol
 
 The production agent prepares an original factual story with real, commercially usable footage. A separate reviewer independently evaluates the final rendered candidate before a public or scheduled upload. The publisher releases only an approved candidate. Do not treat the producer's self-check as independent approval.

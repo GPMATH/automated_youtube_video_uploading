@@ -154,7 +154,7 @@ def render(ep, out, *, approved=True, media_dir=None):
                     if hashlib.sha256(dest.read_bytes()).hexdigest()!=s["sha256"]: raise ValueError("Cached source SHA")
                 else: fetch(s,dest)
                 if not any(x["codec_type"]=="video" for x in probe(dest)["streams"]): raise ValueError("No video")
-            files=[]
+            files=[];bad=[]
             enhanced=bool(ep.get("graphics"))
             captions=editorial_graphics.add_style(ASS_HEADER.replace("Style: Sub,Liberation Sans,56","Style: Sub,Liberation Sans,48")) if enhanced else ASS_HEADER
             for c in ep["captions"]:
@@ -172,12 +172,17 @@ def render(ep, out, *, approved=True, media_dir=None):
                     vf="split[b][f];[b]scale=240:426:force_original_aspect_ratio=increase,crop=240:426,boxblur=10,eq=brightness=-0.16,scale=720:1280[bg];[f]scale=720:1280:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2"
                 vf+=",fps=30,setsar=1"
                 ff("-ss",s["start"],"-threads",2,"-i",source,"-an","-vf",vf,"-frames:v",n,"-c:v","libx264","-preset","ultrafast","-threads",3,"-crf",16,"-pix_fmt","yuv420p",output)
-                frames=int(probe(output)["streams"][0].get("nb_frames",0))
-                if frames!=n: raise ValueError(f"Source shot {i} too short")
+                streams=probe(output)["streams"]
+                frames=int(streams[0].get("nb_frames",0)) if streams else 0
+                if frames!=n:
+                    bad.append(f"shot {i} (source {s['source']} at {s['start']}s) has {frames} of {n} frames")
+                    time+=s["duration"]
+                    continue
                 files.append(f"file '{output}'")
                 credit=ep["sources"][s["source"]]["credit"]
                 captions+=event(time,time+s["duration"],"Credit",360 if enhanced else 340,1080,editorial_graphics.wrap_credit(credit) if enhanced else credit)
                 time+=s["duration"]
+            if bad: raise ValueError("Source has no picture for: "+"; ".join(bad))
             Path("shots.txt").write_text("\n".join(files))
             Path("captions.ass").write_text(captions,encoding="utf-8")
             Path("voice.ogg").write_bytes(voice)
