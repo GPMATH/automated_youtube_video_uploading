@@ -1,0 +1,34 @@
+{
+  "voice": "af_heart",
+  "sources": [
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2014/03/color-1280x720-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/ocean-fact/red-color/",
+      "credit": "NOAA Office of Ocean Exploration and Research, Mountains in the Deep: Exploring the Central Pacific Basin",
+      "rights_evidence": "Verified 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states website material is public domain and freely distributable unless otherwise noted, with exact source credit/page. Asset page credits NOAA expedition, has no copyright exception. Educational editorial excerpts only; discard all source audio, retain embedded marks and verify individual frames for third-party material before release."
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_title": "Deep sea red is hidden by the light",
+      "voice": "af_heart",
+      "speed": 0.98,
+      "lines": [
+        "Under bright white lamps, this animal is vivid red.",
+        "In the deep ocean, that same color can hide it.",
+        "The reason has nothing to do with changing pigment.",
+        "Color depends on which wavelengths reach an object",
+        "and which wavelengths it reflects back.",
+        "Water filters out red sunlight much faster than blue.",
+        "At depth, little red sunlight is left to reflect.",
+        "So red tissue can appear almost black.",
+        "That helps some deep ocean animals avoid detection.",
+        "Notice the glowing patch from an underwater robot.",
+        "Its lamps add wavelengths missing from the surroundings.",
+        "They reveal colors we would otherwise struggle to see.",
+        "The animal's color is only half the story.",
+        "The other half is the light illuminating it."
+      ]
+    }
+  ]
+}
