@@ -1,8 +1,9 @@
 name: Read-only channel health
 on:
   schedule:
-    # UTC. Two free checks a day; a failure means a slot in the next 16 hours is empty.
-    - cron: '35 3,14 * * *'
+    # UTC. GitHub may delay or skip timed runs, so there are four free checks a day.
+    # A failure means a slot in the next 16 hours is empty.
+    - cron: '23 3,9,14,18 * * *'
   workflow_dispatch:
   push:
     branches: [main]
