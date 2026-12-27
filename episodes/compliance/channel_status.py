@@ -1,6 +1,6 @@
 """Read-only publication check: no upload, no deletion, no AI calls."""
 from __future__ import annotations
-import json,os,sys,datetime as dt
+import json,os,subprocess,sys,datetime as dt
 from pathlib import Path
 from urllib.parse import urlencode
 from zoneinfo import ZoneInfo
@@ -37,6 +37,13 @@ def publication_readiness(slots,now):
     buffer={"target":6,"confirmed_scheduled":len(scheduled),"scheduled_ids":scheduled,"gaps":[x["id"] for x in future if x["status"]!="scheduled"]}
     risks=[{"id":x["id"],"format":x["format"],"expected_at":x["expected_at"],"status":x["status"]} for x in slots if x["expected_at"] and now<dt.datetime.fromisoformat(x["expected_at"])<=now+dt.timedelta(hours=16) and x["status"]!="scheduled"]
     return buffer,risks
+def to_retry(slots,now,age):
+    """Approved Shorts that never reached YouTube. Fresh tickets may still be uploading, so they wait."""
+    return [x["id"] for x in slots if x["format"]=="daily" and x["status"]=="awaiting_upload"
+            and dt.datetime.fromisoformat(x["expected_at"])>now+dt.timedelta(minutes=25) and age(x["id"])>1800][:3]
+def ticket_age(eid):
+    p=subprocess.run(["git","-C",str(ROOT),"log","-1","--format=%ct","--",f"episodes/daily/queue/{eid}.json"],capture_output=True,text=True)
+    return dt.datetime.now().timestamp()-float(p.stdout.strip() or "inf")
 def main():
     from connect_youtube import CHANNEL, ROOT as API,call,verify
     now=dt.datetime.now(TZ);cfg=json.loads(os.environ["YOUTUBE_OAUTH"])
@@ -75,8 +82,12 @@ def main():
             f.write(f"Future Shorts buffer: {report['shorts_buffer']['confirmed_scheduled']}/6 scheduled\n")
             for x in report["pre_deadline_risks"]:f.write(f"- Upcoming risk: {x['id']}: {x['status']}\n")
             for x in report["anomalies"]:f.write(f"- {x['id']}: {x['status']}\n")
+    retry=to_retry(report["slots"],now,ticket_age)
+    if retry:print("Approved but not on YouTube yet, retrying:",", ".join(retry))
+    if os.getenv("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"],"a") as f:f.write("retry="+" ".join(retry)+"\n")
     # A red run (GitHub emails the owner) means a Shorts slot is really about to be empty.
-    empty=[x["id"] for x in report["pre_deadline_risks"] if x["format"]=="daily"]
+    empty=[x["id"] for x in report["pre_deadline_risks"] if x["format"]=="daily" and x["id"] not in retry]
     if empty:
         print("::error::No video is scheduled for: "+", ".join(empty)+". Add stories to episodes/daily/stories/.")
         sys.exit(1)
