@@ -53,15 +53,30 @@ class TestAutopilot(unittest.TestCase):
         d = test_audit.fixture("2020-01-01-0800"); src = "episodes/daily/qc-requests/a.json"; test_audit.write(repo / src, d); (repo / "episodes/daily/queue").mkdir()
         for x in (["config", "user.email", "a@b"], ["config", "user.name", "t"], ["remote", "add", "origin", str(bare)], ["add", "."], ["commit", "-qm", "0"], ["push", "-q", "origin", "main"]): git(repo, *x)
         subprocess.run(["git", "clone", "-q", str(bare), str(other)], check=True); git(other, "config", "user.email", "a@b"); git(other, "config", "user.name", "t")
-        work = self.tmp / "work"; test_audit.write(work / "qc/draft.json", d); test_audit.write(work / "qc/review.json", {**OK, "model": "m"}); calls = []; real = ap.run
+        work = self.tmp / "work"; upload = [75]; test_audit.write(work / "qc/draft.json", d); test_audit.write(work / "qc/review.json", {**OK, "model": "m"}); calls = []; real = ap.run
         def fake(*cmd, **kw):
             if "verify_short.py" in str(cmd[1]) and not calls:  # a rival takes the slot just before our push
                 taken = Path(cmd[2]).name; calls.append(taken); test_audit.write(other / "episodes/daily/queue" / taken, {"id": taken[:-5]}); git(other, "add", "."); git(other, "commit", "-qm", "r"); git(other, "push", "-q", "origin", "main")
-            elif str(cmd[0]) == sys.executable: calls.append(Path(str(cmd[2])).name)
+            elif str(cmd[0]) == sys.executable:
+                calls.append(Path(str(cmd[2])).name); return subprocess.CompletedProcess(cmd, upload[0] if "schedule_existing" in str(cmd[1]) else 0)
             else: return real(*cmd, **kw)
         with patch.object(ap, "ROOT", repo), patch.object(ap, "QUEUE", repo / "episodes/daily/queue"), patch.object(ap, "run", fake), patch.object(ap.time, "sleep", lambda s: None), patch.dict(os.environ, {"GITHUB_RUN_ID": "5"}), \
-             patch.object(ap.audit, "audit", lambda p, r, a: {"status": "APPROVED_GATE", "findings": []}): ap.release(repo / src, work)
+             patch.object(ap.audit, "audit", lambda p, r, a: {"status": "APPROVED_GATE", "findings": []}):
+            ap.release(repo / src, work)  # 75 = YouTube asked us to wait: still a success
+            upload[0] = 1; self.assertRaises(ap.Hold, ap.release, repo / src, work); calls[:] = calls[:3]
         self.assertNotEqual(calls[0], calls[-1]); t = json.loads((repo / "episodes/daily/queue" / calls[-1]).read_text()); self.assertEqual(t["draft"], src); self.assertEqual(t["preview_run_id"], 5)
+    def test_youtube_limit_waits_and_real_errors_do_not(self):
+        import io, schedule_existing as se
+        from urllib.error import HTTPError
+        err = lambda body: HTTPError("u", 400, "x", {}, io.BytesIO(body))
+        self.assertIn(se.reason(err(b'{"error":{"code":400,"errors":[{"reason":"uploadLimitExceeded"}]}}')), se.LATER)
+        self.assertEqual(se.reason(err(b'{"error":"invalid_grant"}')), "invalid_grant"); self.assertEqual(se.reason(err(b"<html>")), "unknown")
+        self.assertNotIn(se.reason(err(b'{"error":{"errors":[{"reason":"invalidTitle"}]}}')), se.LATER)
+    def test_retry_only_old_unsent_future_tickets(self):
+        import channel_status as cs
+        now = at("2027-01-05 09:00"); s = lambda i, st, t, f="daily": {"id": i, "status": st, "format": f, "expected_at": at(t).isoformat()}
+        slots = [s("a", "awaiting_upload", "2027-01-05 12:00"), s("b", "awaiting_upload", "2027-01-05 21:00"), s("c", "scheduled", "2027-01-06 08:00"), s("d", "awaiting_upload", "2027-01-05 09:10"), s("e", "awaiting_upload", "2027-01-06 19:00", "documentaries")]
+        self.assertEqual(cs.to_retry(slots, now, lambda i: 60 if i == "b" else 9999), ["a"])
     def test_caption_style(self):
         cues = [{"start": 0, "end": 4, "text": "In twenty seventeen, researchers explored a sunken merchant vessel."}, {"start": 4, "end": 5, "text": "Kept\nas is"}]
         out = list(pipeline.display_captions(cues)); self.assertTrue(all(t.count("\n") <= 1 for _, _, t in out)); self.assertEqual(out[-1][2], "Kept\nas is"); self.assertAlmostEqual(out[-2][1], 4)

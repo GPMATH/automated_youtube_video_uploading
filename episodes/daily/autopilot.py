@@ -26,7 +26,7 @@ class Hold(Exception):
 
 
 def run(*cmd, **kw):
-    return subprocess.run([str(c) for c in cmd], check=True, **kw)
+    return subprocess.run([str(c) for c in cmd], **{"check": True, **kw})
 
 
 def note(text):
@@ -310,7 +310,9 @@ def release(file, work):
         if subprocess.run(["git", "-C", str(ROOT), "push", "-q", "origin", "HEAD:main"]).returncode == 0: break
         time.sleep(3 + 4 * attempt)
     else: raise Hold("Could not save the slot on GitHub. Re-run this job.")
-    run(sys.executable, HERE / "schedule_existing.py", ticket, qc / "preview.mp4")
+    code = run(sys.executable, HERE / "schedule_existing.py", ticket, qc / "preview.mp4", check=False).returncode
+    if code == 75: note(f"Approved for **{eid}**. YouTube's upload limit is reached for now, so the upload is retried automatically. Nothing to do.")
+    elif code: raise Hold(f"The upload for {eid} failed. The reason is in the log above. Do not add the same story again.")
 
 
 def selftest(path):
