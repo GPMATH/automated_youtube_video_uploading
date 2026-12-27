@@ -1,0 +1,86 @@
+{
+ "title": "Why Does This Octopus Have Ears? #Shorts",
+ "topic": "nature",
+ "voice": "af_heart",
+ "description": "Two dumbo octopuses filmed by NOAA robots show what those famous ears are really for.",
+ "angle": "What looks like ears is how this octopus moves.",
+ "lines": [
+  "This octopus looks like it has ears.",
+  "But it cannot hear with them.",
+  "They are fins.",
+  "Many octopuses swim by shooting out a jet of water.",
+  "This group has almost given that up.",
+  "It flaps its fins instead.",
+  "Watch the arms open and close like an umbrella.",
+  "This one was swimming off North Carolina,",
+  "about nine hundred meters down.",
+  "People call them dumbo octopuses,",
+  "after the elephant that flew with its ears.",
+  "For this animal, that is not far from the truth."
+ ],
+ "sources": [
+  {
+   "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/03/ex1907-dumbo1.mp4",
+   "page": "https://oceanexplorer.noaa.gov/multimedia/video-shorts-ex1907-dumbo1/",
+   "credit": "NOAA Ocean Exploration, 2019 Southeastern U.S. Deep-sea Exploration"
+  },
+  {
+   "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/02/ex1903-dumbo.mp4",
+   "page": "https://oceanexplorer.noaa.gov/multimedia/video-shorts-ex1903-dumbo/",
+   "credit": "NOAA Office of Ocean Exploration and Research, Windows to the Deep 2019"
+  }
+ ],
+ "facts": [
+  "https://oceanexplorer.noaa.gov/multimedia/video-playlist-arctic-dumbo/"
+ ],
+ "clips": [
+  {
+   "source": 0,
+   "start": 25.6
+  },
+  {
+   "source": 0,
+   "start": 28.6
+  },
+  {
+   "source": 0,
+   "start": 30.7
+  },
+  {
+   "source": 1,
+   "start": 3.6
+  },
+  {
+   "source": 0,
+   "start": 16.2
+  },
+  {
+   "source": 1,
+   "start": 17.5
+  },
+  {
+   "source": 1,
+   "start": 12.6
+  },
+  {
+   "source": 1,
+   "start": 7.0
+  },
+  {
+   "source": 1,
+   "start": 20.3
+  },
+  {
+   "source": 0,
+   "start": 32.1
+  },
+  {
+   "source": 0,
+   "start": 34.0
+  },
+  {
+   "source": 0,
+   "start": 18.6
+  }
+ ]
+}
