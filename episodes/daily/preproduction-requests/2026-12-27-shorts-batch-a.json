@@ -1,0 +1,187 @@
+{
+  "voice": "af_heart",
+  "sources": [
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2026/09/ex2606-dive05-jelly.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/crossota-jelly/",
+      "credit": "NOAA Ocean Exploration, 2026 American Samoa ROV + Mapping Exploration",
+      "rights_evidence": "Verified 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states website material is public domain and freely distributable unless otherwise noted, with exact source credit/page. Asset page credits NOAA expedition, has no copyright exception. Educational editorial excerpts only; discard all source audio, retain embedded marks and verify individual frames for third-party material before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2014/03/color-1280x720-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/ocean-fact/red-color/",
+      "credit": "NOAA Office of Ocean Exploration and Research, Mountains in the Deep: Exploring the Central Pacific Basin",
+      "rights_evidence": "Verified 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states website material is public domain and freely distributable unless otherwise noted, with exact source credit/page. Asset page credits NOAA expedition, has no copyright exception. Educational editorial excerpts only; discard all source audio, retain embedded marks and verify individual frames for third-party material before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2018/09/d2-1280x720-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/technology/subs-rovs/",
+      "credit": "NOAA Office of Ocean Exploration and Research, Gulf of Mexico 2017",
+      "rights_evidence": "Verified 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states website material is public domain and freely distributable unless otherwise noted, with exact source credit/page. Asset page credits NOAA expedition, has no copyright exception. Educational editorial excerpts only; discard all source audio, retain embedded marks and verify individual frames for third-party material before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/04/ex2301-dive08-jellies-1280x720-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-express-ex2301-gallery-media-ex2301-dive08-jellies/",
+      "credit": "NOAA Ocean Exploration, 2023 Shakedown + EXPRESS West Coast Exploration",
+      "rights_evidence": "Verified 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states website material is public domain and freely distributable unless otherwise noted, with exact source credit/page. Asset page credits NOAA expedition, has no copyright exception. Educational editorial excerpts only; discard all source audio, retain embedded marks and verify individual frames for third-party material before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2022/02/loading-rovs-1280x720-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2201-gallery-media-loading-rovs/",
+      "credit": "NOAA Ocean Exploration, 2022 ROV and Mapping Shakedown",
+      "rights_evidence": "Verified 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states website material is public domain and freely distributable unless otherwise noted, with exact source credit/page. Asset page credits NOAA expedition, has no copyright exception. Educational editorial excerpts only; discard all source audio, retain embedded marks and verify individual frames for third-party material before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2018/05/wreck-1280x720-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/edu-themes-archaeology-media-video-multimedia-puzzle/",
+      "credit": "NOAA Ocean Exploration, Gulf of Mexico 2017",
+      "rights_evidence": "Verified 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states website material is public domain and freely distributable unless otherwise noted, with exact source credit/page. Asset page credits NOAA expedition, has no copyright exception. Educational editorial excerpts only; discard all source audio, retain embedded marks and verify individual frames for third-party material before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/09/dive14-sampling-showcase.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/sampling-showcase/",
+      "credit": "NOAA Ocean Exploration, 2025 Beyond the Blue",
+      "rights_evidence": "Verified 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states website material is public domain and freely distributable unless otherwise noted, with exact source credit/page. Asset page credits NOAA expedition, has no copyright exception. Educational editorial excerpts only; discard all source audio, retain embedded marks and verify individual frames for third-party material before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2026/10/ex2606-dive11-isopod_HD.mp4",
+      "page": "https://oceanexplorer.noaa.gov/dive-11-ex2606/",
+      "credit": "NOAA Ocean Exploration, 2026 American Samoa ROV + Mapping Exploration",
+      "rights_evidence": "Verified 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states website material is public domain and freely distributable unless otherwise noted, with exact source credit/page. Asset page credits NOAA expedition, has no copyright exception. Educational editorial excerpts only; discard all source audio, retain embedded marks and verify individual frames for third-party material before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/01/dive9_long-1920x1080-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/edu-themes-archaeology-media-video-multimedia-amakasu/",
+      "credit": "NOAA Ocean Exploration, Deepwater Wonders of Wake",
+      "rights_evidence": "Verified 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states website material is public domain and freely distributable unless otherwise noted, with exact source credit/page. Asset page credits NOAA expedition, has no copyright exception. Educational editorial excerpts only; discard all source audio, retain embedded marks and verify individual frames for third-party material before release."
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_title": "The color that hides a jelly",
+      "voice": "af_heart",
+      "speed": 0.98,
+      "lines": [
+        "A bright red jelly should be easy to spot.",
+        "But in deep water, the opposite can happen.",
+        "An underwater robot filmed this jelly near American Samoa.",
+        "Its red interior is visible under the robot's lights.",
+        "Color depends on which wavelengths reach an object,",
+        "and which wavelengths it reflects back.",
+        "Water filters out red sunlight much faster than blue.",
+        "Without red light, there is little red to reflect.",
+        "So red tissue can appear nearly black.",
+        "That helps some deep ocean animals avoid detection.",
+        "The camera's lamps change the scene.",
+        "They reveal colors that may be hidden in natural light.",
+        "A creature’s color is only half the story.",
+        "The other half is the light illuminating it."
+      ]
+    },
+    {
+      "chapter_title": "Two robots, one descent",
+      "voice": "am_michael",
+      "speed": 1,
+      "lines": [
+        "A deep sea robot has a problem.",
+        "Its ship moves with the waves.",
+        "A cable hanging straight from that ship",
+        "can transmit motion down to the vehicle.",
+        "So one research system uses two robots.",
+        "The upper vehicle hangs below the ship.",
+        "A second tether connects it to Deep Discoverer.",
+        "The upper robot helps absorb the ship's movement",
+        "while providing another camera and light.",
+        "The lower robot explores the bottom.",
+        "It reaches depths of six thousand meters.",
+        "Its camera can examine small organisms from a distance.",
+        "The tradeoff is more equipment to coordinate.",
+        "But separating the jobs gives scientists",
+        "both a close view and a wider perspective."
+      ]
+    },
+    {
+      "chapter_title": "Dating a ship without its name",
+      "voice": "af_bella",
+      "speed": 0.97,
+      "lines": [
+        "No readable name is needed to begin dating this wreck.",
+        "In twenty seventeen, researchers explored a sunken merchant vessel.",
+        "Start with the shape of the hull.",
+        "Then examine what held the structure together.",
+        "Next look at the remaining sailing equipment.",
+        "Together these clues suggested a heavily built ship",
+        "with three masts and square rigging.",
+        "That design was suited to long ocean voyages",
+        "and the transport of bulk cargo.",
+        "The team's preliminary estimate placed its construction",
+        "after eighteen thirty, perhaps around the middle of the century.",
+        "But identifying a design is not identifying a name.",
+        "Each physical clue narrows the possibilities.",
+        "The strongest conclusion is the one the evidence supports."
+      ]
+    },
+    {
+      "chapter_title": "Eight samples, one site",
+      "voice": "af_heart",
+      "speed": 1.02,
+      "lines": [
+        "Collecting everything is not the goal of ocean exploration.",
+        "Researchers on this dive took just eight samples.",
+        "Four were biological.",
+        "Three were geological.",
+        "One was water.",
+        "Each category answers a different question.",
+        "Organisms can reveal which species inhabit the area.",
+        "Rock samples help researchers investigate the geological setting.",
+        "Water helps characterize the surrounding environment.",
+        "A robot can collect the samples while recording their context.",
+        "That context matters as much as the specimen itself.",
+        "A rock without its location loses part of its story.",
+        "The goal is to represent the site",
+        "with as few samples as practical.",
+        "Good field science balances information with disturbance."
+      ]
+    },
+    {
+      "chapter_title": "When a strange isopod might be new",
+      "voice": "am_michael",
+      "speed": 0.98,
+      "lines": [
+        "Finding something unfamiliar is not the same as discovering a new species.",
+        "A robot near American Samoa explored depths beyond five thousand meters.",
+        "Among the animals recorded was this unusual isopod.",
+        "The expedition team considered it a possible undescribed species.",
+        "That word possible is important.",
+        "A video captures appearance and behavior.",
+        "But a species description requires evidence that distinguishes it",
+        "from other organisms already known to science.",
+        "Features can be compared with specimens and published descriptions.",
+        "Sometimes genetic data add another line of evidence.",
+        "A name is the end of an investigation,",
+        "not simply a reaction to a surprising image.",
+        "For now, the identity remains a scientific question."
+      ]
+    },
+    {
+      "chapter_title": "The ship identified by its letters",
+      "voice": "af_bella",
+      "speed": 0.99,
+      "lines": [
+        "A shipwreck can resemble the wrong vessel.",
+        "During exploration near Wake Island, researchers examined a sunken tanker.",
+        "Its identity was initially thought to be different.",
+        "The key clue was not the overall shape.",
+        "It was the lettering on the stern.",
+        "Reading and translating that inscription led researchers",
+        "to identify the vessel as Amakasu Maru Number One.",
+        "It was a Japanese tanker lost in nineteen forty two.",
+        "The name provided a concrete link to historical records.",
+        "A silhouette can narrow down a class of ships.",
+        "An inscription can point to an individual one.",
+        "That is why detailed images of small features",
+        "can sometimes be more valuable than a wide view."
+      ]
+    }
+  ]
+}
