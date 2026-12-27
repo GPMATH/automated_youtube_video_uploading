@@ -35,7 +35,7 @@ def publication_readiness(slots,now):
     future=sorted((x for x in slots if x["format"]=="daily" and x["expected_at"] and dt.datetime.fromisoformat(x["expected_at"])>now),key=lambda x:x["expected_at"])[:6]
     scheduled=[x["id"] for x in future if x["status"]=="scheduled"]
     buffer={"target":6,"confirmed_scheduled":len(scheduled),"scheduled_ids":scheduled,"gaps":[x["id"] for x in future if x["status"]!="scheduled"]}
-    risks=[{"id":x["id"],"format":x["format"],"expected_at":x["expected_at"],"status":x["status"]} for x in slots if x["expected_at"] and now<dt.datetime.fromisoformat(x["expected_at"])<=now+dt.timedelta(hours=4) and x["status"]!="scheduled"]
+    risks=[{"id":x["id"],"format":x["format"],"expected_at":x["expected_at"],"status":x["status"]} for x in slots if x["expected_at"] and now<dt.datetime.fromisoformat(x["expected_at"])<=now+dt.timedelta(hours=16) and x["status"]!="scheduled"]
     return buffer,risks
 def main():
     from connect_youtube import CHANNEL, ROOT as API,call,verify
@@ -75,4 +75,9 @@ def main():
             f.write(f"Future Shorts buffer: {report['shorts_buffer']['confirmed_scheduled']}/6 scheduled\n")
             for x in report["pre_deadline_risks"]:f.write(f"- Upcoming risk: {x['id']}: {x['status']}\n")
             for x in report["anomalies"]:f.write(f"- {x['id']}: {x['status']}\n")
+    # A red run (GitHub emails the owner) means a Shorts slot is really about to be empty.
+    empty=[x["id"] for x in report["pre_deadline_risks"] if x["format"]=="daily"]
+    if empty:
+        print("::error::No video is scheduled for: "+", ".join(empty)+". Add stories to episodes/daily/stories/.")
+        sys.exit(1)
 if __name__=="__main__":main()
