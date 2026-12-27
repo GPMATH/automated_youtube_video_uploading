@@ -1,0 +1,11 @@
+{
+  "id": "2026-12-27-2100",
+  "draft": "episodes/daily/qc-requests/eight-samples-final.json",
+  "preview_run_id": 52039863501,
+  "reviewer": "gpt-6-luna automatic review",
+  "checks": {
+    "facts_ok": true,
+    "rights_ok": true,
+    "looks_ok": true
+  }
+}
