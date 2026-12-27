@@ -1,0 +1,99 @@
+{
+ "title": "Why Scientists Took Only Eight Samples #Shorts",
+ "topic": "science",
+ "voice": "af_heart",
+ "speed": 1.02,
+ "description": "One NOAA dive brought back only eight samples, on purpose. See what each kind can tell scientists about the deep sea.",
+ "angle": "Why careful science takes as little as possible.",
+ "lines": [
+  "Collecting everything is not the goal of ocean exploration.",
+  "Researchers on this dive took just eight samples.",
+  "Four were biological.",
+  "Three were geological.",
+  "One was water.",
+  "Each category answers a different question.",
+  "Organisms can reveal which species inhabit the area.",
+  "Rock samples help researchers investigate the geological setting.",
+  "Water helps characterize the surrounding environment.",
+  "A robot can collect the samples while recording their context.",
+  "That context matters as much as the specimen itself.",
+  "A rock without its location loses part of its story.",
+  "The goal is to represent the site",
+  "with as few samples as practical.",
+  "Good field science balances information with disturbance."
+ ],
+ "sources": [
+  {
+   "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/09/dive14-sampling-showcase.mp4",
+   "page": "https://oceanexplorer.noaa.gov/multimedia/sampling-showcase/",
+   "credit": "NOAA Ocean Exploration, 2025 Beyond the Blue"
+  }
+ ],
+ "facts": [
+  "https://oceanexplorer.noaa.gov/data/ex-sample-access/",
+  "https://oceanexplorer.noaa.gov/data/ex-sample-faqs/",
+  "https://oceanexplorer.noaa.gov/multimedia/sampling-showcase/"
+ ],
+ "clips": [
+  {
+   "source": 0,
+   "start": 22
+  },
+  {
+   "source": 0,
+   "start": 30
+  },
+  {
+   "source": 0,
+   "start": 7
+  },
+  {
+   "source": 0,
+   "start": 74.5
+  },
+  {
+   "source": 0,
+   "start": 92.15
+  },
+  {
+   "source": 0,
+   "start": 49
+  },
+  {
+   "source": 0,
+   "start": 11
+  },
+  {
+   "source": 0,
+   "start": 62.4
+  },
+  {
+   "source": 0,
+   "start": 56.5
+  },
+  {
+   "source": 0,
+   "start": 34
+  },
+  {
+   "source": 0,
+   "start": 38.2
+  },
+  {
+   "source": 0,
+   "start": 68.5
+  },
+  {
+   "source": 0,
+   "start": 17
+  },
+  {
+   "source": 0,
+   "start": 84
+  },
+  {
+   "source": 0,
+   "start": 86.7
+  }
+ ]
+}
