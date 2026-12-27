@@ -25,4 +25,11 @@ jobs:
           python3 episodes/compliance/test_graphics.py
           python3 episodes/daily/test_daily.py
           python3 episodes/daily/test_fast_review.py
+          python3 episodes/daily/test_autopilot.py
           python3 episodes/documentaries/test_documentary.py
+      - name: AI reviewer catches a planted mistake (manual runs only, costs well under a cent)
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          REVIEW_MODEL: ${{ vars.REVIEW_MODEL }}
+        run: python3 episodes/daily/autopilot.py selftest episodes/daily/qc-requests/2026-12-27-2100-batch-a-v2.json

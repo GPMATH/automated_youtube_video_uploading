@@ -1,53 +1,90 @@
-name: Objective editorial audio QC (no publishing)
+name: Make, check and schedule a Short
 on:
   push:
     branches: [main]
-    paths: ['episodes/daily/qc-requests/*.json']
+    paths: ['episodes/daily/stories/*.json', 'episodes/daily/qc-requests/*.json']
+  workflow_dispatch:
+    inputs:
+      file:
+        description: Story or draft already in the repository
+        required: true
+        type: string
+      schedule:
+        description: Schedule it on YouTube if every check passes
+        type: boolean
+        default: true
 permissions:
   contents: read
 jobs:
-  qc:
+  short:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 30
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
           fetch-depth: 2
+      - name: Find the new file
+        id: file
+        env:
+          FILE: ${{ inputs.file }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$FILE" ]]; then
+            mapfile -t files < <(git diff HEAD^ HEAD --name-only --diff-filter=A -- 'episodes/daily/stories/*.json' 'episodes/daily/qc-requests/*.json')
+            if [[ "${#files[@]}" -ne 1 ]]; then echo "::error::Add exactly one new file per commit (found ${#files[@]}). Existing files are never edited; use a new name."; exit 1; fi
+            FILE="${files[0]}"
+          fi
+          [[ "$FILE" =~ ^episodes/daily/(stories|qc-requests)/[A-Za-z0-9_-]+\.json$ && -f "$FILE" ]]
+          echo "path=$FILE" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Install local-only ASR and rendering tools
+      - name: Install voice, caption and video tools
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y ffmpeg fonts-liberation fonts-dejavu-core
-          python -m pip install faster-whisper==1.1.1 requests pillow
-      - name: Render and measure draft only
+          sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-dejavu-core espeak-ng libsndfile1 >/dev/null
+          if [[ "${{ steps.file.outputs.path }}" == episodes/daily/stories/* ]]; then
+            python -m pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
+            python -m pip install --quiet kokoro==0.9.4 soundfile
+          fi
+          python -m pip install --quiet faster-whisper==1.1.1 requests pillow
+      - name: Make and check the video
         env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          REVIEW_MODEL: ${{ vars.REVIEW_MODEL }}
           HF_HUB_DISABLE_TELEMETRY: '1'
           HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
-        run: |
-          set -euo pipefail
-          mapfile -t files < <(git diff HEAD^ HEAD --name-only --diff-filter=A -- 'episodes/daily/qc-requests/*.json')
-          test "${#files[@]}" -eq 1
-          [[ "${files[0]}" =~ ^episodes/daily/qc-requests/[A-Za-z0-9_-]+\.json$ ]]
-          mkdir -p "$RUNNER_TEMP/qc"
-          python episodes/daily/pipeline.py "${files[0]}" --preview --out "$RUNNER_TEMP/qc/preview.mp4"
-          python episodes/daily/audio_qc.py "${files[0]}" "$RUNNER_TEMP/qc/preview.mp4" --out "$RUNNER_TEMP/qc/audio-qc.json"
-          mkdir -p "$RUNNER_TEMP/review-pack"
-          python episodes/compliance/audit.py --manifest "${files[0]}" --out "$RUNNER_TEMP/review-pack/editorial-report.json"
-          python episodes/compliance/review_pack.py --manifest "${files[0]}" --video "$RUNNER_TEMP/qc/preview.mp4" --out "$RUNNER_TEMP/review-pack" --qc-dir "$RUNNER_TEMP/qc"
-          python episodes/compliance/caption_repair.py --manifest "${files[0]}" --qc "$RUNNER_TEMP/qc/audio-qc.json" --out "$RUNNER_TEMP/review-pack/timing-repair.json"
-          cp "$RUNNER_TEMP/qc/audio-qc.json" "$RUNNER_TEMP/review-pack/"
+        run: python episodes/daily/autopilot.py make "${{ steps.file.outputs.path }}" "$RUNNER_TEMP/work"
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: objective-qc-unapproved
-          path: ${{ runner.temp }}/qc/
-          if-no-files-found: error
+          path: ${{ runner.temp }}/work/qc/
+          if-no-files-found: ignore
           retention-days: 7
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: compact-editorial-review
-          path: ${{ runner.temp }}/review-pack/
-          if-no-files-found: error
+          path: ${{ runner.temp }}/work/review-pack/
+          if-no-files-found: ignore
           retention-days: 7
+      - name: Reserve the next free slot and schedule on YouTube
+        if: github.event_name == 'push' || inputs.schedule
+        env:
+          YOUTUBE_OAUTH: ${{ secrets.YOUTUBE_OAUTH }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gh auth setup-git
+          python episodes/daily/autopilot.py release "${{ steps.file.outputs.path }}" "$RUNNER_TEMP/work"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: schedule-receipt
+          path: ${{ runner.temp }}/receipt.json
+          if-no-files-found: ignore
+          retention-days: 30
