@@ -1,0 +1,11 @@
+{
+  "id": "2026-12-28-0800",
+  "draft": "episodes/daily/qc-requests/deep-sea-red-final.json",
+  "preview_run_id": 52042014675,
+  "reviewer": "gpt-6.1-terra automatic review",
+  "checks": {
+    "facts_ok": true,
+    "rights_ok": true,
+    "looks_ok": true
+  }
+}
