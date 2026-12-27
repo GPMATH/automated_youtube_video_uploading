@@ -31,7 +31,7 @@ jobs:
             echo "new_policy=true" >> "$GITHUB_OUTPUT"
             count=$(find episodes/daily/queue -maxdepth 1 -type f -name "${name:0:10}-*.json" | wc -l)
             test "$count" -le 3
-            run_id=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["review"]["preview_run_id"])' "${files[0]}")
+            run_id=$(python3 -c 'import json,sys; m=json.load(open(sys.argv[1])); print((m if "draft" in m else m["review"])["preview_run_id"])' "${files[0]}")
             [[ "$run_id" =~ ^[0-9]+$ ]]
             echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
           fi
