@@ -1,0 +1,5538 @@
+{
+  "id": "2026-12-28",
+  "producer": "One Bolt Later Documentary Producer",
+  "title": "The Underwater Waterfall That Left a Chemical Shoreline",
+  "description": "The trail of a vanished undersea waterfall leads to a larger question: how can a fluid boundary leave a geological and ecological record? Follow the evidence from Hidalgo Basin to a separate measured brine pool, then compare active seep ecosystems. Footage from different dives is illustrative unless identified; brine pool measurements from the 1990 paper are not measurements of the 2018 pool. AI-generated narration (Kokoro, am_michael). No source audio or music.\n\nFootage credits:\nNOAA Ocean Exploration, Gulf of Mexico 2018 — https://oceanexplorer.noaa.gov/multimedia/video-playlist-seeps-seepscapes/\nNOAA Ocean Exploration, Gulf of Mexico 2017 — https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1711-chemosynthesis/\nNOAA Ocean Exploration, Windows to the Deep 2019 — https://oceanexplorer.noaa.gov/multimedia/video-playlist-seeps-wonder/\nNOAA Ocean Exploration, Seascape Alaska — https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2304-bubbles/\nNOAA Ocean Exploration, Northeast U.S. Canyons Expedition 2013 — https://oceanexplorer.noaa.gov/multimedia/edu-themes-cold-seeps-media-video-multimedia-northeast/\n\nResearch:\nhttps://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1803/logs/apr27/welcome.html\nhttps://oceanexplorer.noaa.gov/multimedia/daily-image-media-20201002/\nhttps://oceanexplorer.noaa.gov/multimedia/daily-image-media-20211002/\nhttps://www.noaa.gov/jetstream/ocean/sea-water\nhttps://pubmed.ncbi.nlm.nih.gov/17733371/\nhttps://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/cold-seep-communities-fact-sheet.pdf\nhttps://pubmed.ncbi.nlm.nih.gov/21141033/\nhttps://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2304-bubbles/\nhttps://oceanexplorer.noaa.gov/multimedia/video-playlist-seeps-wonder/",
+  "original_contribution": "A source-led forensic comparison of a vanished dense-fluid route, independent salinity and mussel-bed measurements, and seep community succession; interprets the shore as a record of changing geological conditions rather than a curiosity. New expedition footage, numerical comparison and original mechanisms distinguish multiple observed sites from general ecological explanation.",
+  "narrative_arc": "A visual anomaly at Hidalgo Basin leads to a density mechanism; an independent measurement explains why life clusters at the interface, then the original shells and stains overturn the impression of an active waterfall; different seep observations reveal the physical legacy of an ecosystem.",
+  "editorial": {
+    "topic": "Undersea brine pools, cold-seep chemistry and ecological succession",
+    "hook_style": "visual paradox followed by physical evidence",
+    "structure": "site observation, physical mechanism, independent measured comparison, ecological mechanism, return to unresolved evidence, legacy",
+    "visual_style": "investigation",
+    "narrator_id": "Kokoro-82M am_michael",
+    "delivery": "Measured field-investigation style: natural pauses, emphasis on contrast and evidence, no sensationalized discovery claim",
+    "thesis": "Chemical shorelines are a record of physical transport and biological habitat construction; independent measurements and observations separate evidence from ecological inference.",
+    "claims": [
+      {
+        "claim": "In 2018 Dive 06 in Hidalgo Basin, the team observed a dark blue brine pool and shells, and interpreted uphill sediment streaks as an old brine waterfall.",
+        "source_refs": [
+          "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1803/logs/apr27/welcome.html",
+          "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20201002/",
+          "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20211002/"
+        ]
+      },
+      {
+        "claim": "Jurassic salt deposits more than 180 million years old can deform upward; seawater dissolves salt, making dense brine that flows down slopes and collects in depressions.",
+        "source_refs": [
+          "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1803/logs/apr27/welcome.html",
+          "https://www.noaa.gov/jetstream/ocean/sea-water"
+        ]
+      },
+      {
+        "claim": "A 1990 paper reported a separate Gulf pool at 650 m with salinity 121.35, near-anoxic methane-rich brine, and 540 m² mussel bed.",
+        "source_refs": [
+          "https://pubmed.ncbi.nlm.nih.gov/17733371/"
+        ]
+      },
+      {
+        "claim": "Normal seawater salinity is around 35; concentrated brine is denser.",
+        "source_refs": [
+          "https://www.noaa.gov/jetstream/ocean/sea-water",
+          "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1803/logs/apr27/welcome.html"
+        ]
+      },
+      {
+        "claim": "Methane-using symbionts nourish seep mussels; seep tubeworms host sulfide-using symbionts. Chemical primary production differs from sunlight-driven production.",
+        "source_refs": [
+          "https://pubmed.ncbi.nlm.nih.gov/17733371/",
+          "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/cold-seep-communities-fact-sheet.pdf"
+        ]
+      },
+      {
+        "claim": "Microbial activity at seeps can lead to carbonate deposition, which creates hard habitat; mussels and tubeworms create habitat occupied by other animals.",
+        "source_refs": [
+          "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/cold-seep-communities-fact-sheet.pdf",
+          "https://pubmed.ncbi.nlm.nih.gov/21141033/"
+        ]
+      },
+      {
+        "claim": "In 2023 mapping identified an Alaska seep, later confirmed by dive observations of gas bubbles, carbonates and tubeworms.",
+        "source_refs": [
+          "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2304-bubbles/"
+        ]
+      },
+      {
+        "claim": "The 2018 shells suggested a formerly active community, not a dated timeline; the 2019 Atlantic dive saw living and dead mussels, mats and fluid seepage but no active bubble streams.",
+        "source_refs": [
+          "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1803/logs/apr27/welcome.html",
+          "https://oceanexplorer.noaa.gov/multimedia/video-playlist-seeps-wonder/"
+        ]
+      },
+      {
+        "claim": "As seepage declines, mussels may disappear and tubeworms may persist if sulfide remains, then corals and sponges can colonize carbonate rock after seepage ends; ecological trajectories vary.",
+        "source_refs": [
+          "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/cold-seep-communities-fact-sheet.pdf",
+          "https://pubmed.ncbi.nlm.nih.gov/21141033/"
+        ]
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "path": "episodes/documentaries/chapters/2026-12-28/01.json",
+      "sha256": "19c02abc91ca03c6c14671ec64bfc670a287aa1bd5d7a8a8ede459a271a61fe4"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-28/02.json",
+      "sha256": "a589b3bcd2489a59396598155424412218c494251dcca2a5802b59efffbb6af7"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-28/03.json",
+      "sha256": "14f487ffa27c7f6f33eba508f64c1a4c7f04569631d82563b0479b3180459b1d"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-28/04.json",
+      "sha256": "f19ba12515b17e8dbcd95fe421c9148e06eddfb7e0b5723df059d75316660ee3"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-28/05.json",
+      "sha256": "64b47eeddf28297f5d7824ffd48c4875b972c21b6fd7618bf9269796ac0b178d"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-28/06.json",
+      "sha256": "d633ecc62b81728d4398901bf57b97d739a112ee2734c472ce7914d3b7561b40"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-28/07.json",
+      "sha256": "527a908c73b69eba0d9f3b3656fcb0e65f618f073ec32e6584ea8444700c11b3"
+    }
+  ],
+  "preproduction": {
+    "run_id": 52056878621,
+    "artifact_id": 17954951966,
+    "voice": "am_michael",
+    "engine": "Kokoro-82M",
+    "request": "episodes/documentaries/preproduction-requests/2026-12-28.json",
+    "narration_receipts": [
+      {
+        "chapter": 1,
+        "receipt_sha256": "47807385b1a340ba456c68a4f02c7730b45c43316ef5008ab6a2b8fb407c4d86",
+        "voice_ogg_sha256": "8d0065f0680f35bd998bf2ada6cbad450debb247cd5153522f4e2c441ff99218"
+      },
+      {
+        "chapter": 2,
+        "receipt_sha256": "82fefe9b49b1ddcc970da294f1b9841db58f176ec4563b0a4f64df4b21d275ac",
+        "voice_ogg_sha256": "6086eb8279ad1f48847c27c120511c325ab4292d0ab397e2335b6a3c9e9f176d"
+      },
+      {
+        "chapter": 3,
+        "receipt_sha256": "277f40cb0922ecc93bc31bef79feed881c31ea4b361a1d61fba63b6cd55a2bcb",
+        "voice_ogg_sha256": "de139272af176685752de2e3d9082ed693708cb27cdeab18b328b5c17845c881"
+      },
+      {
+        "chapter": 4,
+        "receipt_sha256": "56045bc9e8037e93d2b453b04a8043379cac64660aa7443e72882a631bd2bcdc",
+        "voice_ogg_sha256": "bc3c173a2ef67d4ea8398367019d67a110caa7a86feec00eda3cb878b03cf3cb"
+      },
+      {
+        "chapter": 5,
+        "receipt_sha256": "4bd274c73c65c4d49b89e30528b3d15b9e6f220b9090b340fb333cc057fb6876",
+        "voice_ogg_sha256": "4ab094a6317f4becb80b2f00bff11a040f1893d62efb6dadff0aea3631c28f7f"
+      },
+      {
+        "chapter": 6,
+        "receipt_sha256": "f2c19caacbfb2fe279008bbc17ae2fec2784820785097b1e7fbea7cc1fe297c5",
+        "voice_ogg_sha256": "1c2f9c196bec18539695b6a515e5083378e1dd8e801cb9c9a7756eb345bc2bcc"
+      },
+      {
+        "chapter": 7,
+        "receipt_sha256": "ab7f1bcc07aced8fe479dbe6e34820076ca243ac73a40275ab07c0f6112929c3",
+        "voice_ogg_sha256": "f9e9528159eb8920148fabac16eb50dd75b47f8ce26b0b2b6b0840a15b1876ae"
+      }
+    ],
+    "repair_voice": {
+      "run_id": 52058398524,
+      "artifact_id": 17954469318,
+      "chapter": 7,
+      "receipt_sha256": "d27f6370a9d28d223bb4414ad1e5c23e8a0194a83816f4f786cd321aef34a962",
+      "voice_ogg_sha256": "f46897e74aab19265022873e40cd8288a52a261e7c76eb89da130ad631b9fef8",
+      "request": "episodes/documentaries/preproduction-requests/2026-12-28-repair1.json"
+    }
+  },
+  "repair_note": "Revision 1: equivalent numeral display only (same spoken factual content); real word-timestamp aligned cues and audio mastering of three chapters to reduce true peaks; source timing fixes. New exact preview and review required. Chapter 7 narration regenerated with clearer carbonate-rock sentence in same am_michael voice.",
+  "review": {
+    "verdict": "APPROVED",
+    "reviewer": "independent-documentary-technical-reviewer",
+    "review_mode": "measured",
+    "issues": [],
+    "manifest_sha256": "0e204ae4587854832cc0223d53538d28e3b05a3c800547fe80e536f7ec5d9a8a",
+    "preview_sha256": "442ef20c6b48439754ddc1171c6504f028f5fcf395c52e7d185fc79f101ee6e3",
+    "preview_run_id": 52058683533,
+    "checks": {
+      "facts_and_context": true,
+      "commercial_rights_and_attribution": true,
+      "original_story_and_pacing": true,
+      "caption_and_visual_quality": true,
+      "audio_quality": true,
+      "title_description_and_disclosure": true,
+      "originality_and_inventory": true,
+      "advertiser_safety": true,
+      "chapter_transitions": true,
+      "watched_full_preview": false,
+      "listened_full_audio": false
+    },
+    "visual_evidence": {
+      "full_decode": true,
+      "all_shots_cues_and_transitions_inspected": true,
+      "frames_inspected": 427,
+      "preview_sha256": "442ef20c6b48439754ddc1171c6504f028f5fcf395c52e7d185fc79f101ee6e3",
+      "method": "Exact full-timeline sampled contact sheets (27 sheets, at most 2s grid plus shot boundaries/midpoints, cue, graphic, and chapter samples); both exact graphics sheets. Direct moving-image or audio playback unavailable."
+    },
+    "chapter_audio_evidence": [
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "2b3374ef2e0f88786f17219aa7461488676bddad5805a0337969d59f817a4770",
+        "preview_sha256": "5cc1f879ec79740099ee2f152e13562f89515825fa764ec7a280080a0adb38f3",
+        "voice_sha256": "8d0065f0680f35bd998bf2ada6cbad450debb247cd5153522f4e2c441ff99218",
+        "script_wer": 0.0,
+        "caption_match_fraction": 1.0,
+        "max_caption_offset_seconds": 0,
+        "min_cue_match_fraction": 1.0,
+        "signal": {
+          "lufs": -17.19,
+          "true_peak_dbfs": -1.36,
+          "longest_silence_s": 1.1,
+          "duration_s": 45.952
+        },
+        "transcript": "A shoreline should mark the place where water meets air. But on the floor of the Gulf of Mexico, explorers found water with its own shore. In 2018, the robot deep discoverer crossed a low rise in Hidalgo Basin. The camera looked down into a small depression. At its bottom was a dark blue pool, bordered by white mussel shells. The team recognized an underwater pool of concentrated salt water. But the most revealing clue was not inside the pool. It lay uphill in a series of dark streaks across the sediment. Those marks would help explain why this unusual habitat existed at all.",
+        "segments": [
+          {
+            "text": " A shoreline should mark the place where water meets air.",
+            "start": 0.0,
+            "end": 3.28,
+            "avg_logprob": -0.0979414404123679,
+            "words": [
+              {
+                "word": " A",
+                "start": 0.0,
+                "end": 0.52,
+                "probability": 0.5954934358596802
+              },
+              {
+                "word": " shoreline",
+                "start": 0.52,
+                "end": 1.04,
+                "probability": 0.9790610373020172
+              },
+              {
+                "word": " should",
+                "start": 1.04,
+                "end": 1.24,
+                "probability": 0.9948179125785828
+              },
+              {
+                "word": " mark",
+                "start": 1.24,
+                "end": 1.5,
+                "probability": 0.997175931930542
+              },
+              {
+                "word": " the",
+                "start": 1.5,
+                "end": 1.68,
+                "probability": 0.9978554844856262
+              },
+              {
+                "word": " place",
+                "start": 1.68,
+                "end": 1.92,
+                "probability": 0.9985462427139282
+              },
+              {
+                "word": " where",
+                "start": 1.92,
+                "end": 2.26,
+                "probability": 0.9928106665611267
+              },
+              {
+                "word": " water",
+                "start": 2.26,
+                "end": 2.58,
+                "probability": 0.9940639138221741
+              },
+              {
+                "word": " meets",
+                "start": 2.58,
+                "end": 2.88,
+                "probability": 0.9976953864097595
+              },
+              {
+                "word": " air.",
+                "start": 2.88,
+                "end": 3.28,
+                "probability": 0.9959989786148071
+              }
+            ]
+          },
+          {
+            "text": " But on the floor of the Gulf of Mexico, explorers found water with its own shore.",
+            "start": 4.3,
+            "end": 9.26,
+            "avg_logprob": -0.0979414404123679,
+            "words": [
+              {
+                "word": " But",
+                "start": 4.3,
+                "end": 4.5,
+                "probability": 0.9814436435699463
+              },
+              {
+                "word": " on",
+                "start": 4.5,
+                "end": 4.6,
+                "probability": 0.9708758592605591
+              },
+              {
+                "word": " the",
+                "start": 4.6,
+                "end": 4.74,
+                "probability": 0.9995718598365784
+              },
+              {
+                "word": " floor",
+                "start": 4.74,
+                "end": 5.02,
+                "probability": 0.9909107089042664
+              },
+              {
+                "word": " of",
+                "start": 5.02,
+                "end": 5.24,
+                "probability": 0.9932543635368347
+              },
+              {
+                "word": " the",
+                "start": 5.24,
+                "end": 5.32,
+                "probability": 0.9893130660057068
+              },
+              {
+                "word": " Gulf",
+                "start": 5.32,
+                "end": 5.52,
+                "probability": 0.9763140082359314
+              },
+              {
+                "word": " of",
+                "start": 5.52,
+                "end": 5.72,
+                "probability": 0.9973742961883545
+              },
+              {
+                "word": " Mexico,",
+                "start": 5.72,
+                "end": 6.28,
+                "probability": 0.9992691874504089
+              },
+              {
+                "word": " explorers",
+                "start": 6.94,
+                "end": 7.32,
+                "probability": 0.9829517006874084
+              },
+              {
+                "word": " found",
+                "start": 7.32,
+                "end": 7.78,
+                "probability": 0.9988971948623657
+              },
+              {
+                "word": " water",
+                "start": 7.78,
+                "end": 8.2,
+                "probability": 0.9987190961837769
+              },
+              {
+                "word": " with",
+                "start": 8.2,
+                "end": 8.44,
+                "probability": 0.9961692690849304
+              },
+              {
+                "word": " its",
+                "start": 8.44,
+                "end": 8.58,
+                "probability": 0.9861205220222473
+              },
+              {
+                "word": " own",
+                "start": 8.58,
+                "end": 8.84,
+                "probability": 0.9985553622245789
+              },
+              {
+                "word": " shore.",
+                "start": 8.84,
+                "end": 9.26,
+                "probability": 0.9976599216461182
+              }
+            ]
+          },
+          {
+            "text": " In 2018, the robot deep discoverer crossed a low rise in Hidalgo Basin.",
+            "start": 10.38,
+            "end": 15.64,
+            "avg_logprob": -0.0979414404123679,
+            "words": [
+              {
+                "word": " In",
+                "start": 10.38,
+                "end": 10.54,
+                "probability": 0.9937093257904053
+              },
+              {
+                "word": " 2018,",
+                "start": 10.54,
+                "end": 11.12,
+                "probability": 0.9974945783615112
+              },
+              {
+                "word": " the",
+                "start": 11.94,
+                "end": 12.02,
+                "probability": 0.9953945279121399
+              },
+              {
+                "word": " robot",
+                "start": 12.02,
+                "end": 12.38,
+                "probability": 0.9288492798805237
+              },
+              {
+                "word": " deep",
+                "start": 12.38,
+                "end": 12.72,
+                "probability": 0.8019554018974304
+              },
+              {
+                "word": " discoverer",
+                "start": 12.72,
+                "end": 13.36,
+                "probability": 0.8904141187667847
+              },
+              {
+                "word": " crossed",
+                "start": 13.36,
+                "end": 13.62,
+                "probability": 0.9929054975509644
+              },
+              {
+                "word": " a",
+                "start": 13.62,
+                "end": 13.84,
+                "probability": 0.9857695698738098
+              },
+              {
+                "word": " low",
+                "start": 13.84,
+                "end": 14.06,
+                "probability": 0.9991716146469116
+              },
+              {
+                "word": " rise",
+                "start": 14.06,
+                "end": 14.54,
+                "probability": 0.880237877368927
+              },
+              {
+                "word": " in",
+                "start": 14.54,
+                "end": 14.78,
+                "probability": 0.9885899424552917
+              },
+              {
+                "word": " Hidalgo",
+                "start": 14.78,
+                "end": 15.32,
+                "probability": 0.9854791760444641
+              },
+              {
+                "word": " Basin.",
+                "start": 15.32,
+                "end": 15.64,
+                "probability": 0.8407214283943176
+              }
+            ]
+          },
+          {
+            "text": " The camera looked down into a small depression.",
+            "start": 16.82,
+            "end": 19.32,
+            "avg_logprob": -0.0979414404123679,
+            "words": [
+              {
+                "word": " The",
+                "start": 16.82,
+                "end": 17.04,
+                "probability": 0.9982093572616577
+              },
+              {
+                "word": " camera",
+                "start": 17.04,
+                "end": 17.32,
+                "probability": 0.998172402381897
+              },
+              {
+                "word": " looked",
+                "start": 17.32,
+                "end": 17.6,
+                "probability": 0.9910637140274048
+              },
+              {
+                "word": " down",
+                "start": 17.6,
+                "end": 18.02,
+                "probability": 0.9994494318962097
+              },
+              {
+                "word": " into",
+                "start": 18.02,
+                "end": 18.26,
+                "probability": 0.9940630793571472
+              },
+              {
+                "word": " a",
+                "start": 18.26,
+                "end": 18.44,
+                "probability": 0.9990713596343994
+              },
+              {
+                "word": " small",
+                "start": 18.44,
+                "end": 18.78,
+                "probability": 0.9970980882644653
+              },
+              {
+                "word": " depression.",
+                "start": 18.78,
+                "end": 19.32,
+                "probability": 0.9983602166175842
+              }
+            ]
+          },
+          {
+            "text": " At its bottom was a dark blue pool, bordered by white mussel shells.",
+            "start": 20.44,
+            "end": 24.64,
+            "avg_logprob": -0.0979414404123679,
+            "words": [
+              {
+                "word": " At",
+                "start": 20.44,
+                "end": 20.64,
+                "probability": 0.9943966865539551
+              },
+              {
+                "word": " its",
+                "start": 20.64,
+                "end": 20.8,
+                "probability": 0.9855664968490601
+              },
+              {
+                "word": " bottom",
+                "start": 20.8,
+                "end": 21.14,
+                "probability": 0.998532772064209
+              },
+              {
+                "word": " was",
+                "start": 21.14,
+                "end": 21.34,
+                "probability": 0.9771464467048645
+              },
+              {
+                "word": " a",
+                "start": 21.34,
+                "end": 21.5,
+                "probability": 0.997943103313446
+              },
+              {
+                "word": " dark",
+                "start": 21.5,
+                "end": 21.76,
+                "probability": 0.9989054203033447
+              },
+              {
+                "word": " blue",
+                "start": 21.76,
+                "end": 22.06,
+                "probability": 0.9632917046546936
+              },
+              {
+                "word": " pool,",
+                "start": 22.06,
+                "end": 22.56,
+                "probability": 0.9994290471076965
+              },
+              {
+                "word": " bordered",
+                "start": 22.96,
+                "end": 23.32,
+                "probability": 0.9929341375827789
+              },
+              {
+                "word": " by",
+                "start": 23.32,
+                "end": 23.64,
+                "probability": 0.9992250204086304
+              },
+              {
+                "word": " white",
+                "start": 23.64,
+                "end": 23.94,
+                "probability": 0.9931668639183044
+              },
+              {
+                "word": " mussel",
+                "start": 23.94,
+                "end": 24.32,
+                "probability": 0.8295841217041016
+              },
+              {
+                "word": " shells.",
+                "start": 24.32,
+                "end": 24.64,
+                "probability": 0.99457848072052
+              }
+            ]
+          },
+          {
+            "text": " The team recognized an underwater pool of concentrated salt water.",
+            "start": 25.64,
+            "end": 30.38,
+            "avg_logprob": -0.05485522381046362,
+            "words": [
+              {
+                "word": " The",
+                "start": 25.58,
+                "end": 25.96,
+                "probability": 0.5661143064498901
+              },
+              {
+                "word": " team",
+                "start": 25.96,
+                "end": 26.26,
+                "probability": 0.990264892578125
+              },
+              {
+                "word": " recognized",
+                "start": 26.26,
+                "end": 26.86,
+                "probability": 0.9588735103607178
+              },
+              {
+                "word": " an",
+                "start": 26.86,
+                "end": 27.16,
+                "probability": 0.9939566850662231
+              },
+              {
+                "word": " underwater",
+                "start": 27.16,
+                "end": 27.68,
+                "probability": 0.9553518295288086
+              },
+              {
+                "word": " pool",
+                "start": 27.68,
+                "end": 28.18,
+                "probability": 0.9985445737838745
+              },
+              {
+                "word": " of",
+                "start": 28.18,
+                "end": 28.82,
+                "probability": 0.9947047829627991
+              },
+              {
+                "word": " concentrated",
+                "start": 28.82,
+                "end": 29.48,
+                "probability": 0.997425377368927
+              },
+              {
+                "word": " salt",
+                "start": 29.48,
+                "end": 29.92,
+                "probability": 0.9956887364387512
+              },
+              {
+                "word": " water.",
+                "start": 29.92,
+                "end": 30.38,
+                "probability": 0.8537003397941589
+              }
+            ]
+          },
+          {
+            "text": " But the most revealing clue was not inside the pool.",
+            "start": 31.4,
+            "end": 34.52,
+            "avg_logprob": -0.05485522381046362,
+            "words": [
+              {
+                "word": " But",
+                "start": 31.4,
+                "end": 31.62,
+                "probability": 0.988646924495697
+              },
+              {
+                "word": " the",
+                "start": 31.62,
+                "end": 31.72,
+                "probability": 0.9749396443367004
+              },
+              {
+                "word": " most",
+                "start": 31.72,
+                "end": 31.92,
+                "probability": 0.9985454082489014
+              },
+              {
+                "word": " revealing",
+                "start": 31.92,
+                "end": 32.48,
+                "probability": 0.9962848424911499
+              },
+              {
+                "word": " clue",
+                "start": 32.48,
+                "end": 32.88,
+                "probability": 0.9976910352706909
+              },
+              {
+                "word": " was",
+                "start": 32.88,
+                "end": 33.34,
+                "probability": 0.9932222366333008
+              },
+              {
+                "word": " not",
+                "start": 33.34,
+                "end": 33.62,
+                "probability": 0.9976359605789185
+              },
+              {
+                "word": " inside",
+                "start": 33.62,
+                "end": 34.06,
+                "probability": 0.9970372915267944
+              },
+              {
+                "word": " the",
+                "start": 34.06,
+                "end": 34.24,
+                "probability": 0.9957387447357178
+              },
+              {
+                "word": " pool.",
+                "start": 34.24,
+                "end": 34.52,
+                "probability": 0.9992244243621826
+              }
+            ]
+          },
+          {
+            "text": " It lay uphill in a series of dark streaks across the sediment.",
+            "start": 35.58,
+            "end": 39.48,
+            "avg_logprob": -0.05485522381046362,
+            "words": [
+              {
+                "word": " It",
+                "start": 35.58,
+                "end": 35.82,
+                "probability": 0.9955192804336548
+              },
+              {
+                "word": " lay",
+                "start": 35.82,
+                "end": 36.06,
+                "probability": 0.9904211759567261
+              },
+              {
+                "word": " uphill",
+                "start": 36.06,
+                "end": 36.56,
+                "probability": 0.99765944480896
+              },
+              {
+                "word": " in",
+                "start": 36.56,
+                "end": 37.14,
+                "probability": 0.7770829200744629
+              },
+              {
+                "word": " a",
+                "start": 37.14,
+                "end": 37.26,
+                "probability": 0.9921284914016724
+              },
+              {
+                "word": " series",
+                "start": 37.26,
+                "end": 37.56,
+                "probability": 0.9992620348930359
+              },
+              {
+                "word": " of",
+                "start": 37.56,
+                "end": 37.82,
+                "probability": 0.998462438583374
+              },
+              {
+                "word": " dark",
+                "start": 37.82,
+                "end": 38.1,
+                "probability": 0.9979419112205505
+              },
+              {
+                "word": " streaks",
+                "start": 38.1,
+                "end": 38.46,
+                "probability": 0.9851035475730896
+              },
+              {
+                "word": " across",
+                "start": 38.46,
+                "end": 38.84,
+                "probability": 0.9986146688461304
+              },
+              {
+                "word": " the",
+                "start": 38.84,
+                "end": 39.08,
+                "probability": 0.9979047775268555
+              },
+              {
+                "word": " sediment.",
+                "start": 39.08,
+                "end": 39.48,
+                "probability": 0.9886361956596375
+              }
+            ]
+          },
+          {
+            "text": " Those marks would help explain why this unusual habitat existed at all.",
+            "start": 40.7,
+            "end": 45.26,
+            "avg_logprob": -0.05485522381046362,
+            "words": [
+              {
+                "word": " Those",
+                "start": 40.7,
+                "end": 40.9,
+                "probability": 0.9938700199127197
+              },
+              {
+                "word": " marks",
+                "start": 40.9,
+                "end": 41.16,
+                "probability": 0.9976162910461426
+              },
+              {
+                "word": " would",
+                "start": 41.16,
+                "end": 41.4,
+                "probability": 0.996816098690033
+              },
+              {
+                "word": " help",
+                "start": 41.4,
+                "end": 41.62,
+                "probability": 0.9967141151428223
+              },
+              {
+                "word": " explain",
+                "start": 41.62,
+                "end": 42.18,
+                "probability": 0.9974068999290466
+              },
+              {
+                "word": " why",
+                "start": 42.18,
+                "end": 42.56,
+                "probability": 0.9973190426826477
+              },
+              {
+                "word": " this",
+                "start": 42.56,
+                "end": 42.76,
+                "probability": 0.9964008331298828
+              },
+              {
+                "word": " unusual",
+                "start": 42.76,
+                "end": 43.52,
+                "probability": 0.9390814304351807
+              },
+              {
+                "word": " habitat",
+                "start": 43.52,
+                "end": 44.26,
+                "probability": 0.9963326454162598
+              },
+              {
+                "word": " existed",
+                "start": 44.26,
+                "end": 44.72,
+                "probability": 0.9982036352157593
+              },
+              {
+                "word": " at",
+                "start": 44.72,
+                "end": 45.0,
+                "probability": 0.9756132960319519
+              },
+              {
+                "word": " all.",
+                "start": 45.0,
+                "end": 45.26,
+                "probability": 0.9993332028388977
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "A shoreline should mark the place where water\nmeets air.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "But on the floor of the Gulf of Mexico,\nexplorers found water with its own shore.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "In 2018, the robot Deep Discoverer crossed a\nlow rise in Hidalgo Basin.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The camera looked down into a small\ndepression.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "At its bottom was a dark blue pool, bordered\nby white mussel shells.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The team recognized an underwater pool of\nconcentrated salt water.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "But the most revealing clue was not inside the\npool.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "It lay uphill, in a series of dark streaks\nacross the sediment.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Those marks would help explain why this\nunusual habitat existed at all.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      },
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "2180ceee8cabb4a4f2a0eb168d78d82bd1cedb61444b1cc593915f2170fb19ad",
+        "preview_sha256": "4d4018af487edd648e76db68363e803baa06cdcebc3d3b064fdbb077f30629b7",
+        "voice_sha256": "305efaf3c3bbc5b219cd71d68c057ef6ba24cc8c79a4409cca0c1ffc3aa972ed",
+        "script_wer": 0.0,
+        "caption_match_fraction": 1.0,
+        "max_caption_offset_seconds": 0.02,
+        "min_cue_match_fraction": 1.0,
+        "signal": {
+          "lufs": -16.08,
+          "true_peak_dbfs": -1.21,
+          "longest_silence_s": 1.1,
+          "duration_s": 46.6986875
+        },
+        "transcript": "The clue begins deep underneath the gulf. More than 180 million years ago, large deposits of salt accumulated there. Buried beneath rock, the salt can slowly deform and rise. As it approaches the seabed, it may fracture the layers around it. Seawater reaching, the buried salt dissolves some of it. The resulting concentrated brine is denser than the surrounding seawater. Gravity then carries it down the seabed. It can run along slopes and collect in depressions. There is no solid barrier at the surface of such a pool. The two liquids can mix, but the heavier fluid tends to remain below.",
+        "segments": [
+          {
+            "text": " The clue begins deep underneath the gulf.",
+            "start": 0.0,
+            "end": 2.52,
+            "avg_logprob": -0.09955193121711929,
+            "words": [
+              {
+                "word": " The",
+                "start": 0.0,
+                "end": 0.5,
+                "probability": 0.9544448256492615
+              },
+              {
+                "word": " clue",
+                "start": 0.5,
+                "end": 0.78,
+                "probability": 0.9306830167770386
+              },
+              {
+                "word": " begins",
+                "start": 0.78,
+                "end": 1.22,
+                "probability": 0.9969948530197144
+              },
+              {
+                "word": " deep",
+                "start": 1.22,
+                "end": 1.56,
+                "probability": 0.9970327615737915
+              },
+              {
+                "word": " underneath",
+                "start": 1.56,
+                "end": 1.94,
+                "probability": 0.9819820523262024
+              },
+              {
+                "word": " the",
+                "start": 1.94,
+                "end": 2.24,
+                "probability": 0.9981655478477478
+              },
+              {
+                "word": " gulf.",
+                "start": 2.24,
+                "end": 2.52,
+                "probability": 0.7082282900810242
+              }
+            ]
+          },
+          {
+            "text": " More than 180 million years ago, large deposits of salt accumulated there.",
+            "start": 3.64,
+            "end": 9.94,
+            "avg_logprob": -0.09955193121711929,
+            "words": [
+              {
+                "word": " More",
+                "start": 3.64,
+                "end": 3.84,
+                "probability": 0.9966390132904053
+              },
+              {
+                "word": " than",
+                "start": 3.84,
+                "end": 4.06,
+                "probability": 0.9984057545661926
+              },
+              {
+                "word": " 180",
+                "start": 4.06,
+                "end": 4.72,
+                "probability": 0.9108982682228088
+              },
+              {
+                "word": " million",
+                "start": 4.72,
+                "end": 5.64,
+                "probability": 0.9348584413528442
+              },
+              {
+                "word": " years",
+                "start": 5.64,
+                "end": 6.06,
+                "probability": 0.9987599849700928
+              },
+              {
+                "word": " ago,",
+                "start": 6.06,
+                "end": 6.48,
+                "probability": 0.9987990856170654
+              },
+              {
+                "word": " large",
+                "start": 7.02,
+                "end": 7.3,
+                "probability": 0.9972426891326904
+              },
+              {
+                "word": " deposits",
+                "start": 7.3,
+                "end": 7.86,
+                "probability": 0.9985931515693665
+              },
+              {
+                "word": " of",
+                "start": 7.86,
+                "end": 8.12,
+                "probability": 0.9995785355567932
+              },
+              {
+                "word": " salt",
+                "start": 8.12,
+                "end": 8.44,
+                "probability": 0.9978495836257935
+              },
+              {
+                "word": " accumulated",
+                "start": 8.44,
+                "end": 8.96,
+                "probability": 0.9845938682556152
+              },
+              {
+                "word": " there.",
+                "start": 8.96,
+                "end": 9.94,
+                "probability": 0.9977712631225586
+              }
+            ]
+          },
+          {
+            "text": " Buried beneath rock, the salt can slowly deform and rise.",
+            "start": 10.88,
+            "end": 14.32,
+            "avg_logprob": -0.09955193121711929,
+            "words": [
+              {
+                "word": " Buried",
+                "start": 10.88,
+                "end": 11.06,
+                "probability": 0.9936094582080841
+              },
+              {
+                "word": " beneath",
+                "start": 11.06,
+                "end": 11.32,
+                "probability": 0.9987333416938782
+              },
+              {
+                "word": " rock,",
+                "start": 11.32,
+                "end": 11.74,
+                "probability": 0.9976084232330322
+              },
+              {
+                "word": " the",
+                "start": 12.18,
+                "end": 12.28,
+                "probability": 0.9981939196586609
+              },
+              {
+                "word": " salt",
+                "start": 12.28,
+                "end": 12.54,
+                "probability": 0.9988119602203369
+              },
+              {
+                "word": " can",
+                "start": 12.54,
+                "end": 12.76,
+                "probability": 0.9982513785362244
+              },
+              {
+                "word": " slowly",
+                "start": 12.76,
+                "end": 13.14,
+                "probability": 0.9990222454071045
+              },
+              {
+                "word": " deform",
+                "start": 13.14,
+                "end": 13.66,
+                "probability": 0.9963625073432922
+              },
+              {
+                "word": " and",
+                "start": 13.66,
+                "end": 13.96,
+                "probability": 0.9980792999267578
+              },
+              {
+                "word": " rise.",
+                "start": 13.96,
+                "end": 14.32,
+                "probability": 0.9988929629325867
+              }
+            ]
+          },
+          {
+            "text": " As it approaches the seabed, it may fracture the layers around it.",
+            "start": 15.52,
+            "end": 19.66,
+            "avg_logprob": -0.09955193121711929,
+            "words": [
+              {
+                "word": " As",
+                "start": 15.52,
+                "end": 15.72,
+                "probability": 0.9986405968666077
+              },
+              {
+                "word": " it",
+                "start": 15.72,
+                "end": 15.82,
+                "probability": 0.9989399313926697
+              },
+              {
+                "word": " approaches",
+                "start": 15.82,
+                "end": 16.18,
+                "probability": 0.9990401864051819
+              },
+              {
+                "word": " the",
+                "start": 16.18,
+                "end": 16.46,
+                "probability": 0.9990184307098389
+              },
+              {
+                "word": " seabed,",
+                "start": 16.46,
+                "end": 16.88,
+                "probability": 0.983036200205485
+              },
+              {
+                "word": " it",
+                "start": 17.28,
+                "end": 17.48,
+                "probability": 0.9982193112373352
+              },
+              {
+                "word": " may",
+                "start": 17.48,
+                "end": 17.64,
+                "probability": 0.9984219074249268
+              },
+              {
+                "word": " fracture",
+                "start": 17.64,
+                "end": 18.08,
+                "probability": 0.999476969242096
+              },
+              {
+                "word": " the",
+                "start": 18.08,
+                "end": 18.34,
+                "probability": 0.9985601305961609
+              },
+              {
+                "word": " layers",
+                "start": 18.34,
+                "end": 18.66,
+                "probability": 0.9980873465538025
+              },
+              {
+                "word": " around",
+                "start": 18.66,
+                "end": 19.1,
+                "probability": 0.9993732571601868
+              },
+              {
+                "word": " it.",
+                "start": 19.1,
+                "end": 19.66,
+                "probability": 0.9985342025756836
+              }
+            ]
+          },
+          {
+            "text": " Seawater reaching, the buried salt dissolves some of it.",
+            "start": 20.56,
+            "end": 23.68,
+            "avg_logprob": -0.09955193121711929,
+            "words": [
+              {
+                "word": " Seawater",
+                "start": 20.56,
+                "end": 20.86,
+                "probability": 0.8400528033574423
+              },
+              {
+                "word": " reaching,",
+                "start": 20.86,
+                "end": 21.32,
+                "probability": 0.9812264442443848
+              },
+              {
+                "word": " the",
+                "start": 21.72,
+                "end": 21.8,
+                "probability": 0.9990643858909607
+              },
+              {
+                "word": " buried",
+                "start": 21.8,
+                "end": 22.08,
+                "probability": 0.99735426902771
+              },
+              {
+                "word": " salt",
+                "start": 22.08,
+                "end": 22.54,
+                "probability": 0.9989960789680481
+              },
+              {
+                "word": " dissolves",
+                "start": 22.54,
+                "end": 22.96,
+                "probability": 0.9567121267318726
+              },
+              {
+                "word": " some",
+                "start": 22.96,
+                "end": 23.3,
+                "probability": 0.9995495676994324
+              },
+              {
+                "word": " of",
+                "start": 23.3,
+                "end": 23.46,
+                "probability": 0.9979185461997986
+              },
+              {
+                "word": " it.",
+                "start": 23.46,
+                "end": 23.68,
+                "probability": 0.9993361830711365
+              }
+            ]
+          },
+          {
+            "text": " The resulting concentrated brine is denser than the surrounding seawater.",
+            "start": 24.68,
+            "end": 29.2,
+            "avg_logprob": -0.04619710922643945,
+            "words": [
+              {
+                "word": " The",
+                "start": 24.43,
+                "end": 24.76,
+                "probability": 0.9246782660484314
+              },
+              {
+                "word": " resulting",
+                "start": 24.76,
+                "end": 25.24,
+                "probability": 0.9963422417640686
+              },
+              {
+                "word": " concentrated",
+                "start": 25.24,
+                "end": 26.0,
+                "probability": 0.9746339321136475
+              },
+              {
+                "word": " brine",
+                "start": 26.0,
+                "end": 26.58,
+                "probability": 0.9889538884162903
+              },
+              {
+                "word": " is",
+                "start": 26.58,
+                "end": 27.18,
+                "probability": 0.9909483790397644
+              },
+              {
+                "word": " denser",
+                "start": 27.18,
+                "end": 27.72,
+                "probability": 0.9988240003585815
+              },
+              {
+                "word": " than",
+                "start": 27.72,
+                "end": 27.86,
+                "probability": 0.989916980266571
+              },
+              {
+                "word": " the",
+                "start": 27.86,
+                "end": 28.0,
+                "probability": 0.9960357546806335
+              },
+              {
+                "word": " surrounding",
+                "start": 28.0,
+                "end": 28.44,
+                "probability": 0.9918196201324463
+              },
+              {
+                "word": " seawater.",
+                "start": 28.44,
+                "end": 29.2,
+                "probability": 0.8951330780982971
+              }
+            ]
+          },
+          {
+            "text": " Gravity then carries it down the seabed.",
+            "start": 30.7,
+            "end": 32.4,
+            "avg_logprob": -0.04619710922643945,
+            "words": [
+              {
+                "word": " Gravity",
+                "start": 30.7,
+                "end": 30.7,
+                "probability": 0.993602454662323
+              },
+              {
+                "word": " then",
+                "start": 30.7,
+                "end": 31.04,
+                "probability": 0.9810085296630859
+              },
+              {
+                "word": " carries",
+                "start": 31.04,
+                "end": 31.4,
+                "probability": 0.9956592917442322
+              },
+              {
+                "word": " it",
+                "start": 31.4,
+                "end": 31.62,
+                "probability": 0.9961780309677124
+              },
+              {
+                "word": " down",
+                "start": 31.62,
+                "end": 31.82,
+                "probability": 0.9979186654090881
+              },
+              {
+                "word": " the",
+                "start": 31.82,
+                "end": 32.0,
+                "probability": 0.9967003464698792
+              },
+              {
+                "word": " seabed.",
+                "start": 32.0,
+                "end": 32.4,
+                "probability": 0.984001100063324
+              }
+            ]
+          },
+          {
+            "text": " It can run along slopes and collect in depressions.",
+            "start": 33.4,
+            "end": 36.34,
+            "avg_logprob": -0.04619710922643945,
+            "words": [
+              {
+                "word": " It",
+                "start": 33.4,
+                "end": 33.66,
+                "probability": 0.9950718283653259
+              },
+              {
+                "word": " can",
+                "start": 33.66,
+                "end": 33.82,
+                "probability": 0.9986999034881592
+              },
+              {
+                "word": " run",
+                "start": 33.82,
+                "end": 34.08,
+                "probability": 0.9981879591941833
+              },
+              {
+                "word": " along",
+                "start": 34.08,
+                "end": 34.42,
+                "probability": 0.9930737018585205
+              },
+              {
+                "word": " slopes",
+                "start": 34.42,
+                "end": 34.84,
+                "probability": 0.9965826869010925
+              },
+              {
+                "word": " and",
+                "start": 34.84,
+                "end": 35.18,
+                "probability": 0.9858800768852234
+              },
+              {
+                "word": " collect",
+                "start": 35.18,
+                "end": 35.46,
+                "probability": 0.9739673137664795
+              },
+              {
+                "word": " in",
+                "start": 35.46,
+                "end": 35.68,
+                "probability": 0.9962034821510315
+              },
+              {
+                "word": " depressions.",
+                "start": 35.68,
+                "end": 36.34,
+                "probability": 0.9968545138835907
+              }
+            ]
+          },
+          {
+            "text": " There is no solid barrier at the surface of such a pool.",
+            "start": 37.44,
+            "end": 40.54,
+            "avg_logprob": -0.04619710922643945,
+            "words": [
+              {
+                "word": " There",
+                "start": 37.44,
+                "end": 37.54,
+                "probability": 0.9968768358230591
+              },
+              {
+                "word": " is",
+                "start": 37.54,
+                "end": 37.66,
+                "probability": 0.994867205619812
+              },
+              {
+                "word": " no",
+                "start": 37.66,
+                "end": 37.92,
+                "probability": 0.9971897006034851
+              },
+              {
+                "word": " solid",
+                "start": 37.92,
+                "end": 38.4,
+                "probability": 0.9977598190307617
+              },
+              {
+                "word": " barrier",
+                "start": 38.4,
+                "end": 38.88,
+                "probability": 0.9989426732063293
+              },
+              {
+                "word": " at",
+                "start": 38.88,
+                "end": 39.14,
+                "probability": 0.9957705140113831
+              },
+              {
+                "word": " the",
+                "start": 39.14,
+                "end": 39.3,
+                "probability": 0.9970970153808594
+              },
+              {
+                "word": " surface",
+                "start": 39.3,
+                "end": 39.56,
+                "probability": 0.9983999133110046
+              },
+              {
+                "word": " of",
+                "start": 39.56,
+                "end": 39.84,
+                "probability": 0.9974557757377625
+              },
+              {
+                "word": " such",
+                "start": 39.84,
+                "end": 40.06,
+                "probability": 0.9963556528091431
+              },
+              {
+                "word": " a",
+                "start": 40.06,
+                "end": 40.22,
+                "probability": 0.9932698607444763
+              },
+              {
+                "word": " pool.",
+                "start": 40.22,
+                "end": 40.54,
+                "probability": 0.9994039535522461
+              }
+            ]
+          },
+          {
+            "text": " The two liquids can mix, but the heavier fluid tends to remain below.",
+            "start": 41.66,
+            "end": 45.94,
+            "avg_logprob": -0.04619710922643945,
+            "words": [
+              {
+                "word": " The",
+                "start": 41.66,
+                "end": 41.8,
+                "probability": 0.9950847029685974
+              },
+              {
+                "word": " two",
+                "start": 41.8,
+                "end": 42.02,
+                "probability": 0.972423791885376
+              },
+              {
+                "word": " liquids",
+                "start": 42.02,
+                "end": 42.34,
+                "probability": 0.9962573051452637
+              },
+              {
+                "word": " can",
+                "start": 42.34,
+                "end": 42.6,
+                "probability": 0.9977502226829529
+              },
+              {
+                "word": " mix,",
+                "start": 42.6,
+                "end": 42.94,
+                "probability": 0.9990909099578857
+              },
+              {
+                "word": " but",
+                "start": 43.22,
+                "end": 43.5,
+                "probability": 0.9984173774719238
+              },
+              {
+                "word": " the",
+                "start": 43.5,
+                "end": 43.66,
+                "probability": 0.9976181387901306
+              },
+              {
+                "word": " heavier",
+                "start": 43.66,
+                "end": 44.04,
+                "probability": 0.9983097314834595
+              },
+              {
+                "word": " fluid",
+                "start": 44.04,
+                "end": 44.46,
+                "probability": 0.9950773119926453
+              },
+              {
+                "word": " tends",
+                "start": 44.46,
+                "end": 44.88,
+                "probability": 0.9984017014503479
+              },
+              {
+                "word": " to",
+                "start": 44.88,
+                "end": 45.16,
+                "probability": 0.998589813709259
+              },
+              {
+                "word": " remain",
+                "start": 45.16,
+                "end": 45.5,
+                "probability": 0.9990406632423401
+              },
+              {
+                "word": " below.",
+                "start": 45.5,
+                "end": 45.94,
+                "probability": 0.9989131689071655
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "The clue begins deep underneath the Gulf.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "More than 180 million years ago, large\ndeposits of salt accumulated",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "there.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.02
+          },
+          {
+            "text": "Buried beneath rock, the salt can slowly\ndeform and rise.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "As it approaches the seabed, it may fracture\nthe layers around it.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Seawater reaching the buried salt dissolves\nsome of it.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The resulting concentrated brine is denser\nthan the surrounding seawater.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Gravity then carries it down the seabed.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "It can run along slopes and collect in\ndepressions.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "There is no solid barrier at the surface of\nsuch a pool.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The two liquids can mix, but the heavier fluid\ntends to remain below.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      },
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "0eaae811f343ec6cf29be0e0d964da13dd551602171533a12178135d240d3ba6",
+        "preview_sha256": "c0fe6dbd3bc8c2ecda993156803c265c9d8a91b4c28277e3458cd4e166ade987",
+        "voice_sha256": "de139272af176685752de2e3d9082ed693708cb27cdeab18b328b5c17845c881",
+        "script_wer": 0.0,
+        "caption_match_fraction": 1.0,
+        "max_caption_offset_seconds": 0.02,
+        "min_cue_match_fraction": 1.0,
+        "signal": {
+          "lufs": -17.42,
+          "true_peak_dbfs": -1.23,
+          "longest_silence_s": 1.15,
+          "duration_s": 51.136
+        },
+        "transcript": "At a different gulf of Mexico Pool, scientists published an extraordinary measurement in 1990. The pool was 650 meters below sea level. Its practical salinity was about 121. Ordinary ocean water is about 35. The brine also contained almost no dissolved oxygen and abundant methane. The scientists documented a mussel bed around the pool, covering 540 square meters. Why would animals gather at the edge of such a hostile liquid? Instead of living throughout the pool, the mussels occupy an interface between different water conditions. That boundary offers something unusual, chemical fuel.",
+        "segments": [
+          {
+            "text": " At a different gulf of Mexico Pool, scientists published an extraordinary measurement in 1990.",
+            "start": 0.0,
+            "end": 6.64,
+            "avg_logprob": -0.13184852559458127,
+            "words": [
+              {
+                "word": " At",
+                "start": 0.0,
+                "end": 0.5,
+                "probability": 0.8194699287414551
+              },
+              {
+                "word": " a",
+                "start": 0.5,
+                "end": 0.62,
+                "probability": 0.9913972616195679
+              },
+              {
+                "word": " different",
+                "start": 0.62,
+                "end": 0.94,
+                "probability": 0.998759388923645
+              },
+              {
+                "word": " gulf",
+                "start": 0.94,
+                "end": 1.24,
+                "probability": 0.49695250391960144
+              },
+              {
+                "word": " of",
+                "start": 1.24,
+                "end": 1.5,
+                "probability": 0.995364785194397
+              },
+              {
+                "word": " Mexico",
+                "start": 1.5,
+                "end": 1.98,
+                "probability": 0.9814048409461975
+              },
+              {
+                "word": " Pool,",
+                "start": 1.98,
+                "end": 2.5,
+                "probability": 0.546688973903656
+              },
+              {
+                "word": " scientists",
+                "start": 3.28,
+                "end": 3.66,
+                "probability": 0.9760484099388123
+              },
+              {
+                "word": " published",
+                "start": 3.66,
+                "end": 4.18,
+                "probability": 0.9981617331504822
+              },
+              {
+                "word": " an",
+                "start": 4.18,
+                "end": 4.42,
+                "probability": 0.9935075044631958
+              },
+              {
+                "word": " extraordinary",
+                "start": 4.42,
+                "end": 5.12,
+                "probability": 0.9951017498970032
+              },
+              {
+                "word": " measurement",
+                "start": 5.12,
+                "end": 5.66,
+                "probability": 0.9852511882781982
+              },
+              {
+                "word": " in",
+                "start": 5.66,
+                "end": 5.94,
+                "probability": 0.9948559999465942
+              },
+              {
+                "word": " 1990.",
+                "start": 5.94,
+                "end": 6.64,
+                "probability": 0.9962334036827087
+              }
+            ]
+          },
+          {
+            "text": " The pool was 650 meters below sea level.",
+            "start": 8.02,
+            "end": 11.64,
+            "avg_logprob": -0.13184852559458127,
+            "words": [
+              {
+                "word": " The",
+                "start": 8.02,
+                "end": 8.1,
+                "probability": 0.9883503913879395
+              },
+              {
+                "word": " pool",
+                "start": 8.1,
+                "end": 8.4,
+                "probability": 0.9741288423538208
+              },
+              {
+                "word": " was",
+                "start": 8.4,
+                "end": 8.66,
+                "probability": 0.9984272718429565
+              },
+              {
+                "word": " 650",
+                "start": 8.66,
+                "end": 9.36,
+                "probability": 0.9358044266700745
+              },
+              {
+                "word": " meters",
+                "start": 9.36,
+                "end": 10.48,
+                "probability": 0.7616236805915833
+              },
+              {
+                "word": " below",
+                "start": 10.48,
+                "end": 10.92,
+                "probability": 0.9941847920417786
+              },
+              {
+                "word": " sea",
+                "start": 10.92,
+                "end": 11.28,
+                "probability": 0.9983356595039368
+              },
+              {
+                "word": " level.",
+                "start": 11.28,
+                "end": 11.64,
+                "probability": 0.9773170351982117
+              }
+            ]
+          },
+          {
+            "text": " Its practical salinity was about 121.",
+            "start": 12.72,
+            "end": 16.18,
+            "avg_logprob": -0.13184852559458127,
+            "words": [
+              {
+                "word": " Its",
+                "start": 12.72,
+                "end": 12.92,
+                "probability": 0.8910727500915527
+              },
+              {
+                "word": " practical",
+                "start": 12.92,
+                "end": 13.5,
+                "probability": 0.9958204030990601
+              },
+              {
+                "word": " salinity",
+                "start": 13.5,
+                "end": 14.08,
+                "probability": 0.9961823225021362
+              },
+              {
+                "word": " was",
+                "start": 14.08,
+                "end": 14.7,
+                "probability": 0.9930533766746521
+              },
+              {
+                "word": " about",
+                "start": 14.7,
+                "end": 15.0,
+                "probability": 0.9957925081253052
+              },
+              {
+                "word": " 121.",
+                "start": 15.0,
+                "end": 16.18,
+                "probability": 0.9914060831069946
+              }
+            ]
+          },
+          {
+            "text": " Ordinary ocean water is about 35.",
+            "start": 17.86,
+            "end": 20.28,
+            "avg_logprob": -0.13184852559458127,
+            "words": [
+              {
+                "word": " Ordinary",
+                "start": 17.86,
+                "end": 18.28,
+                "probability": 0.9759548306465149
+              },
+              {
+                "word": " ocean",
+                "start": 18.28,
+                "end": 18.66,
+                "probability": 0.9796426892280579
+              },
+              {
+                "word": " water",
+                "start": 18.66,
+                "end": 19.08,
+                "probability": 0.9960903525352478
+              },
+              {
+                "word": " is",
+                "start": 19.08,
+                "end": 19.52,
+                "probability": 0.9870631098747253
+              },
+              {
+                "word": " about",
+                "start": 19.52,
+                "end": 19.76,
+                "probability": 0.9928691983222961
+              },
+              {
+                "word": " 35.",
+                "start": 19.76,
+                "end": 20.28,
+                "probability": 0.9894658327102661
+              }
+            ]
+          },
+          {
+            "text": " The brine also contained almost no dissolved oxygen and abundant methane.",
+            "start": 21.58,
+            "end": 26.5,
+            "avg_logprob": -0.13184852559458127,
+            "words": [
+              {
+                "word": " The",
+                "start": 21.58,
+                "end": 21.82,
+                "probability": 0.9941703081130981
+              },
+              {
+                "word": " brine",
+                "start": 21.82,
+                "end": 22.14,
+                "probability": 0.9865235984325409
+              },
+              {
+                "word": " also",
+                "start": 22.14,
+                "end": 22.5,
+                "probability": 0.9963917136192322
+              },
+              {
+                "word": " contained",
+                "start": 22.5,
+                "end": 23.06,
+                "probability": 0.9958036541938782
+              },
+              {
+                "word": " almost",
+                "start": 23.06,
+                "end": 23.46,
+                "probability": 0.9947798252105713
+              },
+              {
+                "word": " no",
+                "start": 23.46,
+                "end": 23.86,
+                "probability": 0.9945437908172607
+              },
+              {
+                "word": " dissolved",
+                "start": 23.86,
+                "end": 24.4,
+                "probability": 0.9954481720924377
+              },
+              {
+                "word": " oxygen",
+                "start": 24.4,
+                "end": 25.0,
+                "probability": 0.9916251301765442
+              },
+              {
+                "word": " and",
+                "start": 25.0,
+                "end": 25.6,
+                "probability": 0.9380413293838501
+              },
+              {
+                "word": " abundant",
+                "start": 25.6,
+                "end": 25.96,
+                "probability": 0.9992215633392334
+              },
+              {
+                "word": " methane.",
+                "start": 25.96,
+                "end": 26.5,
+                "probability": 0.9950685501098633
+              }
+            ]
+          },
+          {
+            "text": " The scientists documented a mussel bed around the pool, covering 540 square meters.",
+            "start": 27.5,
+            "end": 33.88,
+            "avg_logprob": -0.07883346264178936,
+            "words": [
+              {
+                "word": " The",
+                "start": 27.5,
+                "end": 27.9,
+                "probability": 0.6740055680274963
+              },
+              {
+                "word": " scientists",
+                "start": 27.9,
+                "end": 28.44,
+                "probability": 0.9719637632369995
+              },
+              {
+                "word": " documented",
+                "start": 28.44,
+                "end": 29.18,
+                "probability": 0.9930303692817688
+              },
+              {
+                "word": " a",
+                "start": 29.18,
+                "end": 29.44,
+                "probability": 0.9979019165039062
+              },
+              {
+                "word": " mussel",
+                "start": 29.44,
+                "end": 29.8,
+                "probability": 0.6520437151193619
+              },
+              {
+                "word": " bed",
+                "start": 29.8,
+                "end": 30.04,
+                "probability": 0.9888640642166138
+              },
+              {
+                "word": " around",
+                "start": 30.04,
+                "end": 30.4,
+                "probability": 0.996580183506012
+              },
+              {
+                "word": " the",
+                "start": 30.4,
+                "end": 30.6,
+                "probability": 0.9972827434539795
+              },
+              {
+                "word": " pool,",
+                "start": 30.6,
+                "end": 30.96,
+                "probability": 0.9979814291000366
+              },
+              {
+                "word": " covering",
+                "start": 31.4,
+                "end": 31.76,
+                "probability": 0.9975977540016174
+              },
+              {
+                "word": " 540",
+                "start": 31.76,
+                "end": 32.64,
+                "probability": 0.9522327780723572
+              },
+              {
+                "word": " square",
+                "start": 32.64,
+                "end": 33.46,
+                "probability": 0.7539001107215881
+              },
+              {
+                "word": " meters.",
+                "start": 33.46,
+                "end": 33.88,
+                "probability": 0.9638181924819946
+              }
+            ]
+          },
+          {
+            "text": " Why would animals gather at the edge of such a hostile liquid?",
+            "start": 35.18,
+            "end": 38.34,
+            "avg_logprob": -0.07883346264178936,
+            "words": [
+              {
+                "word": " Why",
+                "start": 35.18,
+                "end": 35.32,
+                "probability": 0.9957551956176758
+              },
+              {
+                "word": " would",
+                "start": 35.32,
+                "end": 35.5,
+                "probability": 0.9988815188407898
+              },
+              {
+                "word": " animals",
+                "start": 35.5,
+                "end": 35.94,
+                "probability": 0.9984672665596008
+              },
+              {
+                "word": " gather",
+                "start": 35.94,
+                "end": 36.32,
+                "probability": 0.9989798665046692
+              },
+              {
+                "word": " at",
+                "start": 36.32,
+                "end": 36.58,
+                "probability": 0.9972001314163208
+              },
+              {
+                "word": " the",
+                "start": 36.58,
+                "end": 36.7,
+                "probability": 0.9981503486633301
+              },
+              {
+                "word": " edge",
+                "start": 36.7,
+                "end": 36.98,
+                "probability": 0.9984830021858215
+              },
+              {
+                "word": " of",
+                "start": 36.98,
+                "end": 37.18,
+                "probability": 0.9980360865592957
+              },
+              {
+                "word": " such",
+                "start": 37.18,
+                "end": 37.36,
+                "probability": 0.9975850582122803
+              },
+              {
+                "word": " a",
+                "start": 37.36,
+                "end": 37.52,
+                "probability": 0.9988065958023071
+              },
+              {
+                "word": " hostile",
+                "start": 37.52,
+                "end": 37.94,
+                "probability": 0.9946755170822144
+              },
+              {
+                "word": " liquid?",
+                "start": 37.94,
+                "end": 38.34,
+                "probability": 0.9994019269943237
+              }
+            ]
+          },
+          {
+            "text": " Instead of living throughout the pool, the mussels occupy an interface between different water conditions.",
+            "start": 39.56,
+            "end": 45.68,
+            "avg_logprob": -0.07883346264178936,
+            "words": [
+              {
+                "word": " Instead",
+                "start": 39.56,
+                "end": 39.88,
+                "probability": 0.9977414608001709
+              },
+              {
+                "word": " of",
+                "start": 39.88,
+                "end": 40.04,
+                "probability": 0.9992953538894653
+              },
+              {
+                "word": " living",
+                "start": 40.04,
+                "end": 40.32,
+                "probability": 0.9995195865631104
+              },
+              {
+                "word": " throughout",
+                "start": 40.32,
+                "end": 40.66,
+                "probability": 0.982839047908783
+              },
+              {
+                "word": " the",
+                "start": 40.66,
+                "end": 40.96,
+                "probability": 0.9983425140380859
+              },
+              {
+                "word": " pool,",
+                "start": 40.96,
+                "end": 41.3,
+                "probability": 0.9990572333335876
+              },
+              {
+                "word": " the",
+                "start": 41.9,
+                "end": 42.0,
+                "probability": 0.9977476000785828
+              },
+              {
+                "word": " mussels",
+                "start": 42.0,
+                "end": 42.38,
+                "probability": 0.9926458299160004
+              },
+              {
+                "word": " occupy",
+                "start": 42.38,
+                "end": 43.06,
+                "probability": 0.9968068599700928
+              },
+              {
+                "word": " an",
+                "start": 43.06,
+                "end": 43.34,
+                "probability": 0.9389243125915527
+              },
+              {
+                "word": " interface",
+                "start": 43.34,
+                "end": 43.86,
+                "probability": 0.9942485094070435
+              },
+              {
+                "word": " between",
+                "start": 43.86,
+                "end": 44.28,
+                "probability": 0.9987342953681946
+              },
+              {
+                "word": " different",
+                "start": 44.28,
+                "end": 44.7,
+                "probability": 0.9991888403892517
+              },
+              {
+                "word": " water",
+                "start": 44.7,
+                "end": 45.06,
+                "probability": 0.9980966448783875
+              },
+              {
+                "word": " conditions.",
+                "start": 45.06,
+                "end": 45.68,
+                "probability": 0.9992142915725708
+              }
+            ]
+          },
+          {
+            "text": " That boundary offers something unusual, chemical fuel.",
+            "start": 46.9,
+            "end": 50.48,
+            "avg_logprob": -0.07883346264178936,
+            "words": [
+              {
+                "word": " That",
+                "start": 46.9,
+                "end": 47.16,
+                "probability": 0.9893414378166199
+              },
+              {
+                "word": " boundary",
+                "start": 47.16,
+                "end": 47.66,
+                "probability": 0.9979962706565857
+              },
+              {
+                "word": " offers",
+                "start": 47.66,
+                "end": 48.06,
+                "probability": 0.9838317632675171
+              },
+              {
+                "word": " something",
+                "start": 48.06,
+                "end": 48.48,
+                "probability": 0.9987930059432983
+              },
+              {
+                "word": " unusual,",
+                "start": 48.48,
+                "end": 49.18,
+                "probability": 0.9993820190429688
+              },
+              {
+                "word": " chemical",
+                "start": 49.74,
+                "end": 49.96,
+                "probability": 0.9922338724136353
+              },
+              {
+                "word": " fuel.",
+                "start": 49.96,
+                "end": 50.48,
+                "probability": 0.9976550340652466
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "At a different Gulf of Mexico pool, scientists\npublished an extraordinary",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "measurement in 1990.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.02
+          },
+          {
+            "text": "The pool was 650 meters below sea level.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Its practical salinity was about 121.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Ordinary ocean water is about 35.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The brine also contained almost no dissolved\noxygen and abundant methane.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The scientists documented a mussel bed around\nthe pool, covering 540",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "square meters.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.02
+          },
+          {
+            "text": "Why would animals gather at the edge of such a\nhostile liquid?",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Instead of living throughout the pool, the\nmussels occupy an interface between different",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "water conditions.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.02
+          },
+          {
+            "text": "That boundary offers something unusual:\nchemical fuel.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      },
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "3bc68ad92b297f9c1f7c2fe73405229e744f1580dfd9b5fafebf19133709fe74",
+        "preview_sha256": "c8da60fcdf58a5e66fd9cf2b15995f61063ad2606a6eb0fc9808b09dea747abb",
+        "voice_sha256": "0369ab8caa099028449742ef4e3a8c3a16fdaf8bbf11f2cf9b0165b1ebdaa9e9",
+        "script_wer": 0.0,
+        "caption_match_fraction": 1.0,
+        "max_caption_offset_seconds": 0.02,
+        "min_cue_match_fraction": 1.0,
+        "signal": {
+          "lufs": -16.17,
+          "true_peak_dbfs": -1.44,
+          "longest_silence_s": 1.15,
+          "duration_s": 50.816
+        },
+        "transcript": "Most ocean food chains ultimately rely on sunlight reaching the surface. At a cold seep, much of the local food production can begin another way. Certain microbes obtain energy from chemical reactions. Some deep sea mussels house bacteria that use methane inside their tissues. The animal provides a home for its microscopic partners. The partners provide nutrition. Other cold seep animals, such as tube worms, rely on bacteria that use hydrogen sulfide. The chemicals come from beneath the seabed rather than from sunlight. This is not an ecosystem entirely independent of everything above it. Oxygen and other resources still matter.",
+        "segments": [
+          {
+            "text": " Most ocean food chains ultimately rely on sunlight reaching the surface.",
+            "start": 0.0,
+            "end": 5.1,
+            "avg_logprob": -0.07715681763365864,
+            "words": [
+              {
+                "word": " Most",
+                "start": 0.0,
+                "end": 0.64,
+                "probability": 0.894540011882782
+              },
+              {
+                "word": " ocean",
+                "start": 0.64,
+                "end": 1.12,
+                "probability": 0.9742316603660583
+              },
+              {
+                "word": " food",
+                "start": 1.12,
+                "end": 1.42,
+                "probability": 0.9928117394447327
+              },
+              {
+                "word": " chains",
+                "start": 1.42,
+                "end": 1.88,
+                "probability": 0.9983111619949341
+              },
+              {
+                "word": " ultimately",
+                "start": 1.88,
+                "end": 2.4,
+                "probability": 0.9910697937011719
+              },
+              {
+                "word": " rely",
+                "start": 2.4,
+                "end": 2.98,
+                "probability": 0.9959554672241211
+              },
+              {
+                "word": " on",
+                "start": 2.98,
+                "end": 3.62,
+                "probability": 0.9910627603530884
+              },
+              {
+                "word": " sunlight",
+                "start": 3.62,
+                "end": 4.06,
+                "probability": 0.9963569045066833
+              },
+              {
+                "word": " reaching",
+                "start": 4.06,
+                "end": 4.44,
+                "probability": 0.9957712292671204
+              },
+              {
+                "word": " the",
+                "start": 4.44,
+                "end": 4.68,
+                "probability": 0.9987126588821411
+              },
+              {
+                "word": " surface.",
+                "start": 4.68,
+                "end": 5.1,
+                "probability": 0.9988635778427124
+              }
+            ]
+          },
+          {
+            "text": " At a cold seep, much of the local food production can begin another way.",
+            "start": 6.4,
+            "end": 10.8,
+            "avg_logprob": -0.07715681763365864,
+            "words": [
+              {
+                "word": " At",
+                "start": 6.4,
+                "end": 6.44,
+                "probability": 0.9742746353149414
+              },
+              {
+                "word": " a",
+                "start": 6.44,
+                "end": 6.64,
+                "probability": 0.9962621331214905
+              },
+              {
+                "word": " cold",
+                "start": 6.64,
+                "end": 6.88,
+                "probability": 0.9899781942367554
+              },
+              {
+                "word": " seep,",
+                "start": 6.88,
+                "end": 7.38,
+                "probability": 0.9690495431423187
+              },
+              {
+                "word": " much",
+                "start": 7.86,
+                "end": 7.94,
+                "probability": 0.9961836934089661
+              },
+              {
+                "word": " of",
+                "start": 7.94,
+                "end": 8.1,
+                "probability": 0.9986104965209961
+              },
+              {
+                "word": " the",
+                "start": 8.1,
+                "end": 8.24,
+                "probability": 0.9957744479179382
+              },
+              {
+                "word": " local",
+                "start": 8.24,
+                "end": 8.5,
+                "probability": 0.9991289973258972
+              },
+              {
+                "word": " food",
+                "start": 8.5,
+                "end": 8.9,
+                "probability": 0.9981739521026611
+              },
+              {
+                "word": " production",
+                "start": 8.9,
+                "end": 9.4,
+                "probability": 0.9969929456710815
+              },
+              {
+                "word": " can",
+                "start": 9.4,
+                "end": 9.66,
+                "probability": 0.9977301955223083
+              },
+              {
+                "word": " begin",
+                "start": 9.66,
+                "end": 9.98,
+                "probability": 0.9979636669158936
+              },
+              {
+                "word": " another",
+                "start": 9.98,
+                "end": 10.32,
+                "probability": 0.9975268244743347
+              },
+              {
+                "word": " way.",
+                "start": 10.32,
+                "end": 10.8,
+                "probability": 0.9989058971405029
+              }
+            ]
+          },
+          {
+            "text": " Certain microbes obtain energy from chemical reactions.",
+            "start": 12.0,
+            "end": 15.32,
+            "avg_logprob": -0.07715681763365864,
+            "words": [
+              {
+                "word": " Certain",
+                "start": 12.0,
+                "end": 12.16,
+                "probability": 0.9874782562255859
+              },
+              {
+                "word": " microbes",
+                "start": 12.16,
+                "end": 12.7,
+                "probability": 0.9956963062286377
+              },
+              {
+                "word": " obtain",
+                "start": 12.7,
+                "end": 13.36,
+                "probability": 0.992609441280365
+              },
+              {
+                "word": " energy",
+                "start": 13.36,
+                "end": 13.84,
+                "probability": 0.9987058639526367
+              },
+              {
+                "word": " from",
+                "start": 13.84,
+                "end": 14.16,
+                "probability": 0.9989771842956543
+              },
+              {
+                "word": " chemical",
+                "start": 14.16,
+                "end": 14.58,
+                "probability": 0.9984915256500244
+              },
+              {
+                "word": " reactions.",
+                "start": 14.58,
+                "end": 15.32,
+                "probability": 0.997822642326355
+              }
+            ]
+          },
+          {
+            "text": " Some deep sea mussels house bacteria that use methane inside their tissues.",
+            "start": 16.44,
+            "end": 20.92,
+            "avg_logprob": -0.07715681763365864,
+            "words": [
+              {
+                "word": " Some",
+                "start": 16.44,
+                "end": 16.62,
+                "probability": 0.9943746328353882
+              },
+              {
+                "word": " deep",
+                "start": 16.62,
+                "end": 16.92,
+                "probability": 0.9932992458343506
+              },
+              {
+                "word": " sea",
+                "start": 16.92,
+                "end": 17.2,
+                "probability": 0.7690265774726868
+              },
+              {
+                "word": " mussels",
+                "start": 17.2,
+                "end": 17.56,
+                "probability": 0.8019998073577881
+              },
+              {
+                "word": " house",
+                "start": 17.56,
+                "end": 17.8,
+                "probability": 0.9970265030860901
+              },
+              {
+                "word": " bacteria",
+                "start": 17.8,
+                "end": 18.36,
+                "probability": 0.9992363452911377
+              },
+              {
+                "word": " that",
+                "start": 18.36,
+                "end": 19.06,
+                "probability": 0.9671379923820496
+              },
+              {
+                "word": " use",
+                "start": 19.06,
+                "end": 19.26,
+                "probability": 0.9968583583831787
+              },
+              {
+                "word": " methane",
+                "start": 19.26,
+                "end": 19.74,
+                "probability": 0.9910524487495422
+              },
+              {
+                "word": " inside",
+                "start": 19.74,
+                "end": 20.28,
+                "probability": 0.9968951940536499
+              },
+              {
+                "word": " their",
+                "start": 20.28,
+                "end": 20.54,
+                "probability": 0.996441662311554
+              },
+              {
+                "word": " tissues.",
+                "start": 20.54,
+                "end": 20.92,
+                "probability": 0.9980510473251343
+              }
+            ]
+          },
+          {
+            "text": " The animal provides a home for its microscopic partners.",
+            "start": 22.08,
+            "end": 25.4,
+            "avg_logprob": -0.07715681763365864,
+            "words": [
+              {
+                "word": " The",
+                "start": 22.08,
+                "end": 22.26,
+                "probability": 0.9950463771820068
+              },
+              {
+                "word": " animal",
+                "start": 22.26,
+                "end": 22.64,
+                "probability": 0.9986769556999207
+              },
+              {
+                "word": " provides",
+                "start": 22.64,
+                "end": 23.12,
+                "probability": 0.9937731623649597
+              },
+              {
+                "word": " a",
+                "start": 23.12,
+                "end": 23.3,
+                "probability": 0.998408854007721
+              },
+              {
+                "word": " home",
+                "start": 23.3,
+                "end": 23.58,
+                "probability": 0.9983443021774292
+              },
+              {
+                "word": " for",
+                "start": 23.58,
+                "end": 23.88,
+                "probability": 0.9983959794044495
+              },
+              {
+                "word": " its",
+                "start": 23.88,
+                "end": 24.06,
+                "probability": 0.9777606129646301
+              },
+              {
+                "word": " microscopic",
+                "start": 24.06,
+                "end": 24.74,
+                "probability": 0.9984342455863953
+              },
+              {
+                "word": " partners.",
+                "start": 24.74,
+                "end": 25.4,
+                "probability": 0.9971977472305298
+              }
+            ]
+          },
+          {
+            "text": " The partners provide nutrition.",
+            "start": 26.52,
+            "end": 28.2,
+            "avg_logprob": -0.07715681763365864,
+            "words": [
+              {
+                "word": " The",
+                "start": 26.52,
+                "end": 26.64,
+                "probability": 0.9946249127388
+              },
+              {
+                "word": " partners",
+                "start": 26.64,
+                "end": 27.0,
+                "probability": 0.9957588315010071
+              },
+              {
+                "word": " provide",
+                "start": 27.0,
+                "end": 27.54,
+                "probability": 0.9979215264320374
+              },
+              {
+                "word": " nutrition.",
+                "start": 27.54,
+                "end": 28.2,
+                "probability": 0.9984731078147888
+              }
+            ]
+          },
+          {
+            "text": " Other cold seep animals, such as tube worms, rely on bacteria that use hydrogen sulfide.",
+            "start": 28.2,
+            "end": 35.6,
+            "avg_logprob": -0.06537103392775097,
+            "words": [
+              {
+                "word": " Other",
+                "start": 28.2,
+                "end": 29.58,
+                "probability": 0.43636199831962585
+              },
+              {
+                "word": " cold",
+                "start": 29.58,
+                "end": 29.94,
+                "probability": 0.8969738483428955
+              },
+              {
+                "word": " seep",
+                "start": 29.94,
+                "end": 30.28,
+                "probability": 0.6228996217250824
+              },
+              {
+                "word": " animals,",
+                "start": 30.28,
+                "end": 30.74,
+                "probability": 0.9966568946838379
+              },
+              {
+                "word": " such",
+                "start": 31.14,
+                "end": 31.16,
+                "probability": 0.9973893761634827
+              },
+              {
+                "word": " as",
+                "start": 31.16,
+                "end": 31.38,
+                "probability": 0.9989373087882996
+              },
+              {
+                "word": " tube",
+                "start": 31.38,
+                "end": 31.66,
+                "probability": 0.917137861251831
+              },
+              {
+                "word": " worms,",
+                "start": 31.66,
+                "end": 32.08,
+                "probability": 0.9661026000976562
+              },
+              {
+                "word": " rely",
+                "start": 32.6,
+                "end": 32.92,
+                "probability": 0.9978306889533997
+              },
+              {
+                "word": " on",
+                "start": 32.92,
+                "end": 33.2,
+                "probability": 0.9993011951446533
+              },
+              {
+                "word": " bacteria",
+                "start": 33.2,
+                "end": 33.66,
+                "probability": 0.9989645481109619
+              },
+              {
+                "word": " that",
+                "start": 33.66,
+                "end": 34.04,
+                "probability": 0.9981786012649536
+              },
+              {
+                "word": " use",
+                "start": 34.04,
+                "end": 34.26,
+                "probability": 0.9970577955245972
+              },
+              {
+                "word": " hydrogen",
+                "start": 34.26,
+                "end": 34.84,
+                "probability": 0.9931214451789856
+              },
+              {
+                "word": " sulfide.",
+                "start": 34.84,
+                "end": 35.6,
+                "probability": 0.9788137674331665
+              }
+            ]
+          },
+          {
+            "text": " The chemicals come from beneath the seabed rather than from sunlight.",
+            "start": 36.66,
+            "end": 40.34,
+            "avg_logprob": -0.06537103392775097,
+            "words": [
+              {
+                "word": " The",
+                "start": 36.66,
+                "end": 36.76,
+                "probability": 0.9957772493362427
+              },
+              {
+                "word": " chemicals",
+                "start": 36.76,
+                "end": 37.14,
+                "probability": 0.9980807304382324
+              },
+              {
+                "word": " come",
+                "start": 37.14,
+                "end": 37.46,
+                "probability": 0.9955899715423584
+              },
+              {
+                "word": " from",
+                "start": 37.46,
+                "end": 37.7,
+                "probability": 0.998497724533081
+              },
+              {
+                "word": " beneath",
+                "start": 37.7,
+                "end": 37.98,
+                "probability": 0.9990654587745667
+              },
+              {
+                "word": " the",
+                "start": 37.98,
+                "end": 38.2,
+                "probability": 0.9986258745193481
+              },
+              {
+                "word": " seabed",
+                "start": 38.2,
+                "end": 38.74,
+                "probability": 0.97095255057017
+              },
+              {
+                "word": " rather",
+                "start": 38.74,
+                "end": 39.32,
+                "probability": 0.5314131379127502
+              },
+              {
+                "word": " than",
+                "start": 39.32,
+                "end": 39.64,
+                "probability": 0.9974195957183838
+              },
+              {
+                "word": " from",
+                "start": 39.64,
+                "end": 39.86,
+                "probability": 0.990522027015686
+              },
+              {
+                "word": " sunlight.",
+                "start": 39.86,
+                "end": 40.34,
+                "probability": 0.9982801675796509
+              }
+            ]
+          },
+          {
+            "text": " This is not an ecosystem entirely independent of everything above it.",
+            "start": 41.52,
+            "end": 46.76,
+            "avg_logprob": -0.06537103392775097,
+            "words": [
+              {
+                "word": " This",
+                "start": 41.52,
+                "end": 41.72,
+                "probability": 0.9950549602508545
+              },
+              {
+                "word": " is",
+                "start": 41.72,
+                "end": 41.9,
+                "probability": 0.9975157976150513
+              },
+              {
+                "word": " not",
+                "start": 41.9,
+                "end": 42.16,
+                "probability": 0.9982455968856812
+              },
+              {
+                "word": " an",
+                "start": 42.16,
+                "end": 42.38,
+                "probability": 0.9969513416290283
+              },
+              {
+                "word": " ecosystem",
+                "start": 42.38,
+                "end": 42.96,
+                "probability": 0.988861620426178
+              },
+              {
+                "word": " entirely",
+                "start": 42.96,
+                "end": 44.16,
+                "probability": 0.8459978699684143
+              },
+              {
+                "word": " independent",
+                "start": 44.16,
+                "end": 45.02,
+                "probability": 0.9970239996910095
+              },
+              {
+                "word": " of",
+                "start": 45.02,
+                "end": 45.42,
+                "probability": 0.9979355335235596
+              },
+              {
+                "word": " everything",
+                "start": 45.42,
+                "end": 45.9,
+                "probability": 0.9980535507202148
+              },
+              {
+                "word": " above",
+                "start": 45.9,
+                "end": 46.28,
+                "probability": 0.9984065890312195
+              },
+              {
+                "word": " it.",
+                "start": 46.28,
+                "end": 46.76,
+                "probability": 0.9970800280570984
+              }
+            ]
+          },
+          {
+            "text": " Oxygen and other resources still matter.",
+            "start": 47.66,
+            "end": 50.1,
+            "avg_logprob": -0.06537103392775097,
+            "words": [
+              {
+                "word": " Oxygen",
+                "start": 47.66,
+                "end": 48.18,
+                "probability": 0.991083949804306
+              },
+              {
+                "word": " and",
+                "start": 48.18,
+                "end": 48.4,
+                "probability": 0.9857786893844604
+              },
+              {
+                "word": " other",
+                "start": 48.4,
+                "end": 48.68,
+                "probability": 0.9989497065544128
+              },
+              {
+                "word": " resources",
+                "start": 48.68,
+                "end": 49.28,
+                "probability": 0.9977511763572693
+              },
+              {
+                "word": " still",
+                "start": 49.28,
+                "end": 49.7,
+                "probability": 0.9985396862030029
+              },
+              {
+                "word": " matter.",
+                "start": 49.7,
+                "end": 50.1,
+                "probability": 0.9995052814483643
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "Most ocean food chains ultimately rely on\nsunlight reaching the surface.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "At a cold seep, much of the local food\nproduction can begin another way.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Certain microbes obtain energy from chemical\nreactions.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Some deep sea mussels house bacteria that use\nmethane inside their tissues.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The animal provides a home for its microscopic\npartners.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The partners provide nutrition.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Other cold seep animals, such as tube worms,\nrely on",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.02
+          },
+          {
+            "text": "bacteria that use hydrogen sulfide.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.02
+          },
+          {
+            "text": "The chemicals come from beneath the seabed\nrather than from sunlight.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "This is not an ecosystem entirely independent\nof everything above it.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Oxygen and other resources still matter.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      },
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "a1d85e016d7cf85121a11506344219ce76fa59c00b4238db7e792485e8d1a9d9",
+        "preview_sha256": "8340c25735bfd5b2d6afd0c5e345c8e5db99d96c1d0017b8481a9a805633c5c9",
+        "voice_sha256": "d86e374ec8c7b17df7858f3fdbb3765b7a3b35f8924557e2fbfd646b60a07e87",
+        "script_wer": 0.0,
+        "caption_match_fraction": 1.0,
+        "max_caption_offset_seconds": 0.18,
+        "min_cue_match_fraction": 1.0,
+        "signal": {
+          "lufs": -16.15,
+          "true_peak_dbfs": -1.41,
+          "longest_silence_s": 1.1,
+          "duration_s": 50.1973125
+        },
+        "transcript": "The activity of microbes can help produce calcium carbonate at seep sites. That mineral accumulates into rock, creating firm surfaces above the soft sediment. Mussels and tube worms also create structure. Crabs, shrimp and other animals can find shelter or food around them. In this way, the seep is more than a source of chemicals. Its inhabitants can change the physical shape of their habitat. Compare a second set of observations from Alaska in 2023. Mapping data first suggested a gas seep. A later robot dive confirmed bubbling gas, carbonate deposits and dense tube worm colonies. Together, the signs connect geology with biology.",
+        "segments": [
+          {
+            "text": " The activity of microbes can help produce calcium carbonate at seep sites.",
+            "start": 0.0,
+            "end": 4.78,
+            "avg_logprob": -0.0903921127319336,
+            "words": [
+              {
+                "word": " The",
+                "start": 0.0,
+                "end": 0.5,
+                "probability": 0.9508897662162781
+              },
+              {
+                "word": " activity",
+                "start": 0.5,
+                "end": 0.96,
+                "probability": 0.9983283877372742
+              },
+              {
+                "word": " of",
+                "start": 0.96,
+                "end": 1.2,
+                "probability": 0.9992471933364868
+              },
+              {
+                "word": " microbes",
+                "start": 1.2,
+                "end": 1.72,
+                "probability": 0.9967233538627625
+              },
+              {
+                "word": " can",
+                "start": 1.72,
+                "end": 2.28,
+                "probability": 0.9945948719978333
+              },
+              {
+                "word": " help",
+                "start": 2.28,
+                "end": 2.54,
+                "probability": 0.9989487528800964
+              },
+              {
+                "word": " produce",
+                "start": 2.54,
+                "end": 2.96,
+                "probability": 0.9720478653907776
+              },
+              {
+                "word": " calcium",
+                "start": 2.96,
+                "end": 3.48,
+                "probability": 0.9819466471672058
+              },
+              {
+                "word": " carbonate",
+                "start": 3.48,
+                "end": 4.04,
+                "probability": 0.990722119808197
+              },
+              {
+                "word": " at",
+                "start": 4.04,
+                "end": 4.24,
+                "probability": 0.9964053630828857
+              },
+              {
+                "word": " seep",
+                "start": 4.24,
+                "end": 4.5,
+                "probability": 0.985346645116806
+              },
+              {
+                "word": " sites.",
+                "start": 4.5,
+                "end": 4.78,
+                "probability": 0.9957345128059387
+              }
+            ]
+          },
+          {
+            "text": " That mineral accumulates into rock, creating firm surfaces above the soft sediment.",
+            "start": 5.94,
+            "end": 11.18,
+            "avg_logprob": -0.0903921127319336,
+            "words": [
+              {
+                "word": " That",
+                "start": 5.94,
+                "end": 6.2,
+                "probability": 0.9899564981460571
+              },
+              {
+                "word": " mineral",
+                "start": 6.2,
+                "end": 6.6,
+                "probability": 0.9991506338119507
+              },
+              {
+                "word": " accumulates",
+                "start": 6.6,
+                "end": 7.36,
+                "probability": 0.9979812204837799
+              },
+              {
+                "word": " into",
+                "start": 7.36,
+                "end": 7.62,
+                "probability": 0.9962034821510315
+              },
+              {
+                "word": " rock,",
+                "start": 7.62,
+                "end": 8.08,
+                "probability": 0.9952979683876038
+              },
+              {
+                "word": " creating",
+                "start": 8.52,
+                "end": 8.86,
+                "probability": 0.9990947246551514
+              },
+              {
+                "word": " firm",
+                "start": 8.86,
+                "end": 9.22,
+                "probability": 0.971359133720398
+              },
+              {
+                "word": " surfaces",
+                "start": 9.22,
+                "end": 9.8,
+                "probability": 0.9939145445823669
+              },
+              {
+                "word": " above",
+                "start": 9.8,
+                "end": 10.22,
+                "probability": 0.9967189431190491
+              },
+              {
+                "word": " the",
+                "start": 10.22,
+                "end": 10.44,
+                "probability": 0.9981985688209534
+              },
+              {
+                "word": " soft",
+                "start": 10.44,
+                "end": 10.72,
+                "probability": 0.9976755976676941
+              },
+              {
+                "word": " sediment.",
+                "start": 10.72,
+                "end": 11.18,
+                "probability": 0.9988837838172913
+              }
+            ]
+          },
+          {
+            "text": " Mussels and tube worms also create structure.",
+            "start": 12.52,
+            "end": 15.0,
+            "avg_logprob": -0.0903921127319336,
+            "words": [
+              {
+                "word": " Mussels",
+                "start": 12.52,
+                "end": 12.78,
+                "probability": 0.6777894049882889
+              },
+              {
+                "word": " and",
+                "start": 12.78,
+                "end": 13.02,
+                "probability": 0.9793739318847656
+              },
+              {
+                "word": " tube",
+                "start": 13.02,
+                "end": 13.28,
+                "probability": 0.8963457942008972
+              },
+              {
+                "word": " worms",
+                "start": 13.28,
+                "end": 13.58,
+                "probability": 0.9533154964447021
+              },
+              {
+                "word": " also",
+                "start": 13.58,
+                "end": 14.08,
+                "probability": 0.9965937733650208
+              },
+              {
+                "word": " create",
+                "start": 14.08,
+                "end": 14.46,
+                "probability": 0.9742326736450195
+              },
+              {
+                "word": " structure.",
+                "start": 14.46,
+                "end": 15.0,
+                "probability": 0.9987607002258301
+              }
+            ]
+          },
+          {
+            "text": " Crabs, shrimp and other animals can find shelter or food around them.",
+            "start": 16.32,
+            "end": 20.36,
+            "avg_logprob": -0.0903921127319336,
+            "words": [
+              {
+                "word": " Crabs,",
+                "start": 16.32,
+                "end": 16.58,
+                "probability": 0.9707334637641907
+              },
+              {
+                "word": " shrimp",
+                "start": 16.92,
+                "end": 17.0,
+                "probability": 0.9850465059280396
+              },
+              {
+                "word": " and",
+                "start": 17.0,
+                "end": 17.2,
+                "probability": 0.5368608832359314
+              },
+              {
+                "word": " other",
+                "start": 17.2,
+                "end": 17.44,
+                "probability": 0.999376118183136
+              },
+              {
+                "word": " animals",
+                "start": 17.44,
+                "end": 17.86,
+                "probability": 0.9993645548820496
+              },
+              {
+                "word": " can",
+                "start": 17.86,
+                "end": 18.14,
+                "probability": 0.9954741597175598
+              },
+              {
+                "word": " find",
+                "start": 18.14,
+                "end": 18.46,
+                "probability": 0.9990187883377075
+              },
+              {
+                "word": " shelter",
+                "start": 18.46,
+                "end": 18.84,
+                "probability": 0.9988380074501038
+              },
+              {
+                "word": " or",
+                "start": 18.84,
+                "end": 19.26,
+                "probability": 0.9668570160865784
+              },
+              {
+                "word": " food",
+                "start": 19.26,
+                "end": 19.6,
+                "probability": 0.9996856451034546
+              },
+              {
+                "word": " around",
+                "start": 19.6,
+                "end": 19.98,
+                "probability": 0.9992221593856812
+              },
+              {
+                "word": " them.",
+                "start": 19.98,
+                "end": 20.36,
+                "probability": 0.9994082450866699
+              }
+            ]
+          },
+          {
+            "text": " In this way, the seep is more than a source of chemicals.",
+            "start": 21.28,
+            "end": 24.2,
+            "avg_logprob": -0.0903921127319336,
+            "words": [
+              {
+                "word": " In",
+                "start": 21.28,
+                "end": 21.52,
+                "probability": 0.9966822266578674
+              },
+              {
+                "word": " this",
+                "start": 21.52,
+                "end": 21.7,
+                "probability": 0.999500036239624
+              },
+              {
+                "word": " way,",
+                "start": 21.7,
+                "end": 22.06,
+                "probability": 0.9994975328445435
+              },
+              {
+                "word": " the",
+                "start": 22.24,
+                "end": 22.42,
+                "probability": 0.9967688322067261
+              },
+              {
+                "word": " seep",
+                "start": 22.42,
+                "end": 22.7,
+                "probability": 0.988060474395752
+              },
+              {
+                "word": " is",
+                "start": 22.7,
+                "end": 22.88,
+                "probability": 0.9984051585197449
+              },
+              {
+                "word": " more",
+                "start": 22.88,
+                "end": 23.12,
+                "probability": 0.9991845488548279
+              },
+              {
+                "word": " than",
+                "start": 23.12,
+                "end": 23.3,
+                "probability": 0.9966873526573181
+              },
+              {
+                "word": " a",
+                "start": 23.3,
+                "end": 23.42,
+                "probability": 0.9980983138084412
+              },
+              {
+                "word": " source",
+                "start": 23.42,
+                "end": 23.6,
+                "probability": 0.9997292160987854
+              },
+              {
+                "word": " of",
+                "start": 23.6,
+                "end": 23.88,
+                "probability": 0.9992438554763794
+              },
+              {
+                "word": " chemicals.",
+                "start": 23.88,
+                "end": 24.2,
+                "probability": 0.9978221654891968
+              }
+            ]
+          },
+          {
+            "text": " Its inhabitants can change the physical shape of their habitat.",
+            "start": 25.48,
+            "end": 28.88,
+            "avg_logprob": -0.0903921127319336,
+            "words": [
+              {
+                "word": " Its",
+                "start": 25.48,
+                "end": 25.66,
+                "probability": 0.9221422076225281
+              },
+              {
+                "word": " inhabitants",
+                "start": 25.66,
+                "end": 26.18,
+                "probability": 0.9976630210876465
+              },
+              {
+                "word": " can",
+                "start": 26.18,
+                "end": 26.6,
+                "probability": 0.9980217218399048
+              },
+              {
+                "word": " change",
+                "start": 26.6,
+                "end": 27.06,
+                "probability": 0.9987937211990356
+              },
+              {
+                "word": " the",
+                "start": 27.06,
+                "end": 27.32,
+                "probability": 0.9991325736045837
+              },
+              {
+                "word": " physical",
+                "start": 27.32,
+                "end": 27.68,
+                "probability": 0.9988275170326233
+              },
+              {
+                "word": " shape",
+                "start": 27.68,
+                "end": 28.04,
+                "probability": 0.9995403289794922
+              },
+              {
+                "word": " of",
+                "start": 28.04,
+                "end": 28.24,
+                "probability": 0.9993242025375366
+              },
+              {
+                "word": " their",
+                "start": 28.24,
+                "end": 28.38,
+                "probability": 0.9980789422988892
+              },
+              {
+                "word": " habitat.",
+                "start": 28.38,
+                "end": 28.88,
+                "probability": 0.9987372756004333
+              }
+            ]
+          },
+          {
+            "text": " Compare a second set of observations from Alaska in 2023.",
+            "start": 30.0,
+            "end": 34.0,
+            "avg_logprob": -0.05687267345897222,
+            "words": [
+              {
+                "word": " Compare",
+                "start": 30.0,
+                "end": 30.48,
+                "probability": 0.9663648009300232
+              },
+              {
+                "word": " a",
+                "start": 30.48,
+                "end": 30.8,
+                "probability": 0.9955227375030518
+              },
+              {
+                "word": " second",
+                "start": 30.8,
+                "end": 31.12,
+                "probability": 0.9957022070884705
+              },
+              {
+                "word": " set",
+                "start": 31.12,
+                "end": 31.38,
+                "probability": 0.9982155561447144
+              },
+              {
+                "word": " of",
+                "start": 31.38,
+                "end": 31.56,
+                "probability": 0.9988489151000977
+              },
+              {
+                "word": " observations",
+                "start": 31.56,
+                "end": 32.16,
+                "probability": 0.9978658556938171
+              },
+              {
+                "word": " from",
+                "start": 32.16,
+                "end": 32.54,
+                "probability": 0.9972412586212158
+              },
+              {
+                "word": " Alaska",
+                "start": 32.54,
+                "end": 33.04,
+                "probability": 0.9983306527137756
+              },
+              {
+                "word": " in",
+                "start": 33.04,
+                "end": 33.68,
+                "probability": 0.941881537437439
+              },
+              {
+                "word": " 2023.",
+                "start": 33.68,
+                "end": 34.07,
+                "probability": 0.9962000548839569
+              }
+            ]
+          },
+          {
+            "text": " Mapping data first suggested a gas seep.",
+            "start": 36.02,
+            "end": 38.48,
+            "avg_logprob": -0.05687267345897222,
+            "words": [
+              {
+                "word": " Mapping",
+                "start": 36.02,
+                "end": 36.22,
+                "probability": 0.9895378947257996
+              },
+              {
+                "word": " data",
+                "start": 36.22,
+                "end": 36.46,
+                "probability": 0.9951397180557251
+              },
+              {
+                "word": " first",
+                "start": 36.46,
+                "end": 36.84,
+                "probability": 0.9942790269851685
+              },
+              {
+                "word": " suggested",
+                "start": 36.84,
+                "end": 37.44,
+                "probability": 0.9931764006614685
+              },
+              {
+                "word": " a",
+                "start": 37.44,
+                "end": 37.74,
+                "probability": 0.998314380645752
+              },
+              {
+                "word": " gas",
+                "start": 37.74,
+                "end": 38.04,
+                "probability": 0.9732143878936768
+              },
+              {
+                "word": " seep.",
+                "start": 38.04,
+                "end": 38.48,
+                "probability": 0.977509468793869
+              }
+            ]
+          },
+          {
+            "text": " A later robot dive confirmed bubbling gas, carbonate deposits and dense tube worm colonies.",
+            "start": 39.42,
+            "end": 45.44,
+            "avg_logprob": -0.05687267345897222,
+            "words": [
+              {
+                "word": " A",
+                "start": 39.42,
+                "end": 39.58,
+                "probability": 0.9953870177268982
+              },
+              {
+                "word": " later",
+                "start": 39.58,
+                "end": 39.92,
+                "probability": 0.9984273910522461
+              },
+              {
+                "word": " robot",
+                "start": 39.92,
+                "end": 40.38,
+                "probability": 0.9667466878890991
+              },
+              {
+                "word": " dive",
+                "start": 40.38,
+                "end": 40.78,
+                "probability": 0.9911782145500183
+              },
+              {
+                "word": " confirmed",
+                "start": 40.78,
+                "end": 41.38,
+                "probability": 0.9933096170425415
+              },
+              {
+                "word": " bubbling",
+                "start": 41.38,
+                "end": 41.82,
+                "probability": 0.9896572530269623
+              },
+              {
+                "word": " gas,",
+                "start": 41.82,
+                "end": 42.24,
+                "probability": 0.999247670173645
+              },
+              {
+                "word": " carbonate",
+                "start": 42.86,
+                "end": 43.18,
+                "probability": 0.9621022343635559
+              },
+              {
+                "word": " deposits",
+                "start": 43.18,
+                "end": 43.64,
+                "probability": 0.9980158805847168
+              },
+              {
+                "word": " and",
+                "start": 43.64,
+                "end": 43.98,
+                "probability": 0.4928572475910187
+              },
+              {
+                "word": " dense",
+                "start": 43.98,
+                "end": 44.26,
+                "probability": 0.9968504309654236
+              },
+              {
+                "word": " tube",
+                "start": 44.26,
+                "end": 44.6,
+                "probability": 0.8642961978912354
+              },
+              {
+                "word": " worm",
+                "start": 44.6,
+                "end": 44.86,
+                "probability": 0.8252556920051575
+              },
+              {
+                "word": " colonies.",
+                "start": 44.86,
+                "end": 45.44,
+                "probability": 0.9992583394050598
+              }
+            ]
+          },
+          {
+            "text": " Together, the signs connect geology with biology.",
+            "start": 46.72,
+            "end": 49.4,
+            "avg_logprob": -0.05687267345897222,
+            "words": [
+              {
+                "word": " Together,",
+                "start": 46.72,
+                "end": 47.04,
+                "probability": 0.9977272152900696
+              },
+              {
+                "word": " the",
+                "start": 47.26,
+                "end": 47.44,
+                "probability": 0.9988670349121094
+              },
+              {
+                "word": " signs",
+                "start": 47.44,
+                "end": 47.76,
+                "probability": 0.8028673529624939
+              },
+              {
+                "word": " connect",
+                "start": 47.76,
+                "end": 48.16,
+                "probability": 0.9973835349082947
+              },
+              {
+                "word": " geology",
+                "start": 48.16,
+                "end": 48.72,
+                "probability": 0.9957624971866608
+              },
+              {
+                "word": " with",
+                "start": 48.72,
+                "end": 48.96,
+                "probability": 0.9995867609977722
+              },
+              {
+                "word": " biology.",
+                "start": 48.96,
+                "end": 49.4,
+                "probability": 0.9973714351654053
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "The activity of microbes can help produce\ncalcium carbonate at seep sites.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "That mineral accumulates into rock, creating\nfirm surfaces above the soft sediment.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Mussels and tube worms also create structure.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.18
+          },
+          {
+            "text": "Crabs, shrimp and other animals can find\nshelter or food around them.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "In this way, the seep is more than a source of\nchemicals.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Its inhabitants can change the physical shape\nof their habitat.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Compare a second set of observations from\nAlaska in 2023.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Mapping data first suggested a gas seep.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "A later robot dive confirmed bubbling gas,\ncarbonate deposits and dense tube",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "worm colonies.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.02
+          },
+          {
+            "text": "Together, the signs connect geology with\nbiology.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      },
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "6c007c872eb1a60f91cdff16254d70253701883dcea3004f20ec4f0dc897119f",
+        "preview_sha256": "ab13798af124c543ce0c17d1227c206438ed357825d15d4a984ca9215ae21c47",
+        "voice_sha256": "1c2f9c196bec18539695b6a515e5083378e1dd8e801cb9c9a7756eb345bc2bcc",
+        "script_wer": 0.02,
+        "caption_match_fraction": 0.98,
+        "max_caption_offset_seconds": 0.02,
+        "min_cue_match_fraction": 0.9,
+        "signal": {
+          "lufs": -17.18,
+          "true_peak_dbfs": -1.22,
+          "longest_silence_s": 1.15,
+          "duration_s": 45.8026875
+        },
+        "transcript": "return to the small pool in Hidalgo Basin. The dark streaks above it traced what the researchers interpreted as a former flow of brine. White shells around the pool were remains of dead muscles. The investigators suggested that a chemical-based community had once been active here. Yet they did not claim to know the precise moment it changed. A single dive is a snapshot, not an entire history. A separate dive in the Atlantic in 2019 encountered living and dead muscles and microbial mats without active bubble streams. Visible bubbles alone are not a complete measure of seep activity.",
+        "segments": [
+          {
+            "text": " return to the small pool in Hidalgo Basin.",
+            "start": 0.0,
+            "end": 2.84,
+            "avg_logprob": -0.11963294874876737,
+            "words": [
+              {
+                "word": " return",
+                "start": 0.0,
+                "end": 0.7,
+                "probability": 0.3514581322669983
+              },
+              {
+                "word": " to",
+                "start": 0.7,
+                "end": 0.9,
+                "probability": 0.9961659908294678
+              },
+              {
+                "word": " the",
+                "start": 0.9,
+                "end": 1.04,
+                "probability": 0.9937076568603516
+              },
+              {
+                "word": " small",
+                "start": 1.04,
+                "end": 1.34,
+                "probability": 0.9963064193725586
+              },
+              {
+                "word": " pool",
+                "start": 1.34,
+                "end": 1.72,
+                "probability": 0.9976345300674438
+              },
+              {
+                "word": " in",
+                "start": 1.72,
+                "end": 2.06,
+                "probability": 0.990813672542572
+              },
+              {
+                "word": " Hidalgo",
+                "start": 2.06,
+                "end": 2.56,
+                "probability": 0.9659085869789124
+              },
+              {
+                "word": " Basin.",
+                "start": 2.56,
+                "end": 2.84,
+                "probability": 0.751862645149231
+              }
+            ]
+          },
+          {
+            "text": " The dark streaks above it traced what the researchers interpreted as a former flow of brine.",
+            "start": 4.0,
+            "end": 9.58,
+            "avg_logprob": -0.11963294874876737,
+            "words": [
+              {
+                "word": " The",
+                "start": 4.0,
+                "end": 4.22,
+                "probability": 0.9965376853942871
+              },
+              {
+                "word": " dark",
+                "start": 4.22,
+                "end": 4.52,
+                "probability": 0.9993506073951721
+              },
+              {
+                "word": " streaks",
+                "start": 4.52,
+                "end": 4.82,
+                "probability": 0.9928175210952759
+              },
+              {
+                "word": " above",
+                "start": 4.82,
+                "end": 5.16,
+                "probability": 0.998828113079071
+              },
+              {
+                "word": " it",
+                "start": 5.16,
+                "end": 5.4,
+                "probability": 0.993727445602417
+              },
+              {
+                "word": " traced",
+                "start": 5.4,
+                "end": 5.68,
+                "probability": 0.9901787042617798
+              },
+              {
+                "word": " what",
+                "start": 5.68,
+                "end": 6.1,
+                "probability": 0.9951162338256836
+              },
+              {
+                "word": " the",
+                "start": 6.1,
+                "end": 6.24,
+                "probability": 0.9971112012863159
+              },
+              {
+                "word": " researchers",
+                "start": 6.24,
+                "end": 6.72,
+                "probability": 0.9969838261604309
+              },
+              {
+                "word": " interpreted",
+                "start": 6.72,
+                "end": 7.46,
+                "probability": 0.9948446750640869
+              },
+              {
+                "word": " as",
+                "start": 7.46,
+                "end": 7.96,
+                "probability": 0.9963709115982056
+              },
+              {
+                "word": " a",
+                "start": 7.96,
+                "end": 8.12,
+                "probability": 0.9975887537002563
+              },
+              {
+                "word": " former",
+                "start": 8.12,
+                "end": 8.5,
+                "probability": 0.9913479685783386
+              },
+              {
+                "word": " flow",
+                "start": 8.5,
+                "end": 8.84,
+                "probability": 0.9928668737411499
+              },
+              {
+                "word": " of",
+                "start": 8.84,
+                "end": 9.12,
+                "probability": 0.9991818070411682
+              },
+              {
+                "word": " brine.",
+                "start": 9.12,
+                "end": 9.58,
+                "probability": 0.9949707686901093
+              }
+            ]
+          },
+          {
+            "text": " White shells around the pool were remains of dead muscles.",
+            "start": 10.96,
+            "end": 14.24,
+            "avg_logprob": -0.11963294874876737,
+            "words": [
+              {
+                "word": " White",
+                "start": 10.96,
+                "end": 10.96,
+                "probability": 0.9927893280982971
+              },
+              {
+                "word": " shells",
+                "start": 10.96,
+                "end": 11.3,
+                "probability": 0.9976181387901306
+              },
+              {
+                "word": " around",
+                "start": 11.3,
+                "end": 11.68,
+                "probability": 0.9980218410491943
+              },
+              {
+                "word": " the",
+                "start": 11.68,
+                "end": 11.86,
+                "probability": 0.9989559650421143
+              },
+              {
+                "word": " pool",
+                "start": 11.86,
+                "end": 12.22,
+                "probability": 0.9985271692276001
+              },
+              {
+                "word": " were",
+                "start": 12.22,
+                "end": 12.74,
+                "probability": 0.9932270646095276
+              },
+              {
+                "word": " remains",
+                "start": 12.74,
+                "end": 13.24,
+                "probability": 0.9923292994499207
+              },
+              {
+                "word": " of",
+                "start": 13.24,
+                "end": 13.5,
+                "probability": 0.9993693232536316
+              },
+              {
+                "word": " dead",
+                "start": 13.5,
+                "end": 13.74,
+                "probability": 0.996278703212738
+              },
+              {
+                "word": " muscles.",
+                "start": 13.74,
+                "end": 14.24,
+                "probability": 0.461549311876297
+              }
+            ]
+          },
+          {
+            "text": " The investigators suggested that a chemical-based community had once been active here.",
+            "start": 15.36,
+            "end": 21.16,
+            "avg_logprob": -0.11963294874876737,
+            "words": [
+              {
+                "word": " The",
+                "start": 15.36,
+                "end": 15.56,
+                "probability": 0.9968113303184509
+              },
+              {
+                "word": " investigators",
+                "start": 15.56,
+                "end": 16.18,
+                "probability": 0.9982036352157593
+              },
+              {
+                "word": " suggested",
+                "start": 16.18,
+                "end": 16.84,
+                "probability": 0.9969930648803711
+              },
+              {
+                "word": " that",
+                "start": 16.84,
+                "end": 17.28,
+                "probability": 0.9966979026794434
+              },
+              {
+                "word": " a",
+                "start": 17.28,
+                "end": 17.66,
+                "probability": 0.9834411144256592
+              },
+              {
+                "word": " chemical",
+                "start": 17.66,
+                "end": 18.12,
+                "probability": 0.98042231798172
+              },
+              {
+                "word": "-based",
+                "start": 18.12,
+                "end": 18.44,
+                "probability": 0.9284438490867615
+              },
+              {
+                "word": " community",
+                "start": 18.44,
+                "end": 19.04,
+                "probability": 0.9991391897201538
+              },
+              {
+                "word": " had",
+                "start": 19.04,
+                "end": 19.52,
+                "probability": 0.9981075525283813
+              },
+              {
+                "word": " once",
+                "start": 19.52,
+                "end": 19.78,
+                "probability": 0.9986740350723267
+              },
+              {
+                "word": " been",
+                "start": 19.78,
+                "end": 19.98,
+                "probability": 0.9992703795433044
+              },
+              {
+                "word": " active",
+                "start": 19.98,
+                "end": 20.42,
+                "probability": 0.9986513257026672
+              },
+              {
+                "word": " here.",
+                "start": 20.42,
+                "end": 21.16,
+                "probability": 0.9970439076423645
+              }
+            ]
+          },
+          {
+            "text": " Yet they did not claim to know the precise moment it changed.",
+            "start": 21.7,
+            "end": 24.94,
+            "avg_logprob": -0.11963294874876737,
+            "words": [
+              {
+                "word": " Yet",
+                "start": 21.7,
+                "end": 22.04,
+                "probability": 0.9948103427886963
+              },
+              {
+                "word": " they",
+                "start": 22.04,
+                "end": 22.22,
+                "probability": 0.7803325653076172
+              },
+              {
+                "word": " did",
+                "start": 22.22,
+                "end": 22.32,
+                "probability": 0.9894586801528931
+              },
+              {
+                "word": " not",
+                "start": 22.32,
+                "end": 22.54,
+                "probability": 0.9994367957115173
+              },
+              {
+                "word": " claim",
+                "start": 22.54,
+                "end": 22.82,
+                "probability": 0.9959740042686462
+              },
+              {
+                "word": " to",
+                "start": 22.82,
+                "end": 23.04,
+                "probability": 0.9964631199836731
+              },
+              {
+                "word": " know",
+                "start": 23.04,
+                "end": 23.24,
+                "probability": 0.9986842274665833
+              },
+              {
+                "word": " the",
+                "start": 23.24,
+                "end": 23.42,
+                "probability": 0.9970375299453735
+              },
+              {
+                "word": " precise",
+                "start": 23.42,
+                "end": 23.82,
+                "probability": 0.9990574717521667
+              },
+              {
+                "word": " moment",
+                "start": 23.82,
+                "end": 24.22,
+                "probability": 0.9989429116249084
+              },
+              {
+                "word": " it",
+                "start": 24.22,
+                "end": 24.42,
+                "probability": 0.9925217032432556
+              },
+              {
+                "word": " changed.",
+                "start": 24.42,
+                "end": 24.94,
+                "probability": 0.9966674447059631
+              }
+            ]
+          },
+          {
+            "text": " A single dive is a snapshot, not an entire history.",
+            "start": 25.94,
+            "end": 29.58,
+            "avg_logprob": -0.08335731992567028,
+            "words": [
+              {
+                "word": " A",
+                "start": 25.8,
+                "end": 26.2,
+                "probability": 0.9043479561805725
+              },
+              {
+                "word": " single",
+                "start": 26.2,
+                "end": 26.56,
+                "probability": 0.9975404739379883
+              },
+              {
+                "word": " dive",
+                "start": 26.56,
+                "end": 26.92,
+                "probability": 0.9899212121963501
+              },
+              {
+                "word": " is",
+                "start": 26.92,
+                "end": 27.14,
+                "probability": 0.9963461756706238
+              },
+              {
+                "word": " a",
+                "start": 27.14,
+                "end": 27.28,
+                "probability": 0.9826321601867676
+              },
+              {
+                "word": " snapshot,",
+                "start": 27.28,
+                "end": 27.78,
+                "probability": 0.9850228428840637
+              },
+              {
+                "word": " not",
+                "start": 28.3,
+                "end": 28.42,
+                "probability": 0.9981587529182434
+              },
+              {
+                "word": " an",
+                "start": 28.42,
+                "end": 28.54,
+                "probability": 0.9924753308296204
+              },
+              {
+                "word": " entire",
+                "start": 28.54,
+                "end": 29.02,
+                "probability": 0.9976637363433838
+              },
+              {
+                "word": " history.",
+                "start": 29.02,
+                "end": 29.58,
+                "probability": 0.9983152151107788
+              }
+            ]
+          },
+          {
+            "text": " A separate dive in the Atlantic in 2019 encountered living and dead muscles and microbial mats without active bubble streams.",
+            "start": 30.74,
+            "end": 39.76,
+            "avg_logprob": -0.08335731992567028,
+            "words": [
+              {
+                "word": " A",
+                "start": 30.74,
+                "end": 30.86,
+                "probability": 0.9963803887367249
+              },
+              {
+                "word": " separate",
+                "start": 30.86,
+                "end": 31.22,
+                "probability": 0.9914340972900391
+              },
+              {
+                "word": " dive",
+                "start": 31.22,
+                "end": 31.62,
+                "probability": 0.996607780456543
+              },
+              {
+                "word": " in",
+                "start": 31.62,
+                "end": 31.84,
+                "probability": 0.9908868074417114
+              },
+              {
+                "word": " the",
+                "start": 31.84,
+                "end": 31.94,
+                "probability": 0.9515877962112427
+              },
+              {
+                "word": " Atlantic",
+                "start": 31.94,
+                "end": 32.4,
+                "probability": 0.9927151799201965
+              },
+              {
+                "word": " in",
+                "start": 32.4,
+                "end": 32.68,
+                "probability": 0.9644482731819153
+              },
+              {
+                "word": " 2019",
+                "start": 32.68,
+                "end": 33.56,
+                "probability": 0.9974786639213562
+              },
+              {
+                "word": " encountered",
+                "start": 33.56,
+                "end": 34.52,
+                "probability": 0.9464159607887268
+              },
+              {
+                "word": " living",
+                "start": 34.52,
+                "end": 35.0,
+                "probability": 0.9964869022369385
+              },
+              {
+                "word": " and",
+                "start": 35.0,
+                "end": 35.32,
+                "probability": 0.6514274477958679
+              },
+              {
+                "word": " dead",
+                "start": 35.32,
+                "end": 35.58,
+                "probability": 0.9989074468612671
+              },
+              {
+                "word": " muscles",
+                "start": 35.58,
+                "end": 36.06,
+                "probability": 0.7215820550918579
+              },
+              {
+                "word": " and",
+                "start": 36.06,
+                "end": 36.32,
+                "probability": 0.8348515629768372
+              },
+              {
+                "word": " microbial",
+                "start": 36.32,
+                "end": 36.88,
+                "probability": 0.9980008006095886
+              },
+              {
+                "word": " mats",
+                "start": 36.88,
+                "end": 37.48,
+                "probability": 0.9610953330993652
+              },
+              {
+                "word": " without",
+                "start": 37.48,
+                "end": 38.3,
+                "probability": 0.6808137893676758
+              },
+              {
+                "word": " active",
+                "start": 38.3,
+                "end": 38.86,
+                "probability": 0.9971042275428772
+              },
+              {
+                "word": " bubble",
+                "start": 38.86,
+                "end": 39.12,
+                "probability": 0.9928212761878967
+              },
+              {
+                "word": " streams.",
+                "start": 39.12,
+                "end": 39.76,
+                "probability": 0.9909180402755737
+              }
+            ]
+          },
+          {
+            "text": " Visible bubbles alone are not a complete measure of seep activity.",
+            "start": 41.04,
+            "end": 45.08,
+            "avg_logprob": -0.08335731992567028,
+            "words": [
+              {
+                "word": " Visible",
+                "start": 41.04,
+                "end": 41.42,
+                "probability": 0.9948521256446838
+              },
+              {
+                "word": " bubbles",
+                "start": 41.42,
+                "end": 41.7,
+                "probability": 0.9862490296363831
+              },
+              {
+                "word": " alone",
+                "start": 41.7,
+                "end": 42.16,
+                "probability": 0.9951671361923218
+              },
+              {
+                "word": " are",
+                "start": 42.16,
+                "end": 42.8,
+                "probability": 0.9841359853744507
+              },
+              {
+                "word": " not",
+                "start": 42.8,
+                "end": 43.02,
+                "probability": 0.9985072016716003
+              },
+              {
+                "word": " a",
+                "start": 43.02,
+                "end": 43.14,
+                "probability": 0.9984819293022156
+              },
+              {
+                "word": " complete",
+                "start": 43.14,
+                "end": 43.5,
+                "probability": 0.9986664056777954
+              },
+              {
+                "word": " measure",
+                "start": 43.5,
+                "end": 43.94,
+                "probability": 0.9976930022239685
+              },
+              {
+                "word": " of",
+                "start": 43.94,
+                "end": 44.24,
+                "probability": 0.9989392161369324
+              },
+              {
+                "word": " seep",
+                "start": 44.24,
+                "end": 44.54,
+                "probability": 0.9452670514583588
+              },
+              {
+                "word": " activity.",
+                "start": 44.54,
+                "end": 45.08,
+                "probability": 0.9982743263244629
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "Return to the small pool in Hidalgo Basin.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The dark streaks above it traced what the\nresearchers interpreted as a former flow of",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "brine.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.02
+          },
+          {
+            "text": "White shells around the pool were remains of\ndead mussels.",
+            "match_fraction": 0.9,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The investigators suggested that a chemical\nbased community had once been active",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "here.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.02
+          },
+          {
+            "text": "Yet they did not claim to know the precise\nmoment it changed.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "A single dive is a snapshot, not an entire\nhistory.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "A separate dive in the Atlantic in 2019\nencountered living and dead mussels",
+            "match_fraction": 0.9231,
+            "max_offset_s": 0
+          },
+          {
+            "text": "and microbial mats, without active bubble\nstreams.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Visible bubbles alone are not a complete\nmeasure of seep activity.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      },
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "f15c00304847ae0fc6f0fe72d1fe3442b5e24202d4459ea65465bbad7cb8e02d",
+        "preview_sha256": "1a712eeb85a3b965023eed39825f8360277cb56d341a3afe93ce2a65721904d3",
+        "voice_sha256": "f46897e74aab19265022873e40cd8288a52a261e7c76eb89da130ad631b9fef8",
+        "script_wer": 0.0092,
+        "caption_match_fraction": 0.9908,
+        "max_caption_offset_seconds": 0.025,
+        "min_cue_match_fraction": 0.8889,
+        "signal": {
+          "lufs": -17.29,
+          "true_peak_dbfs": -1.32,
+          "longest_silence_s": 1.15,
+          "duration_s": 53.9093125
+        },
+        "transcript": "Research on Gulf of Mexico seeps describes how these communities can change with time. As methane delivery declines, methane-dependent muscles may disappear. Tube worms may persist, where sulfide remains available. When seepage stops, the carbonate rock can still provide habitat. Corals and sponges may settle there and feed from the water above. There is no universal clock for this succession. Different sites follow different histories. But the clues reveal a principle. An ecosystem may inherit the landscape built by earlier inhabitants. At the bottom of the Gulf, a shoreline is not simply a border between two liquids. It can record the changing relationship between rock, chemistry, and life.",
+        "segments": [
+          {
+            "text": " Research on Gulf of Mexico seeps describes how these communities can change with time.",
+            "start": 0.0,
+            "end": 6.22,
+            "avg_logprob": -0.12223942705043932,
+            "words": [
+              {
+                "word": " Research",
+                "start": 0.0,
+                "end": 0.86,
+                "probability": 0.7029139399528503
+              },
+              {
+                "word": " on",
+                "start": 0.86,
+                "end": 1.14,
+                "probability": 0.9912569522857666
+              },
+              {
+                "word": " Gulf",
+                "start": 1.14,
+                "end": 1.42,
+                "probability": 0.8969200253486633
+              },
+              {
+                "word": " of",
+                "start": 1.42,
+                "end": 1.62,
+                "probability": 0.9914835095405579
+              },
+              {
+                "word": " Mexico",
+                "start": 1.62,
+                "end": 2.2,
+                "probability": 0.9983274340629578
+              },
+              {
+                "word": " seeps",
+                "start": 2.2,
+                "end": 2.94,
+                "probability": 0.6189979687333107
+              },
+              {
+                "word": " describes",
+                "start": 2.94,
+                "end": 3.62,
+                "probability": 0.9500424861907959
+              },
+              {
+                "word": " how",
+                "start": 3.62,
+                "end": 3.94,
+                "probability": 0.9867361187934875
+              },
+              {
+                "word": " these",
+                "start": 3.94,
+                "end": 4.2,
+                "probability": 0.9947040677070618
+              },
+              {
+                "word": " communities",
+                "start": 4.2,
+                "end": 4.68,
+                "probability": 0.9942675828933716
+              },
+              {
+                "word": " can",
+                "start": 4.68,
+                "end": 5.04,
+                "probability": 0.9948040843009949
+              },
+              {
+                "word": " change",
+                "start": 5.04,
+                "end": 5.4,
+                "probability": 0.9972781538963318
+              },
+              {
+                "word": " with",
+                "start": 5.4,
+                "end": 5.64,
+                "probability": 0.9962877035140991
+              },
+              {
+                "word": " time.",
+                "start": 5.64,
+                "end": 6.22,
+                "probability": 0.9968587160110474
+              }
+            ]
+          },
+          {
+            "text": " As methane delivery declines, methane-dependent muscles may disappear.",
+            "start": 7.36,
+            "end": 12.0,
+            "avg_logprob": -0.12223942705043932,
+            "words": [
+              {
+                "word": " As",
+                "start": 7.36,
+                "end": 7.38,
+                "probability": 0.8304727673530579
+              },
+              {
+                "word": " methane",
+                "start": 7.38,
+                "end": 7.84,
+                "probability": 0.9886733889579773
+              },
+              {
+                "word": " delivery",
+                "start": 7.84,
+                "end": 8.4,
+                "probability": 0.9957755208015442
+              },
+              {
+                "word": " declines,",
+                "start": 8.4,
+                "end": 9.16,
+                "probability": 0.994411289691925
+              },
+              {
+                "word": " methane",
+                "start": 9.78,
+                "end": 10.06,
+                "probability": 0.9910457730293274
+              },
+              {
+                "word": "-dependent",
+                "start": 10.06,
+                "end": 10.56,
+                "probability": 0.8619050979614258
+              },
+              {
+                "word": " muscles",
+                "start": 10.56,
+                "end": 11.1,
+                "probability": 0.8452703356742859
+              },
+              {
+                "word": " may",
+                "start": 11.1,
+                "end": 11.4,
+                "probability": 0.996444046497345
+              },
+              {
+                "word": " disappear.",
+                "start": 11.4,
+                "end": 12.0,
+                "probability": 0.9981624484062195
+              }
+            ]
+          },
+          {
+            "text": " Tube worms may persist, where sulfide remains available.",
+            "start": 13.24,
+            "end": 16.54,
+            "avg_logprob": -0.12223942705043932,
+            "words": [
+              {
+                "word": " Tube",
+                "start": 13.24,
+                "end": 13.3,
+                "probability": 0.9549672603607178
+              },
+              {
+                "word": " worms",
+                "start": 13.3,
+                "end": 13.6,
+                "probability": 0.9013856053352356
+              },
+              {
+                "word": " may",
+                "start": 13.6,
+                "end": 13.86,
+                "probability": 0.9959796667098999
+              },
+              {
+                "word": " persist,",
+                "start": 13.86,
+                "end": 14.3,
+                "probability": 0.9986843466758728
+              },
+              {
+                "word": " where",
+                "start": 14.66,
+                "end": 14.84,
+                "probability": 0.9901277422904968
+              },
+              {
+                "word": " sulfide",
+                "start": 14.84,
+                "end": 15.48,
+                "probability": 0.9314367771148682
+              },
+              {
+                "word": " remains",
+                "start": 15.48,
+                "end": 15.96,
+                "probability": 0.9989264607429504
+              },
+              {
+                "word": " available.",
+                "start": 15.96,
+                "end": 16.54,
+                "probability": 0.9988667964935303
+              }
+            ]
+          },
+          {
+            "text": " When seepage stops, the carbonate rock can still provide habitat.",
+            "start": 17.76,
+            "end": 21.54,
+            "avg_logprob": -0.12223942705043932,
+            "words": [
+              {
+                "word": " When",
+                "start": 17.76,
+                "end": 17.88,
+                "probability": 0.9969943761825562
+              },
+              {
+                "word": " seepage",
+                "start": 17.88,
+                "end": 18.36,
+                "probability": 0.9985838532447815
+              },
+              {
+                "word": " stops,",
+                "start": 18.36,
+                "end": 18.76,
+                "probability": 0.9968587160110474
+              },
+              {
+                "word": " the",
+                "start": 19.18,
+                "end": 19.34,
+                "probability": 0.9972904920578003
+              },
+              {
+                "word": " carbonate",
+                "start": 19.34,
+                "end": 19.78,
+                "probability": 0.9761573672294617
+              },
+              {
+                "word": " rock",
+                "start": 19.78,
+                "end": 20.02,
+                "probability": 0.9988613128662109
+              },
+              {
+                "word": " can",
+                "start": 20.02,
+                "end": 20.26,
+                "probability": 0.9953359961509705
+              },
+              {
+                "word": " still",
+                "start": 20.26,
+                "end": 20.54,
+                "probability": 0.9979380965232849
+              },
+              {
+                "word": " provide",
+                "start": 20.54,
+                "end": 20.94,
+                "probability": 0.9984971284866333
+              },
+              {
+                "word": " habitat.",
+                "start": 20.94,
+                "end": 21.54,
+                "probability": 0.9941872358322144
+              }
+            ]
+          },
+          {
+            "text": " Corals and sponges may settle there and feed from the water above.",
+            "start": 22.92,
+            "end": 26.66,
+            "avg_logprob": -0.12223942705043932,
+            "words": [
+              {
+                "word": " Corals",
+                "start": 22.92,
+                "end": 23.16,
+                "probability": 0.9562330842018127
+              },
+              {
+                "word": " and",
+                "start": 23.16,
+                "end": 23.32,
+                "probability": 0.9954164028167725
+              },
+              {
+                "word": " sponges",
+                "start": 23.32,
+                "end": 23.82,
+                "probability": 0.9991328517595927
+              },
+              {
+                "word": " may",
+                "start": 23.82,
+                "end": 24.06,
+                "probability": 0.9962025284767151
+              },
+              {
+                "word": " settle",
+                "start": 24.06,
+                "end": 24.4,
+                "probability": 0.9985344409942627
+              },
+              {
+                "word": " there",
+                "start": 24.4,
+                "end": 24.74,
+                "probability": 0.9974865913391113
+              },
+              {
+                "word": " and",
+                "start": 24.74,
+                "end": 25.26,
+                "probability": 0.6400036215782166
+              },
+              {
+                "word": " feed",
+                "start": 25.26,
+                "end": 25.56,
+                "probability": 0.9986991882324219
+              },
+              {
+                "word": " from",
+                "start": 25.56,
+                "end": 25.8,
+                "probability": 0.9981392621994019
+              },
+              {
+                "word": " the",
+                "start": 25.8,
+                "end": 25.94,
+                "probability": 0.9952493906021118
+              },
+              {
+                "word": " water",
+                "start": 25.94,
+                "end": 26.22,
+                "probability": 0.9994590878486633
+              },
+              {
+                "word": " above.",
+                "start": 26.22,
+                "end": 26.66,
+                "probability": 0.9978873133659363
+              }
+            ]
+          },
+          {
+            "text": " There is no universal clock for this succession.",
+            "start": 26.66,
+            "end": 30.7,
+            "avg_logprob": -0.06210284783870359,
+            "words": [
+              {
+                "word": " There",
+                "start": 26.66,
+                "end": 28.02,
+                "probability": 0.7129940986633301
+              },
+              {
+                "word": " is",
+                "start": 28.02,
+                "end": 28.18,
+                "probability": 0.9932430386543274
+              },
+              {
+                "word": " no",
+                "start": 28.18,
+                "end": 28.5,
+                "probability": 0.9978768825531006
+              },
+              {
+                "word": " universal",
+                "start": 28.5,
+                "end": 29.22,
+                "probability": 0.9298475980758667
+              },
+              {
+                "word": " clock",
+                "start": 29.22,
+                "end": 29.72,
+                "probability": 0.9701405167579651
+              },
+              {
+                "word": " for",
+                "start": 29.72,
+                "end": 29.98,
+                "probability": 0.9960450530052185
+              },
+              {
+                "word": " this",
+                "start": 29.98,
+                "end": 30.12,
+                "probability": 0.9896361231803894
+              },
+              {
+                "word": " succession.",
+                "start": 30.12,
+                "end": 30.7,
+                "probability": 0.9887032508850098
+              }
+            ]
+          },
+          {
+            "text": " Different sites follow different histories.",
+            "start": 31.92,
+            "end": 33.78,
+            "avg_logprob": -0.06210284783870359,
+            "words": [
+              {
+                "word": " Different",
+                "start": 31.92,
+                "end": 32.12,
+                "probability": 0.9956833124160767
+              },
+              {
+                "word": " sites",
+                "start": 32.12,
+                "end": 32.46,
+                "probability": 0.9638828635215759
+              },
+              {
+                "word": " follow",
+                "start": 32.46,
+                "end": 32.92,
+                "probability": 0.9967392086982727
+              },
+              {
+                "word": " different",
+                "start": 32.92,
+                "end": 33.32,
+                "probability": 0.9980000853538513
+              },
+              {
+                "word": " histories.",
+                "start": 33.32,
+                "end": 33.78,
+                "probability": 0.9964722394943237
+              }
+            ]
+          },
+          {
+            "text": " But the clues reveal a principle.",
+            "start": 34.94,
+            "end": 36.7,
+            "avg_logprob": -0.06210284783870359,
+            "words": [
+              {
+                "word": " But",
+                "start": 34.94,
+                "end": 35.1,
+                "probability": 0.9921026825904846
+              },
+              {
+                "word": " the",
+                "start": 35.1,
+                "end": 35.26,
+                "probability": 0.9786561727523804
+              },
+              {
+                "word": " clues",
+                "start": 35.26,
+                "end": 35.62,
+                "probability": 0.9978359341621399
+              },
+              {
+                "word": " reveal",
+                "start": 35.62,
+                "end": 36.12,
+                "probability": 0.9958797693252563
+              },
+              {
+                "word": " a",
+                "start": 36.12,
+                "end": 36.34,
+                "probability": 0.9961755275726318
+              },
+              {
+                "word": " principle.",
+                "start": 36.34,
+                "end": 36.7,
+                "probability": 0.9854620695114136
+              }
+            ]
+          },
+          {
+            "text": " An ecosystem may inherit the landscape built by earlier inhabitants.",
+            "start": 37.32,
+            "end": 41.36,
+            "avg_logprob": -0.06210284783870359,
+            "words": [
+              {
+                "word": " An",
+                "start": 37.32,
+                "end": 37.48,
+                "probability": 0.9900319576263428
+              },
+              {
+                "word": " ecosystem",
+                "start": 37.48,
+                "end": 38.06,
+                "probability": 0.9921419620513916
+              },
+              {
+                "word": " may",
+                "start": 38.06,
+                "end": 38.54,
+                "probability": 0.9979263544082642
+              },
+              {
+                "word": " inherit",
+                "start": 38.54,
+                "end": 39.0,
+                "probability": 0.997925877571106
+              },
+              {
+                "word": " the",
+                "start": 39.0,
+                "end": 39.22,
+                "probability": 0.9966176152229309
+              },
+              {
+                "word": " landscape",
+                "start": 39.22,
+                "end": 39.72,
+                "probability": 0.9974603652954102
+              },
+              {
+                "word": " built",
+                "start": 39.72,
+                "end": 40.02,
+                "probability": 0.9967666864395142
+              },
+              {
+                "word": " by",
+                "start": 40.02,
+                "end": 40.32,
+                "probability": 0.9987878203392029
+              },
+              {
+                "word": " earlier",
+                "start": 40.32,
+                "end": 40.8,
+                "probability": 0.995806097984314
+              },
+              {
+                "word": " inhabitants.",
+                "start": 40.8,
+                "end": 41.36,
+                "probability": 0.9990622401237488
+              }
+            ]
+          },
+          {
+            "text": " At the bottom of the Gulf, a shoreline is not simply a border between two liquids.",
+            "start": 42.62,
+            "end": 47.48,
+            "avg_logprob": -0.06210284783870359,
+            "words": [
+              {
+                "word": " At",
+                "start": 42.62,
+                "end": 42.82,
+                "probability": 0.9963488578796387
+              },
+              {
+                "word": " the",
+                "start": 42.82,
+                "end": 42.96,
+                "probability": 0.9994025230407715
+              },
+              {
+                "word": " bottom",
+                "start": 42.96,
+                "end": 43.2,
+                "probability": 0.9994727969169617
+              },
+              {
+                "word": " of",
+                "start": 43.2,
+                "end": 43.4,
+                "probability": 0.9988717436790466
+              },
+              {
+                "word": " the",
+                "start": 43.4,
+                "end": 43.52,
+                "probability": 0.9970064759254456
+              },
+              {
+                "word": " Gulf,",
+                "start": 43.52,
+                "end": 43.76,
+                "probability": 0.4383653402328491
+              },
+              {
+                "word": " a",
+                "start": 44.4,
+                "end": 44.46,
+                "probability": 0.9966219663619995
+              },
+              {
+                "word": " shoreline",
+                "start": 44.46,
+                "end": 45.04,
+                "probability": 0.9837539494037628
+              },
+              {
+                "word": " is",
+                "start": 45.04,
+                "end": 45.22,
+                "probability": 0.998187243938446
+              },
+              {
+                "word": " not",
+                "start": 45.22,
+                "end": 45.44,
+                "probability": 0.9988328814506531
+              },
+              {
+                "word": " simply",
+                "start": 45.44,
+                "end": 45.84,
+                "probability": 0.9973835349082947
+              },
+              {
+                "word": " a",
+                "start": 45.84,
+                "end": 46.04,
+                "probability": 0.9987691044807434
+              },
+              {
+                "word": " border",
+                "start": 46.04,
+                "end": 46.34,
+                "probability": 0.9987597465515137
+              },
+              {
+                "word": " between",
+                "start": 46.34,
+                "end": 46.78,
+                "probability": 0.9992377758026123
+              },
+              {
+                "word": " two",
+                "start": 46.78,
+                "end": 47.06,
+                "probability": 0.9830312728881836
+              },
+              {
+                "word": " liquids.",
+                "start": 47.06,
+                "end": 47.48,
+                "probability": 0.9985069632530212
+              }
+            ]
+          },
+          {
+            "text": " It can record the changing relationship between rock, chemistry, and life.",
+            "start": 48.58,
+            "end": 53.18,
+            "avg_logprob": -0.06210284783870359,
+            "words": [
+              {
+                "word": " It",
+                "start": 48.58,
+                "end": 48.82,
+                "probability": 0.9962150454521179
+              },
+              {
+                "word": " can",
+                "start": 48.82,
+                "end": 48.96,
+                "probability": 0.99893718957901
+              },
+              {
+                "word": " record",
+                "start": 48.96,
+                "end": 49.38,
+                "probability": 0.9991225600242615
+              },
+              {
+                "word": " the",
+                "start": 49.38,
+                "end": 49.58,
+                "probability": 0.9985166192054749
+              },
+              {
+                "word": " changing",
+                "start": 49.58,
+                "end": 50.04,
+                "probability": 0.9959782361984253
+              },
+              {
+                "word": " relationship",
+                "start": 50.04,
+                "end": 50.74,
+                "probability": 0.9974295496940613
+              },
+              {
+                "word": " between",
+                "start": 50.74,
+                "end": 51.2,
+                "probability": 0.9992026686668396
+              },
+              {
+                "word": " rock,",
+                "start": 51.2,
+                "end": 51.6,
+                "probability": 0.9840332865715027
+              },
+              {
+                "word": " chemistry,",
+                "start": 52.14,
+                "end": 52.4,
+                "probability": 0.9970892071723938
+              },
+              {
+                "word": " and",
+                "start": 52.8,
+                "end": 52.88,
+                "probability": 0.9991708993911743
+              },
+              {
+                "word": " life.",
+                "start": 52.88,
+                "end": 53.18,
+                "probability": 0.999733030796051
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "Research on Gulf of Mexico seeps describes how\nthese communities can change",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "with time.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.02
+          },
+          {
+            "text": "As methane delivery declines, methane\ndependent mussels may disappear.",
+            "match_fraction": 0.8889,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Tube worms may persist where sulfide remains\navailable.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "When seepage stops, the carbonate rock can\nstill provide habitat.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Corals and sponges may settle there and feed\nfrom the water above.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "There is no universal clock for this\nsuccession.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.005
+          },
+          {
+            "text": "Different sites follow different histories.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "But the clues reveal a principle: an ecosystem\nmay inherit the landscape built by",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "earlier inhabitants.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.025
+          },
+          {
+            "text": "At the bottom of the Gulf, a shoreline is not\nsimply a border between two liquids.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "It can record the changing relationship\nbetween rock, chemistry and life.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      }
+    ],
+    "final_signal": {
+      "lufs": -16.74,
+      "true_peak_dbfs": -1.21,
+      "longest_silence_s": 1.15,
+      "duration_s": 344.6613125
+    },
+    "notes": "Reviewed all 427 exact hashed sampled frames and the 22 graphic examples, all seven chapter ASR transcripts and timing/signal evidence, preflight and source/voice inventory. Verified manifest, chapter and narration hashes; source identities match preproduction inventory; exact chapter preview hashes match final-qc. First-run defects corrected by genuine edits and rerender: opening fade replaced, misleading fish replaced by mussels, habitat/tubeworm images aligned, native talking-head label eliminated, ASR and true peaks within limits, and ch7 revised voice. Remaining 17% local footage overlap is a nonblocking preflight warning; revisits largely serve the narrative comparison/return to brine clues, no prior episode footage overlap. A few caption phrases span two cues and illustrative cuts do not match every word, but captions remain readable and timed; no major defects observed. Measurements are not a subjective direct playback, legal or YPP guarantee."
+  }
+}
