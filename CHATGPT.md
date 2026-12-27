@@ -15,6 +15,7 @@ If your own task instructions still say otherwise, do not write another report a
 ## What to do
 1. One session every two days: write **6 stories**, one new file per commit, in `episodes/daily/stories/`. Use a new descriptive file name each time and never edit an old file.
 2. At the start of the next session, look once at the list of failed runs of **Make, check and schedule a Short**. Each one says in one line what was wrong. Write a corrected story under a new name, or a different story.
+   A warning that YouTube's upload limit is reached needs no action: the approved video keeps its slot and is uploaded later by itself. Add at most 6 stories a day.
 3. Tell the owner only: how many stories you added, and anything that needs them.
 
 Please switch off the other scheduled tasks for Shorts (operations checks, compliance officer, audits, repair runs, nightly producer). Do not render, download videos, make narration, copy base64, write approvals or logs, watch runs, or edit code and workflows. This page does not change the documentaries.
