@@ -1,0 +1,23 @@
+{
+  "reviewer": "Editorial Compliance Officer Dec27",
+  "verdict": "APPROVED",
+  "issues": [],
+  "manifest_sha256": "7617a08f6749d2824c98af85a1b5d30021846da18c78c0ce1751919634353d3c",
+  "preview_sha256": "2e985acdfeb6831729fdd5205efdc166f478de04ce4ebb22ad52ea4bd28dd3fb",
+  "preview_run_id": 52029835816,
+  "checks": {
+    "original_research_and_commentary": true,
+    "rights_and_traceability": true,
+    "meaningful_visual_transformation": true,
+    "channel_variation_and_inventory": true,
+    "narration_and_delivery": true
+  },
+  "evidence": {
+    "original_research_and_commentary": "I independently opened NOAA archaeology multimedia puzzle and BOEM 15377; both corroborate site surveyed 2017, hull/fasteners/rigging evidence, likely three-masted square-rig merchant ship, likely post-1830 to mid-century construction. Narrative distinguishes preliminary evidence from identification and does not invent name or date.",
+    "rights_and_traceability": "Specific official NOAA source page explicitly credits NOAA Ocean Exploration, Gulf of Mexico 2017 and no copyright exception. NOAA FAQ PD unless noted and media kit credit and link terms verified. Actual credit on each timeline frame; no third-party source imagery or altered source marks apparent. Exact source preflight SHA prefix 637c3a431ada; no source audio disclosed.",
+    "meaningful_visual_transformation": "All 104 exact timeline frames inspected: 9.5–21 s evidence to inference diagram paired with visible hull form, structural elements and equipment; 31.8–40.5 s date-window/unknown identity card paired with close artifact evidence, 44.6–51.5 s site dimensions and depth context over wreck detail. Visual sequence reinforces analytic boundaries rather than simply recycling source. Last 52.8 s NOAA URL over survey ROV remains pertinent.",
+    "channel_variation_and_inventory": "Zero prior overlap and no internal overlap measured; one-asset concentration legitimate for a specific historical wreck and independent second factual source enriches interpretation. Different hook/structure from engineering, sample count, camouflage and previous nature/magma inventory; af_bella speed .97.",
+    "narration_and_delivery": "Owner-authorized measured fallback; no direct audio listening or moving preview. Exact OGG/WAV match receipt and draft, 2017/1830 and interpretive phrases intelligible in ASR. Fresh V2 exact ASR: WER 3.67%, match .9633, max offset 0 s after timing repair, LUFS -16.63, peak -1.49 dBFS, longest silence 1.15 s; measured pass. Fresh manifest and preview SHA and exact voice hash match independently. Re-inspected all 104 revised exact timeline frames; timing repair maintained visual context and credits."
+  },
+  "exceptions": []
+}
