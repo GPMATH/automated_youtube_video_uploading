@@ -39,9 +39,9 @@ class TestAutopilot(unittest.TestCase):
         for replies in ((bad, bad), ({**OK, "rights_ok": False, "problems": ["r"]},)):
             with self.assertRaises(ap.Hold): go(*replies)
     def test_clips_never_overlap_or_run_past_the_picture(self):
-        with patch.object(ap, "contact", lambda s, i, w: (None, 40, [10.0, 24.0])), patch.object(ap, "ask", lambda *a, **k: {"clips": [{"line": i, "source": 9, "second": 500} for i in range(5)]}):
+        with patch.object(ap, "contact", lambda s, i, w: (None, 40, [10.0, 24.0], [2.0])), patch.object(ap, "ask", lambda *a, **k: {"clips": [{"line": i, "source": 9, "second": 500} for i in range(5)]}):
             shots = ap.choose_clips(list("abcde"), [4.0] * 5, [{}], None)
-        spans = sorted((s["start"], s["start"] + 4) for s in shots); self.assertLessEqual(spans[-1][1], 40)
+        spans = sorted((s["start"], s["start"] + 4) for s in shots); self.assertLessEqual(spans[-1][1], 40); self.assertGreater(spans[0][0], 2)
         self.assertTrue(all(a[1] <= b[0] for a, b in zip(spans, spans[1:])))
     def test_clip_stays_inside_one_shot(self):
         self.assertEqual(ap.fit(12, 4, 60, [10, 20]), 10.1); self.assertEqual(ap.fit(15, 4, 60, [10, 20]), 13); self.assertEqual(ap.fit(19, 4, 60, [10, 20]), 15.9); self.assertLessEqual(ap.fit(59, 4, 60, []), 56)
