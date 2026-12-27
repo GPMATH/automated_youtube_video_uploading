@@ -5,6 +5,9 @@ on:
     # A failure means a slot in the next 16 hours is empty.
     - cron: '23 3,9,14,18 * * *'
   workflow_dispatch:
+  workflow_run:
+    workflows: ['Make, check and schedule a Short']
+    types: [completed]
   push:
     branches: [main]
     paths:
@@ -16,14 +19,26 @@ jobs:
   health:
     runs-on: ubuntu-24.04
     timeout-minutes: 8
+    permissions:
+      contents: read
+      actions: write
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
+          fetch-depth: 0
       - name: Check actual YouTube visibility and publication schedule
+        id: status
         env:
           YOUTUBE_OAUTH: ${{ secrets.YOUTUBE_OAUTH }}
         run: python3 episodes/compliance/channel_status.py
+      - name: Retry approved videos that YouTube refused earlier
+        if: always() && steps.status.outputs.retry != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RETRY: ${{ steps.status.outputs.retry }}
+        run: |
+          for id in $RETRY; do gh workflow run daily-release.yml --repo "$GITHUB_REPOSITORY" --ref main -f "id=$id"; done
       - uses: actions/upload-artifact@v4
         if: always()
         with:
