@@ -9,6 +9,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import textwrap
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit, urlencode
@@ -18,7 +19,7 @@ from zoneinfo import ZoneInfo
 
 from quality import validate_review
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"compliance"))
-import graphics as editorial_graphics
+import graphics as editorial_graphics  # used by documentaries; Shorts show footage only
 TZ = ZoneInfo("Europe/Vilnius")
 SLOTS = {"0800", "1200", "2100"}
 TOPICS = {"science", "nature", "engineering", "history"}
@@ -103,7 +104,6 @@ def validate(ep, require_review=True):
         if not 0<=x<=1: raise ValueError("Center position")
         total+=dur
     if not 20<=total<=58: raise ValueError("Duration must be 20–58s")
-    editorial_graphics.validate_graphics(ep.get("graphics",[]),total,desc)
     cues=ep["captions"]
     end=0
     for c in cues:
@@ -138,6 +138,21 @@ def ass_text(t):
 def event(a,b,sty,x,y,t):
     return f"Dialogue: 0,{stamp(a)},{stamp(b)},{sty},,0,0,0,,{{\\pos({x},{y})}}{ass_text(t)}\n"
 
+def display_captions(cues):
+    """Show captions in the channel's style: large text, at most two short lines at a time."""
+    for c in cues:
+        lines=c["text"].split("\n") if "\n" in c["text"] else textwrap.wrap(c["text"],21,break_on_hyphens=False)
+        if len(lines)==3:
+            # Rebalance instead of leaving one word alone on screen.
+            words=c["text"].split();half=min(range(1,len(words)),key=lambda i:abs(len(" ".join(words[:i]))-len(" ".join(words[i:]))))
+            groups=[textwrap.wrap(" ".join(w),21,break_on_hyphens=False) for w in (words[:half],words[half:])]
+        else: groups=[lines[i:i+2] for i in range(0,len(lines),2)]
+        sizes=[sum(map(len,g)) for g in groups];at=c["start"]
+        for g,n in zip(groups,sizes):
+            end=at+(c["end"]-c["start"])*n/sum(sizes)
+            yield at,end,"\n".join(g)
+            at=end
+
 def render(ep, out, *, approved=True, media_dir=None):
     _,total,voice=validate(ep,approved)
     out=Path(out).resolve()
@@ -155,11 +170,8 @@ def render(ep, out, *, approved=True, media_dir=None):
                 else: fetch(s,dest)
                 if not any(x["codec_type"]=="video" for x in probe(dest)["streams"]): raise ValueError("No video")
             files=[];bad=[]
-            enhanced=bool(ep.get("graphics"))
-            captions=editorial_graphics.add_style(ASS_HEADER.replace("Style: Sub,Liberation Sans,56","Style: Sub,Liberation Sans,48")) if enhanced else ASS_HEADER
-            for c in ep["captions"]:
-                captions+=event(c["start"],c["end"],"Sub",360 if enhanced else 338,920,editorial_graphics.wrap_caption(c["text"]) if enhanced else c["text"])
-            if enhanced: captions+=editorial_graphics.render_events(ep["graphics"],720,1280,ep.get("editorial",{}).get("visual_style","field_notes"))
+            captions=ASS_HEADER
+            for a,b,text in display_captions(ep["captions"]): captions+=event(a,b,"Sub",338,920,text)
             time=0
             for i,s in enumerate(ep["shots"]):
                 n=round((time+s["duration"])*30)-round(time*30)
@@ -180,7 +192,7 @@ def render(ep, out, *, approved=True, media_dir=None):
                     continue
                 files.append(f"file '{output}'")
                 credit=ep["sources"][s["source"]]["credit"]
-                captions+=event(time,time+s["duration"],"Credit",360 if enhanced else 340,1080,editorial_graphics.wrap_credit(credit) if enhanced else credit)
+                captions+=event(time,time+s["duration"],"Credit",340,1080,"\n".join(textwrap.wrap(credit,48)))
                 time+=s["duration"]
             if bad: raise ValueError("Source has no picture for: "+"; ".join(bad))
             Path("shots.txt").write_text("\n".join(files))

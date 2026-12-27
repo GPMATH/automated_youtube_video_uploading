@@ -1,0 +1,69 @@
+"""Offline tests: slots, automatic fixes, and that nothing doubtful is released."""
+import json, os, subprocess, sys, tempfile, unittest
+from datetime import datetime
+from pathlib import Path
+from unittest.mock import patch
+import autopilot as ap, pipeline, quality
+import test_audit
+
+OK = {"lines": [], "wrong": [], "facts_ok": True, "title_ok": True, "rights_ok": True, "looks_ok": True, "rights_reason": "", "looks_reason": "", "problems": []}
+at = lambda s: datetime.strptime(s, "%Y-%m-%d %H:%M").replace(tzinfo=pipeline.TZ)
+
+class TestAutopilot(unittest.TestCase):
+    def setUp(self):
+        t = tempfile.TemporaryDirectory(); self.addCleanup(t.cleanup); self.tmp = Path(t.name)
+    def test_next_free_slot(self):
+        with patch.object(ap, "QUEUE", self.tmp):
+            self.assertEqual(ap.free_slot(None, at("2027-01-05 07:45")), "2027-01-05-1200")  # too late for 08:00
+            (self.tmp / "2027-01-05-1200.json").write_text("{}")
+            self.assertEqual(ap.free_slot("2027-01-05-1200", at("2027-01-05 09:00")), "2027-01-05-2100")
+            self.assertEqual(ap.free_slot("2027-01-06-0800", at("2027-01-05 09:00")), "2027-01-06-0800")
+            self.assertEqual(ap.free_slot("2027-01-01-0800", at("2027-01-05 09:00")), "2027-01-05-2100")
+    def answer(self, verdicts, **kw):
+        return {"lines": [{"line": i, "verdict": v, "why": "w", "fix": "Better line." if v == "wrong" else ""} for i, v in enumerate(verdicts)], "title_ok": True, "rights_ok": True, "rights_reason": "", "looks_ok": True, "looks_reason": "", **kw}
+    def judge(self, reply, page="text"):
+        d = {**test_audit.fixture(), "captions": [{"text": "One."}, {"text": "Two."}]}
+        with patch.object(ap, "ask", lambda *a, **k: reply), patch.object(ap, "page_text", lambda u: page): return ap.review(d)
+    def test_review_is_strict(self):
+        self.assertEqual(self.judge(self.answer(["supported", "common"]))["problems"], [])
+        for bad in (self.answer(["supported", "wrong"]), self.answer(["supported"]), self.answer(["common"] * 2, rights_ok=False), self.answer(["common"] * 2, looks_ok=False), self.answer(["common"] * 2, title_ok=False)):
+            self.assertTrue(self.judge(bad)["problems"])
+        with self.assertRaises(ap.Hold): self.judge(self.answer(["common"] * 2), page=None)
+    def test_story_is_fixed_once(self):
+        f = self.tmp / "s.json"; f.write_text(json.dumps({"lines": ["Bad.", "Good."], "clips": [1, 2]})); seen = []
+        bad = {**OK, "facts_ok": False, "wrong": [{"line": 0, "fix": "Fixed.", "why": "w", "text": "Bad."}], "problems": ["x"]}
+        def go(*replies):
+            it = iter(replies); seen.clear(); work = self.tmp / "w"; (work / "qc").mkdir(parents=True, exist_ok=True)
+            with patch.object(ap, "build", lambda s, w, fb: seen.append(s["lines"]) or {"title": "T"}), patch.object(ap, "measure", lambda d, w: d), patch.object(ap, "review", lambda d, i: next(it)): ap.make(f, work)
+        go(bad, OK); self.assertEqual(seen, [["Bad.", "Good."], ["Fixed.", "Good."]])
+        for replies in ((bad, bad), ({**OK, "rights_ok": False, "problems": ["r"]},)):
+            with self.assertRaises(ap.Hold): go(*replies)
+    def test_clips_never_overlap_or_run_past_the_picture(self):
+        with patch.object(ap, "contact", lambda s, i, w: (None, 40, [10.0, 24.0])), patch.object(ap, "ask", lambda *a, **k: {"clips": [{"line": i, "source": 9, "second": 500} for i in range(5)]}):
+            shots = ap.choose_clips(list("abcde"), [4.0] * 5, [{}], None)
+        spans = sorted((s["start"], s["start"] + 4) for s in shots); self.assertLessEqual(spans[-1][1], 40)
+        self.assertTrue(all(a[1] <= b[0] for a, b in zip(spans, spans[1:])))
+    def test_clip_stays_inside_one_shot(self):
+        self.assertEqual(ap.fit(12, 4, 60, [10, 20]), 10.1); self.assertEqual(ap.fit(15, 4, 60, [10, 20]), 13); self.assertEqual(ap.fit(19, 4, 60, [10, 20]), 15.9); self.assertLessEqual(ap.fit(59, 4, 60, []), 56)
+    def test_release_reserves_slot_even_when_someone_else_pushes(self):
+        git = lambda d, *a: subprocess.run(["git", "-C", str(d), *a], check=True, capture_output=True)
+        bare, repo, other = self.tmp / "bare", self.tmp / "repo", self.tmp / "other"
+        subprocess.run(["git", "init", "-q", "--bare", "-b", "main", str(bare)], check=True); subprocess.run(["git", "init", "-q", "-b", "main", str(repo)], check=True)
+        d = test_audit.fixture("2020-01-01-0800"); src = "episodes/daily/qc-requests/a.json"; test_audit.write(repo / src, d); (repo / "episodes/daily/queue").mkdir()
+        for x in (["config", "user.email", "a@b"], ["config", "user.name", "t"], ["remote", "add", "origin", str(bare)], ["add", "."], ["commit", "-qm", "0"], ["push", "-q", "origin", "main"]): git(repo, *x)
+        subprocess.run(["git", "clone", "-q", str(bare), str(other)], check=True); git(other, "config", "user.email", "a@b"); git(other, "config", "user.name", "t")
+        work = self.tmp / "work"; test_audit.write(work / "qc/draft.json", d); test_audit.write(work / "qc/review.json", {**OK, "model": "m"}); calls = []; real = ap.run
+        def fake(*cmd, **kw):
+            if "verify_short.py" in str(cmd[1]) and not calls:  # a rival takes the slot just before our push
+                taken = Path(cmd[2]).name; calls.append(taken); test_audit.write(other / "episodes/daily/queue" / taken, {"id": taken[:-5]}); git(other, "add", "."); git(other, "commit", "-qm", "r"); git(other, "push", "-q", "origin", "main")
+            elif str(cmd[0]) == sys.executable: calls.append(Path(str(cmd[2])).name)
+            else: return real(*cmd, **kw)
+        with patch.object(ap, "ROOT", repo), patch.object(ap, "QUEUE", repo / "episodes/daily/queue"), patch.object(ap, "run", fake), patch.object(ap.time, "sleep", lambda s: None), patch.dict(os.environ, {"GITHUB_RUN_ID": "5"}), \
+             patch.object(ap.audit, "audit", lambda p, r, a: {"status": "APPROVED_GATE", "findings": []}): ap.release(repo / src, work)
+        self.assertNotEqual(calls[0], calls[-1]); t = json.loads((repo / "episodes/daily/queue" / calls[-1]).read_text()); self.assertEqual(t["draft"], src); self.assertEqual(t["preview_run_id"], 5)
+    def test_caption_style(self):
+        cues = [{"start": 0, "end": 4, "text": "In twenty seventeen, researchers explored a sunken merchant vessel."}, {"start": 4, "end": 5, "text": "Kept\nas is"}]
+        out = list(pipeline.display_captions(cues)); self.assertTrue(all(t.count("\n") <= 1 for _, _, t in out)); self.assertEqual(out[-1][2], "Kept\nas is"); self.assertAlmostEqual(out[-2][1], 4)
+        self.assertEqual(" ".join(t.replace("\n", " ") for _, _, t in out[:-1]), cues[0]["text"])
+
+if __name__ == "__main__": unittest.main()

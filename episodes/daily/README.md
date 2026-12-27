@@ -1,4 +1,4 @@
-> **Shorts from 2026-12-27: use [fast review](FAST_REVIEW.md) instead of the review, sidecar, repair, buffer and operations-check rules on this page.** Documentaries are unchanged.
+> **Shorts: ignore this page and follow [CHATGPT.md](../../CHATGPT.md).** Documentaries are unchanged.
 
 > **New releases from 2026-12-27:** Follow [editorial compliance](../compliance/README.md) in addition to this page. Required: source-linked original graphics, meaningful shot/narrative variation, independent compliance approval sidecar, exact approved preview Actions run and SHA. Use compact-editorial-review and batch preproduction artifacts; do not rely on the older re-render-only workflow description below. The release workflow uploads only approved preview bytes.\n\n# Daily production and scheduled release
 
