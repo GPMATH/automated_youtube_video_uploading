@@ -1,0 +1,58 @@
+{
+  "voice": "am_michael",
+  "sources": [
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2026/10/ex2606-dive11-isopod_HD.mp4",
+      "page": "https://oceanexplorer.noaa.gov/dive-11-ex2606/",
+      "credit": "NOAA Ocean Exploration, 2026 American Samoa ROV + Mapping Exploration",
+      "rights_evidence": "Verified 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states website material is public domain and freely distributable unless otherwise noted, with exact source credit/page. Asset page credits NOAA expedition, has no copyright exception. Educational editorial excerpts only; discard all source audio, retain embedded marks and verify individual frames for third-party material before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/01/dive9_long-1920x1080-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/edu-themes-archaeology-media-video-multimedia-amakasu/",
+      "credit": "NOAA Ocean Exploration, Deepwater Wonders of Wake",
+      "rights_evidence": "Verified 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states website material is public domain and freely distributable unless otherwise noted, with exact source credit/page. Asset page credits NOAA expedition, has no copyright exception. Educational editorial excerpts only; discard all source audio, retain embedded marks and verify individual frames for third-party material before release."
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_title": "When a strange isopod might be new",
+      "voice": "am_michael",
+      "speed": 1.04,
+      "lines": [
+        "An unfamiliar animal is not automatically a new species.",
+        "Near American Samoa, a robot explored beyond five thousand meters.",
+        "Among the animals recorded was this unusual isopod.",
+        "The team considered it a possible undescribed species.",
+        "That word possible is important.",
+        "Video captures appearance and behavior.",
+        "But a species description needs distinguishing evidence.",
+        "Scientists compare features with known species",
+        "and sometimes compare genetic data.",
+        "A name is the end of an investigation,",
+        "not simply a reaction to a surprising image.",
+        "For now, the identity remains a scientific question."
+      ]
+    },
+    {
+      "chapter_title": "The ship identified by its letters",
+      "voice": "af_bella",
+      "speed": 0.99,
+      "lines": [
+        "A shipwreck can resemble the wrong vessel.",
+        "During exploration near Wake Island, researchers examined a sunken tanker.",
+        "Its identity was initially thought to be different.",
+        "The key clue was not the overall shape.",
+        "It was the lettering on the stern.",
+        "Reading and translating that inscription led researchers",
+        "to identify the vessel as Amakasu Maru Number One.",
+        "It was a Japanese tanker lost in nineteen forty two.",
+        "The name provided a concrete link to historical records.",
+        "A silhouette can narrow down a class of ships.",
+        "An inscription can point to an individual one.",
+        "That is why detailed images of small features",
+        "can sometimes be more valuable than a wide view."
+      ]
+    }
+  ]
+}
