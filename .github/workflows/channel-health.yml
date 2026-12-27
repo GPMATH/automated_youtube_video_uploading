@@ -1,8 +1,8 @@
 name: Read-only channel health
 on:
   schedule:
-    # UTC, before 06/10/17/19/23 Europe/Vilnius checks in both seasons.
-    - cron: '35 2,6,13,15,19 * * *'
+    # UTC. Two free checks a day; a failure means a slot in the next 16 hours is empty.
+    - cron: '35 3,14 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -24,6 +24,7 @@ jobs:
           YOUTUBE_OAUTH: ${{ secrets.YOUTUBE_OAUTH }}
         run: python3 episodes/compliance/channel_status.py
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: channel-health
           path: ${{ runner.temp }}/channel-status.json
