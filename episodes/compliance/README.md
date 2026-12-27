@@ -1,3 +1,5 @@
+> **Shorts from 2026-12-27: use [fast review](../daily/FAST_REVIEW.md) instead of the review, sidecar, repair, buffer and operations-check rules on this page.** Documentaries are unchanged.
+
 # Independent editorial compliance (One Bolt Later)
 
 Internal quality controls, **not legal advice, legal clearance, or a monetization guarantee**. Official policy: https://support.google.com/youtube/answer/1311392 (original/authentic, varied substance, meaningful commentary or editing). YouTube does not mandate our shot lengths, graphics count, narrator rotation or upload frequency. Review the substance, not superficial novelty.

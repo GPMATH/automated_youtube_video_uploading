@@ -73,6 +73,16 @@ def main():
         sheets(list(range(len(points))),"timeline")
         graphics=[idx for idx,(_,kinds) in enumerate(points) if any(k.startswith("graphic") for k in kinds)]
         if graphics:sheets(graphics,"editorial-graphics")
+        if not landscape:
+            # One image for the one-pass review: middle of every shot and graphic.
+            quick=[idx for idx,(_,kinds) in enumerate(points) if any(k.endswith(" mid") or k.startswith("graphic") for k in kinds)]
+            cols=6;rows=math.ceil(len(quick)/cols);tw=200;th=356
+            sheet=Image.new("RGB",(cols*tw,rows*(th+20)),(22,29,39));draw=ImageDraw.Draw(sheet);small=ImageFont.truetype("DejaVuSans.ttf",12)
+            for k,idx in enumerate(quick):
+                x=(k%cols)*tw;y=(k//cols)*(th+20)
+                with Image.open(images[idx]) as im:sheet.paste(im.resize((tw,th)),(x,y))
+                draw.text((x+4,y+th+3),f"{points[idx][0]/30:.1f}s",font=small,fill="white")
+            sheet.save(p.out/"quick-check.jpg",quality=88)
     reports=[]
     for f in sorted(p.qc_dir.glob("*qc.json")):
         q=json.loads(f.read_text())

@@ -15,7 +15,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'episodes/daily'))
-from quality import manifest_digest  # canonical review-independent digest
+from quality import manifest_digest, load_episode, validate_fast  # canonical review-independent digest
 
 POLICY_START = date(2026, 12, 27)
 ID = re.compile(r'\d{4}-\d{2}-\d{2}(?:-\d{4})?\Z')
@@ -25,6 +25,8 @@ CHECKS = ('original_research_and_commentary', 'rights_and_traceability',
           'meaningful_visual_transformation', 'channel_variation_and_inventory', 'narration_and_delivery')
 KINDS = {'context', 'comparison', 'mechanism', 'callout'}
 MAX_HISTORY = 30
+# Editing-style targets. Advice for Shorts, still required for documentaries.
+STYLE = {'shot_duration', 'faux_cut', 'editorial_metadata', 'internal_source_overlap'}
 
 
 def read_json(path):
@@ -263,7 +265,7 @@ def inventory(root, current_id, findings):
         if p.stem==current_id:
             continue
         try:
-            m=read_json(p)
+            m=load_episode(p,root)
             review=m.get('review')
             if not isinstance(review,dict) or review.get('verdict')!='APPROVED':
                 continue
@@ -375,9 +377,10 @@ def approve(m, root, findings):
     return resolved
 
 
-def audit(path, root=ROOT, require_approval=False):
-    m=read_json(path);episode_id,d=iso_id(m);applies=d>=POLICY_START
+def audit(path, root=ROOT, require_approval=False, strict=None):
+    m=load_episode(path,root);episode_id,d=iso_id(m);applies=d>=POLICY_START
     fmt='documentary' if 'chapters' in m else 'short'; cap=8 if fmt=='documentary' else 5
+    if strict is None: strict=fmt=='documentary'
     findings=[];units=load_units(root,m); desc=str(m.get('description',''))
     cur=extract(m,units);ed=m.get('editorial',{})
     if not isinstance(ed,dict): ed={}
@@ -420,7 +423,7 @@ def audit(path, root=ROOT, require_approval=False):
     unique={ (g['kind'],tuple(norm(x) for x in g['lines']),tuple(g.get('values',[])) if g['kind']=='comparison' else (),norm(g.get('unit',''))) for g in graphics }
     types=sorted({g['kind'] for g in graphics});required=6 if fmt=='documentary' else 2
     if len(unique)<required or len(types)<2:
-        finding(findings,'graphics_minimum','episode',f'Need {required} distinct explanatory graphics across at least two types; have {len(unique)} and {len(types)} types.')
+        finding(findings,'graphics_minimum','episode',f'Need {required} distinct explanatory graphics across at least two types; have {len(unique)} and {len(types)} types.',level='hold' if strict or not unique else 'warn')
     spans=cur['spans'];by=merged_ranges(spans);source_seconds=Counter()
     for h,a,b in spans:source_seconds[h]+=b-a
     total=sum(source_seconds.values());union=sum(b-a for ranges in by.values() for a,b in ranges);internal_reuse=(total-union)/total if total else 0.0
@@ -434,7 +437,14 @@ def audit(path, root=ROOT, require_approval=False):
     metrics={'duration':round(duration,3),'shots':shot_count,'longest_untransformed_run':round(longest,3),'source_assets':len(by),
              'distinct_graphics':len(unique),'graphic_types':types,'graphic_seconds':round(sum(g['end']-g['start'] for g in graphics),3),
              'internal_footage_overlap':round(internal_reuse,3),**stats}
-    resolved=approve(m,root,findings) if require_approval and applies else []
+    if not strict:
+        for f in findings:
+            if f['code'] in STYLE:f['level']='warn'
+    fast=isinstance(m.get('review'),dict) and m['review'].get('mode')=='fast'
+    if fast and require_approval:
+        try:validate_fast(m['review'],m)
+        except ValueError as err:finding(findings,'approval_fast',episode_id,str(err))
+    resolved=approve(m,root,findings) if require_approval and applies and not fast else []
     holds=[f for f in findings if f['level']=='hold' and f['finding_id'] not in resolved]
     status='legacy_advisory' if not applies else ('HOLD' if holds else ('APPROVED_GATE' if require_approval else 'PREFLIGHT_OK'))
     return {'episode_id':episode_id,'format':fmt,'policy_start':str(POLICY_START),'policy_applies':applies,'status':status,

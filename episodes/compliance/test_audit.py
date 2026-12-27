@@ -48,8 +48,8 @@ class TestAudit(unittest.TestCase):
         self.tmp=tempfile.TemporaryDirectory();self.root=Path(self.tmp.name)
         self.m=fixture();self.path=self.root/'draft.json'
     def tearDown(self): self.tmp.cleanup()
-    def run_audit(self, require=False):
-        write(self.path,self.m);return a.audit(self.path,self.root,require)
+    def run_audit(self, require=False, strict=None):
+        write(self.path,self.m);return a.audit(self.path,self.root,require,strict)
     def sidecar(self, ap=None):
         quality(self.m);write(self.root/f'episodes/compliance/approvals/{self.m["id"]}.json',ap if ap is not None else approval(self.m))
     def test_preflight_valid(self):
@@ -81,12 +81,16 @@ class TestAudit(unittest.TestCase):
     def test_comparison_invalid(self):
         self.m['graphics'][0].update(kind='comparison',lines=['One','Two'],values=[1,-1],unit='meters')
         self.assertIn('graphics_comparison',[x['code'] for x in self.run_audit()['findings']])
+    def test_short_style_is_advice(self):
+        self.m['shots'][0]['duration']=6.;r=self.run_audit()
+        self.assertEqual(r['status'],'PREFLIGHT_OK');self.assertIn('shot_duration',[x['code'] for x in r['findings']])
+        self.m['graphics']=[];self.assertEqual(self.run_audit()['status'],'HOLD')
     def test_exceptions_scope(self):
-        self.m['shots'][0]['duration']=6.;r=self.run_audit();f=next(x for x in r['findings'] if x['code']=='shot_duration');self.assertTrue(f['exceptionable']);self.assertEqual(r['status'],'HOLD')
+        self.m['shots'][0]['duration']=6.;r=self.run_audit(strict=True);f=next(x for x in r['findings'] if x['code']=='shot_duration');self.assertTrue(f['exceptionable']);self.assertEqual(r['status'],'HOLD')
         ap=approval(self.m);ap['exceptions']=[{'finding_id':f['finding_id'],'reason':'A measured explanatory graphic changes at the experiment result, making the useful shot observable.'}]
-        self.sidecar(ap);r=self.run_audit(True);self.assertEqual(r['status'],'APPROVED_GATE');self.assertEqual(r['resolved_by_exception'],[f['finding_id']])
+        self.sidecar(ap);r=self.run_audit(True,strict=True);self.assertEqual(r['status'],'APPROVED_GATE');self.assertEqual(r['resolved_by_exception'],[f['finding_id']])
         self.m['graphics']=[];ap=approval(self.m);ap['exceptions']=[{'finding_id':'graphics_minimum:episode','reason':'This reason cannot waive the required distinct explanatory graphics.'}];self.sidecar(ap)
-        self.assertEqual(self.run_audit(True)['status'],'HOLD')
+        self.assertEqual(self.run_audit(True,strict=True)['status'],'HOLD')
     def test_documentary_chapters_and_hash(self):
         self.m=fixture('2026-12-28');self.m['description']+= ' Lab C'
         self.m['chapters']=[]
