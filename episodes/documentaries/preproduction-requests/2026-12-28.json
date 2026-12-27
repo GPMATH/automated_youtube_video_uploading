@@ -1,0 +1,152 @@
+{
+  "voice": "am_michael",
+  "sources": [
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2018/05/seepscapes-1280x720-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-seeps-seepscapes/",
+      "credit": "NOAA Ocean Exploration, Gulf of Mexico 2018",
+      "rights_evidence": "Checked 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states site material is public domain and freely distributable unless otherwise noted; media kit https://oceanexplorer.noaa.gov/about/media-kit/ requires exact caption credit. This media page credits NOAA Ocean Exploration and the named expedition with no copyright notice. Use video only, mute all original audio, preserve visible credits and marks; inspect footage for third-party elements before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/02/chemosynthesis-1280x720-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1711-chemosynthesis/",
+      "credit": "NOAA Ocean Exploration, Gulf of Mexico 2017",
+      "rights_evidence": "Checked 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states site material is public domain and freely distributable unless otherwise noted; media kit https://oceanexplorer.noaa.gov/about/media-kit/ requires exact caption credit. This media page credits NOAA Ocean Exploration and the named expedition with no copyright notice. Use video only, mute all original audio, preserve visible credits and marks; inspect footage for third-party elements before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/07/wonder-1920x1080-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-seeps-wonder/",
+      "credit": "NOAA Ocean Exploration, Windows to the Deep 2019",
+      "rights_evidence": "Checked 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states site material is public domain and freely distributable unless otherwise noted; media kit https://oceanexplorer.noaa.gov/about/media-kit/ requires exact caption credit. This media page credits NOAA Ocean Exploration and the named expedition with no copyright notice. Use video only, mute all original audio, preserve visible credits and marks; inspect footage for third-party elements before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/09/dive04-follow-bubbles-1920x1080-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2304-bubbles/",
+      "credit": "NOAA Ocean Exploration, Seascape Alaska",
+      "rights_evidence": "Checked 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states site material is public domain and freely distributable unless otherwise noted; media kit https://oceanexplorer.noaa.gov/about/media-kit/ requires exact caption credit. This media page credits NOAA Ocean Exploration and the named expedition with no copyright notice. Use video only, mute all original audio, preserve visible credits and marks; inspect footage for third-party elements before release."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2018/06/dive3.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/edu-themes-cold-seeps-media-video-multimedia-northeast/",
+      "credit": "NOAA Ocean Exploration, Northeast U.S. Canyons Expedition 2013",
+      "rights_evidence": "Checked 2026-12-27: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ states site material is public domain and freely distributable unless otherwise noted; media kit https://oceanexplorer.noaa.gov/about/media-kit/ requires exact caption credit. This media page credits NOAA Ocean Exploration and the named expedition with no copyright notice. Use video only, mute all original audio, preserve visible credits and marks; inspect footage for third-party elements before release."
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_title": "A shoreline in the dark",
+      "lines": [
+        "A shoreline should mark the place where water meets air.",
+        "But on the floor of the Gulf of Mexico, explorers found water with its own shore.",
+        "In twenty eighteen, the robot Deep Discoverer crossed a low rise in Hidalgo Basin.",
+        "The camera looked down into a small depression.",
+        "At its bottom was a dark blue pool, bordered by white mussel shells.",
+        "The team recognized an underwater pool of concentrated salt water.",
+        "But the most revealing clue was not inside the pool.",
+        "It lay uphill, in a series of dark streaks across the sediment.",
+        "Those marks would help explain why this unusual habitat existed at all."
+      ],
+      "voice": "am_michael",
+      "speed": 0.98
+    },
+    {
+      "chapter_title": "A river with no air above it",
+      "lines": [
+        "The clue begins deep underneath the Gulf.",
+        "More than one hundred and eighty million years ago, large deposits of salt accumulated there.",
+        "Buried beneath rock, the salt can slowly deform and rise.",
+        "As it approaches the seabed, it may fracture the layers around it.",
+        "Seawater reaching the buried salt dissolves some of it.",
+        "The resulting concentrated brine is denser than the surrounding seawater.",
+        "Gravity then carries it down the seabed.",
+        "It can run along slopes and collect in depressions.",
+        "There is no solid barrier at the surface of such a pool.",
+        "The two liquids can mix, but the heavier fluid tends to remain below."
+      ],
+      "voice": "am_michael",
+      "speed": 0.98
+    },
+    {
+      "chapter_title": "The chemical shoreline",
+      "lines": [
+        "At a different Gulf of Mexico pool, scientists published an extraordinary measurement in nineteen ninety.",
+        "The pool was six hundred and fifty meters below sea level.",
+        "Its practical salinity was about one hundred and twenty one.",
+        "Ordinary ocean water is about thirty five.",
+        "The brine also contained almost no dissolved oxygen and abundant methane.",
+        "The scientists documented a mussel bed around the pool, covering five hundred and forty square meters.",
+        "Why would animals gather at the edge of such a hostile liquid?",
+        "Instead of living throughout the pool, the mussels occupy an interface between different water conditions.",
+        "That boundary offers something unusual: chemical fuel."
+      ],
+      "voice": "am_michael",
+      "speed": 0.98
+    },
+    {
+      "chapter_title": "A partnership instead of sunlight",
+      "lines": [
+        "Most ocean food chains ultimately rely on sunlight reaching the surface.",
+        "At a cold seep, much of the local food production can begin another way.",
+        "Certain microbes obtain energy from chemical reactions.",
+        "Some deep sea mussels house bacteria that use methane inside their tissues.",
+        "The animal provides a home for its microscopic partners.",
+        "The partners provide nutrition.",
+        "Other cold seep animals, such as tube worms, rely on bacteria that use hydrogen sulfide.",
+        "The chemicals come from beneath the seabed rather than from sunlight.",
+        "This is not an ecosystem entirely independent of everything above it.",
+        "Oxygen and other resources still matter."
+      ],
+      "voice": "am_michael",
+      "speed": 0.98
+    },
+    {
+      "chapter_title": "Where geology builds habitat",
+      "lines": [
+        "The activity of microbes can help produce calcium carbonate at seep sites.",
+        "That mineral accumulates into rock, creating firm surfaces above the soft sediment.",
+        "Mussels and tube worms also create structure.",
+        "Crabs, shrimp and other animals can find shelter or food around them.",
+        "In this way, the seep is more than a source of chemicals.",
+        "Its inhabitants can change the physical shape of their habitat.",
+        "Compare a second set of observations from Alaska in twenty twenty three.",
+        "Mapping data first suggested a gas seep.",
+        "A later robot dive confirmed bubbling gas, carbonate deposits and dense tube worm colonies.",
+        "Together, the signs connect geology with biology."
+      ],
+      "voice": "am_michael",
+      "speed": 0.98
+    },
+    {
+      "chapter_title": "The clue that changed the investigation",
+      "lines": [
+        "Return to the small pool in Hidalgo Basin.",
+        "The dark streaks above it traced what the researchers interpreted as a former flow of brine.",
+        "White shells around the pool were remains of dead mussels.",
+        "The investigators suggested that a chemical based community had once been active here.",
+        "Yet they did not claim to know the precise moment it changed.",
+        "A single dive is a snapshot, not an entire history.",
+        "A separate dive in the Atlantic in twenty nineteen encountered living and dead mussels and microbial mats, without active bubble streams.",
+        "Visible bubbles alone are not a complete measure of seep activity."
+      ],
+      "voice": "am_michael",
+      "speed": 0.98
+    },
+    {
+      "chapter_title": "After the fuel changes",
+      "lines": [
+        "Research on Gulf of Mexico seeps describes how these communities can change with time.",
+        "As methane delivery declines, methane dependent mussels may disappear.",
+        "Tube worms may persist where sulfide remains available.",
+        "When chemical seepage ceases, the rock it helped form can still provide habitat.",
+        "Corals and sponges may settle there and feed from the water above.",
+        "There is no universal clock for this succession.",
+        "Different sites follow different histories.",
+        "But the clues reveal a principle: an ecosystem may inherit the landscape built by earlier inhabitants.",
+        "At the bottom of the Gulf, a shoreline is not simply a border between two liquids.",
+        "It can record the changing relationship between rock, chemistry and life."
+      ],
+      "voice": "am_michael",
+      "speed": 0.98
+    }
+  ]
+}
