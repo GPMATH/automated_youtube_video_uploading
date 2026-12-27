@@ -1,0 +1,164 @@
+{
+  "id": "2026-12-28",
+  "producer": "One Bolt Later Documentary Producer",
+  "title": "The Underwater Waterfall That Left a Chemical Shoreline",
+  "description": "The trail of a vanished undersea waterfall leads to a larger question: how can a fluid boundary leave a geological and ecological record? Follow the evidence from Hidalgo Basin to a separate measured brine pool, then compare active seep ecosystems. Footage from different dives is illustrative unless identified; brine pool measurements from the 1990 paper are not measurements of the 2018 pool. AI-generated narration (Kokoro, am_michael). No source audio or music.\n\nFootage credits:\nNOAA Ocean Exploration, Gulf of Mexico 2018 — https://oceanexplorer.noaa.gov/multimedia/video-playlist-seeps-seepscapes/\nNOAA Ocean Exploration, Gulf of Mexico 2017 — https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1711-chemosynthesis/\nNOAA Ocean Exploration, Windows to the Deep 2019 — https://oceanexplorer.noaa.gov/multimedia/video-playlist-seeps-wonder/\nNOAA Ocean Exploration, Seascape Alaska — https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2304-bubbles/\nNOAA Ocean Exploration, Northeast U.S. Canyons Expedition 2013 — https://oceanexplorer.noaa.gov/multimedia/edu-themes-cold-seeps-media-video-multimedia-northeast/\n\nResearch:\nhttps://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1803/logs/apr27/welcome.html\nhttps://oceanexplorer.noaa.gov/multimedia/daily-image-media-20201002/\nhttps://oceanexplorer.noaa.gov/multimedia/daily-image-media-20211002/\nhttps://www.noaa.gov/jetstream/ocean/sea-water\nhttps://pubmed.ncbi.nlm.nih.gov/17733371/\nhttps://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/cold-seep-communities-fact-sheet.pdf\nhttps://pubmed.ncbi.nlm.nih.gov/21141033/\nhttps://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2304-bubbles/\nhttps://oceanexplorer.noaa.gov/multimedia/video-playlist-seeps-wonder/",
+  "original_contribution": "A source-led forensic comparison of a vanished dense-fluid route, independent salinity and mussel-bed measurements, and seep community succession; interprets the shore as a record of changing geological conditions rather than a curiosity. New expedition footage, numerical comparison and original mechanisms distinguish multiple observed sites from general ecological explanation.",
+  "narrative_arc": "A visual anomaly at Hidalgo Basin leads to a density mechanism; an independent measurement explains why life clusters at the interface, then the original shells and stains overturn the impression of an active waterfall; different seep observations reveal the physical legacy of an ecosystem.",
+  "editorial": {
+    "topic": "Undersea brine pools, cold-seep chemistry and ecological succession",
+    "hook_style": "visual paradox followed by physical evidence",
+    "structure": "site observation, physical mechanism, independent measured comparison, ecological mechanism, return to unresolved evidence, legacy",
+    "visual_style": "investigation",
+    "narrator_id": "Kokoro-82M am_michael",
+    "delivery": "Measured field-investigation style: natural pauses, emphasis on contrast and evidence, no sensationalized discovery claim",
+    "thesis": "Chemical shorelines are a record of physical transport and biological habitat construction; independent measurements and observations separate evidence from ecological inference.",
+    "claims": [
+      {
+        "claim": "In 2018 Dive 06 in Hidalgo Basin, the team observed a dark blue brine pool and shells, and interpreted uphill sediment streaks as an old brine waterfall.",
+        "source_refs": [
+          "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1803/logs/apr27/welcome.html",
+          "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20201002/",
+          "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20211002/"
+        ]
+      },
+      {
+        "claim": "Jurassic salt deposits more than 180 million years old can deform upward; seawater dissolves salt, making dense brine that flows down slopes and collects in depressions.",
+        "source_refs": [
+          "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1803/logs/apr27/welcome.html",
+          "https://www.noaa.gov/jetstream/ocean/sea-water"
+        ]
+      },
+      {
+        "claim": "A 1990 paper reported a separate Gulf pool at 650 m with salinity 121.35, near-anoxic methane-rich brine, and 540 m² mussel bed.",
+        "source_refs": [
+          "https://pubmed.ncbi.nlm.nih.gov/17733371/"
+        ]
+      },
+      {
+        "claim": "Normal seawater salinity is around 35; concentrated brine is denser.",
+        "source_refs": [
+          "https://www.noaa.gov/jetstream/ocean/sea-water",
+          "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1803/logs/apr27/welcome.html"
+        ]
+      },
+      {
+        "claim": "Methane-using symbionts nourish seep mussels; seep tubeworms host sulfide-using symbionts. Chemical primary production differs from sunlight-driven production.",
+        "source_refs": [
+          "https://pubmed.ncbi.nlm.nih.gov/17733371/",
+          "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/cold-seep-communities-fact-sheet.pdf"
+        ]
+      },
+      {
+        "claim": "Microbial activity at seeps can lead to carbonate deposition, which creates hard habitat; mussels and tubeworms create habitat occupied by other animals.",
+        "source_refs": [
+          "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/cold-seep-communities-fact-sheet.pdf",
+          "https://pubmed.ncbi.nlm.nih.gov/21141033/"
+        ]
+      },
+      {
+        "claim": "In 2023 mapping identified an Alaska seep, later confirmed by dive observations of gas bubbles, carbonates and tubeworms.",
+        "source_refs": [
+          "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2304-bubbles/"
+        ]
+      },
+      {
+        "claim": "The 2018 shells suggested a formerly active community, not a dated timeline; the 2019 Atlantic dive saw living and dead mussels, mats and fluid seepage but no active bubble streams.",
+        "source_refs": [
+          "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1803/logs/apr27/welcome.html",
+          "https://oceanexplorer.noaa.gov/multimedia/video-playlist-seeps-wonder/"
+        ]
+      },
+      {
+        "claim": "As seepage declines, mussels may disappear and tubeworms may persist if sulfide remains, then corals and sponges can colonize carbonate rock after seepage ends; ecological trajectories vary.",
+        "source_refs": [
+          "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/cold-seep-communities-fact-sheet.pdf",
+          "https://pubmed.ncbi.nlm.nih.gov/21141033/"
+        ]
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "path": "episodes/documentaries/chapters/2026-12-28/01.json",
+      "sha256": "19c02abc91ca03c6c14671ec64bfc670a287aa1bd5d7a8a8ede459a271a61fe4"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-28/02.json",
+      "sha256": "a589b3bcd2489a59396598155424412218c494251dcca2a5802b59efffbb6af7"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-28/03.json",
+      "sha256": "14f487ffa27c7f6f33eba508f64c1a4c7f04569631d82563b0479b3180459b1d"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-28/04.json",
+      "sha256": "f19ba12515b17e8dbcd95fe421c9148e06eddfb7e0b5723df059d75316660ee3"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-28/05.json",
+      "sha256": "64b47eeddf28297f5d7824ffd48c4875b972c21b6fd7618bf9269796ac0b178d"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-28/06.json",
+      "sha256": "d633ecc62b81728d4398901bf57b97d739a112ee2734c472ce7914d3b7561b40"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-28/07.json",
+      "sha256": "527a908c73b69eba0d9f3b3656fcb0e65f618f073ec32e6584ea8444700c11b3"
+    }
+  ],
+  "preproduction": {
+    "run_id": 52056878621,
+    "artifact_id": 17954951966,
+    "voice": "am_michael",
+    "engine": "Kokoro-82M",
+    "request": "episodes/documentaries/preproduction-requests/2026-12-28.json",
+    "narration_receipts": [
+      {
+        "chapter": 1,
+        "receipt_sha256": "47807385b1a340ba456c68a4f02c7730b45c43316ef5008ab6a2b8fb407c4d86",
+        "voice_ogg_sha256": "8d0065f0680f35bd998bf2ada6cbad450debb247cd5153522f4e2c441ff99218"
+      },
+      {
+        "chapter": 2,
+        "receipt_sha256": "82fefe9b49b1ddcc970da294f1b9841db58f176ec4563b0a4f64df4b21d275ac",
+        "voice_ogg_sha256": "6086eb8279ad1f48847c27c120511c325ab4292d0ab397e2335b6a3c9e9f176d"
+      },
+      {
+        "chapter": 3,
+        "receipt_sha256": "277f40cb0922ecc93bc31bef79feed881c31ea4b361a1d61fba63b6cd55a2bcb",
+        "voice_ogg_sha256": "de139272af176685752de2e3d9082ed693708cb27cdeab18b328b5c17845c881"
+      },
+      {
+        "chapter": 4,
+        "receipt_sha256": "56045bc9e8037e93d2b453b04a8043379cac64660aa7443e72882a631bd2bcdc",
+        "voice_ogg_sha256": "bc3c173a2ef67d4ea8398367019d67a110caa7a86feec00eda3cb878b03cf3cb"
+      },
+      {
+        "chapter": 5,
+        "receipt_sha256": "4bd274c73c65c4d49b89e30528b3d15b9e6f220b9090b340fb333cc057fb6876",
+        "voice_ogg_sha256": "4ab094a6317f4becb80b2f00bff11a040f1893d62efb6dadff0aea3631c28f7f"
+      },
+      {
+        "chapter": 6,
+        "receipt_sha256": "f2c19caacbfb2fe279008bbc17ae2fec2784820785097b1e7fbea7cc1fe297c5",
+        "voice_ogg_sha256": "1c2f9c196bec18539695b6a515e5083378e1dd8e801cb9c9a7756eb345bc2bcc"
+      },
+      {
+        "chapter": 7,
+        "receipt_sha256": "ab7f1bcc07aced8fe479dbe6e34820076ca243ac73a40275ab07c0f6112929c3",
+        "voice_ogg_sha256": "f9e9528159eb8920148fabac16eb50dd75b47f8ce26b0b2b6b0840a15b1876ae"
+      }
+    ],
+    "repair_voice": {
+      "run_id": 52058398524,
+      "artifact_id": 17954469318,
+      "chapter": 7,
+      "receipt_sha256": "d27f6370a9d28d223bb4414ad1e5c23e8a0194a83816f4f786cd321aef34a962",
+      "voice_ogg_sha256": "f46897e74aab19265022873e40cd8288a52a261e7c76eb89da130ad631b9fef8",
+      "request": "episodes/documentaries/preproduction-requests/2026-12-28-repair1.json"
+    }
+  },
+  "repair_note": "Revision 1: equivalent numeral display only (same spoken factual content); real word-timestamp aligned cues and audio mastering of three chapters to reduce true peaks; source timing fixes. New exact preview and review required. Chapter 7 narration regenerated with clearer carbonate-rock sentence in same am_michael voice."
+}

@@ -1,6 +1,6 @@
 {
   "chapter_title": "A shoreline in the dark",
-  "script": "A shoreline should mark the place where water meets air. But on the floor of the Gulf of Mexico, explorers found water with its own shore. In twenty eighteen, the robot Deep Discoverer crossed a low rise in Hidalgo Basin. The camera looked down into a small depression. At its bottom was a dark blue pool, bordered by white mussel shells. The team recognized an underwater pool of concentrated salt water. But the most revealing clue was not inside the pool. It lay uphill, in a series of dark streaks across the sediment. Those marks would help explain why this unusual habitat existed at all.",
+  "script": "A shoreline should mark the place where water meets air. But on the floor of the Gulf of Mexico, explorers found water with its own shore. In 2018, the robot Deep Discoverer crossed a low rise in Hidalgo Basin. The camera looked down into a small depression. At its bottom was a dark blue pool, bordered by white mussel shells. The team recognized an underwater pool of concentrated salt water. But the most revealing clue was not inside the pool. It lay uphill, in a series of dark streaks across the sediment. Those marks would help explain why this unusual habitat existed at all.",
   "sources": [
     {
       "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2018/05/seepscapes-1280x720-1.mp4",
@@ -19,7 +19,7 @@
     },
     {
       "source": 0,
-      "start": 6,
+      "start": 8,
       "duration": 6.566666666666666,
       "mode": "wide"
     },
@@ -37,7 +37,7 @@
     },
     {
       "source": 0,
-      "start": 116,
+      "start": 112,
       "duration": 6.566666666666666,
       "mode": "wide"
     },
@@ -56,64 +56,49 @@
   ],
   "captions": [
     {
-      "start": 0.0,
-      "end": 3.925,
+      "start": 0,
+      "end": 3.4,
       "text": "A shoreline should mark the place where water\nmeets air."
     },
     {
-      "start": 4.005,
-      "end": 6.967,
-      "text": "But on the floor of the Gulf of"
+      "start": 4.22,
+      "end": 9.38,
+      "text": "But on the floor of the Gulf of Mexico,\nexplorers found water with its own shore."
     },
     {
-      "start": 6.967,
-      "end": 9.93,
-      "text": "Mexico, explorers found water with its own\nshore."
+      "start": 10.3,
+      "end": 15.76,
+      "text": "In 2018, the robot Deep Discoverer crossed a\nlow rise in Hidalgo Basin."
     },
     {
-      "start": 10.01,
-      "end": 13.235,
-      "text": "In twenty eighteen, the robot Deep Discoverer"
-    },
-    {
-      "start": 13.235,
-      "end": 16.46,
-      "text": "crossed a low rise in Hidalgo Basin."
-    },
-    {
-      "start": 16.54,
-      "end": 20.04,
+      "start": 16.74,
+      "end": 19.44,
       "text": "The camera looked down into a small\ndepression."
     },
     {
-      "start": 20.12,
-      "end": 25.395,
+      "start": 20.36,
+      "end": 24.76,
       "text": "At its bottom was a dark blue pool, bordered\nby white mussel shells."
     },
     {
-      "start": 25.475,
-      "end": 31.075,
+      "start": 25.5,
+      "end": 30.5,
       "text": "The team recognized an underwater pool of\nconcentrated salt water."
     },
     {
-      "start": 31.155,
-      "end": 35.23,
+      "start": 31.32,
+      "end": 34.64,
       "text": "But the most revealing clue was not inside the\npool."
     },
     {
-      "start": 35.31,
-      "end": 40.185,
+      "start": 35.5,
+      "end": 39.6,
       "text": "It lay uphill, in a series of dark streaks\nacross the sediment."
     },
     {
-      "start": 40.265,
-      "end": 43.115,
-      "text": "Those marks would help explain why"
-    },
-    {
-      "start": 43.115,
-      "end": 45.965,
-      "text": "this unusual habitat existed at all."
+      "start": 40.62,
+      "end": 45.38,
+      "text": "Those marks would help explain why this\nunusual habitat existed at all."
     }
   ],
   "graphics": [

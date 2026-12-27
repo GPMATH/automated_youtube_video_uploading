@@ -1,6 +1,6 @@
 {
   "chapter_title": "The clue that changed the investigation",
-  "script": "Return to the small pool in Hidalgo Basin. The dark streaks above it traced what the researchers interpreted as a former flow of brine. White shells around the pool were remains of dead mussels. The investigators suggested that a chemical based community had once been active here. Yet they did not claim to know the precise moment it changed. A single dive is a snapshot, not an entire history. A separate dive in the Atlantic in twenty nineteen encountered living and dead mussels and microbial mats, without active bubble streams. Visible bubbles alone are not a complete measure of seep activity.",
+  "script": "Return to the small pool in Hidalgo Basin. The dark streaks above it traced what the researchers interpreted as a former flow of brine. White shells around the pool were remains of dead mussels. The investigators suggested that a chemical based community had once been active here. Yet they did not claim to know the precise moment it changed. A single dive is a snapshot, not an entire history. A separate dive in the Atlantic in 2019 encountered living and dead mussels and microbial mats, without active bubble streams. Visible bubbles alone are not a complete measure of seep activity.",
   "sources": [
     {
       "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2018/05/seepscapes-1280x720-1.mp4",
@@ -32,7 +32,7 @@
     },
     {
       "source": 0,
-      "start": 117,
+      "start": 109,
       "duration": 6.533333333333333,
       "mode": "wide"
     },
@@ -63,58 +63,58 @@
   ],
   "captions": [
     {
-      "start": 0.0,
-      "end": 3.65,
+      "start": 0,
+      "end": 2.96,
       "text": "Return to the small pool in Hidalgo Basin."
     },
     {
-      "start": 3.73,
-      "end": 6.98,
-      "text": "The dark streaks above it traced what the"
+      "start": 3.92,
+      "end": 9.14,
+      "text": "The dark streaks above it traced what the\nresearchers interpreted as a former flow of"
     },
     {
-      "start": 6.98,
-      "end": 10.23,
-      "text": "researchers interpreted as a former flow of\nbrine."
+      "start": 9.14,
+      "end": 9.7,
+      "text": "brine."
     },
     {
-      "start": 10.31,
-      "end": 14.96,
+      "start": 10.88,
+      "end": 13.86,
       "text": "White shells around the pool were remains of\ndead mussels."
     },
     {
-      "start": 15.04,
-      "end": 17.971,
-      "text": "The investigators suggested that a chemical"
+      "start": 15.28,
+      "end": 20.44,
+      "text": "The investigators suggested that a chemical\nbased community had once been active"
     },
     {
-      "start": 17.971,
-      "end": 21.39,
-      "text": "based community had once been active here."
+      "start": 20.44,
+      "end": 21.28,
+      "text": "here."
     },
     {
-      "start": 21.47,
-      "end": 25.62,
+      "start": 21.62,
+      "end": 25.06,
       "text": "Yet they did not claim to know the precise\nmoment it changed."
     },
     {
-      "start": 25.7,
-      "end": 30.25,
+      "start": 25.72,
+      "end": 29.7,
       "text": "A single dive is a snapshot, not an entire\nhistory."
     },
     {
-      "start": 30.33,
-      "end": 35.151,
-      "text": "A separate dive in the Atlantic in twenty\nnineteen encountered"
+      "start": 30.66,
+      "end": 35.7,
+      "text": "A separate dive in the Atlantic in 2019\nencountered living and dead mussels"
     },
     {
-      "start": 35.151,
-      "end": 40.455,
-      "text": "living and dead mussels and microbial mats,\nwithout active bubble streams."
+      "start": 35.98,
+      "end": 39.88,
+      "text": "and microbial mats, without active bubble\nstreams."
     },
     {
-      "start": 40.535,
-      "end": 45.785,
+      "start": 40.96,
+      "end": 45.2,
       "text": "Visible bubbles alone are not a complete\nmeasure of seep activity."
     }
   ],
