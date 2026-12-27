@@ -29,14 +29,15 @@ class TestAutopilot(unittest.TestCase):
         for bad in (self.answer(["supported", "wrong"]), self.answer(["supported"]), self.answer(["common"] * 2, rights_ok=False), self.answer(["common"] * 2, looks_ok=False), self.answer(["common"] * 2, title_ok=False)):
             self.assertTrue(self.judge(bad)["problems"])
         with self.assertRaises(ap.Hold): self.judge(self.answer(["common"] * 2), page=None)
-    def test_story_is_fixed_once(self):
+    def test_story_is_fixed_automatically(self):
         f = self.tmp / "s.json"; f.write_text(json.dumps({"lines": ["Bad.", "Good."], "clips": [1, 2]})); seen = []
         bad = {**OK, "facts_ok": False, "wrong": [{"line": 0, "fix": "Fixed.", "why": "w", "text": "Bad."}], "problems": ["x"]}
         def go(*replies):
             it = iter(replies); seen.clear(); work = self.tmp / "w"; (work / "qc").mkdir(parents=True, exist_ok=True)
             with patch.object(ap, "build", lambda s, w, fb: seen.append(s["lines"]) or {"title": "T"}), patch.object(ap, "measure", lambda d, w: d), patch.object(ap, "review", lambda d, i: next(it)): ap.make(f, work)
         go(bad, OK); self.assertEqual(seen, [["Bad.", "Good."], ["Fixed.", "Good."]])
-        for replies in ((bad, bad), ({**OK, "rights_ok": False, "problems": ["r"]},)):
+        go(bad, bad, OK); self.assertEqual(len(seen), 3)
+        for replies in ((bad, bad, bad), ({**OK, "rights_ok": False, "problems": ["r"]},)):
             with self.assertRaises(ap.Hold): go(*replies)
     def test_clips_never_overlap_or_run_past_the_picture(self):
         with patch.object(ap, "contact", lambda s, i, w: (None, 40, [10.0, 24.0], [2.0])), patch.object(ap, "ask", lambda *a, **k: {"clips": [{"line": i, "source": 9, "second": 500} for i in range(5)]}):
