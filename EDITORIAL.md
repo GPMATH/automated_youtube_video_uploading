@@ -1,3 +1,5 @@
+> **Shorts from 2026-12-27: use [fast review](episodes/daily/FAST_REVIEW.md) instead of the review, sidecar, repair, buffer and operations-check rules on this page.** Documentaries are unchanged.
+
 # One Bolt Later editorial and monetization experiment
 
 Updated 2026-12-27. This is our production policy, not a guarantee of monetization.
