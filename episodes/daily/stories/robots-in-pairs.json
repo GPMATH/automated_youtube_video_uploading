@@ -1,0 +1,110 @@
+{
+ "title": "Why Deep-Sea Robots Work in Pairs #Shorts",
+ "topic": "engineering",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "description": "A ship moves even when the deep ocean looks calm. See how two robots working together keep the camera steady near the seafloor.",
+ "angle": "Why splitting one job between two robots gives a steadier and wider view.",
+ "lines": [
+  "A deep sea robot has a problem.",
+  "Its ship moves with the waves.",
+  "A cable hanging straight from that ship",
+  "can transmit motion down to the vehicle.",
+  "So one research system uses two robots.",
+  "The upper vehicle hangs below the ship.",
+  "A second tether connects it to Deep Discoverer.",
+  "The upper robot helps absorb the ship's movement",
+  "while providing another camera and light.",
+  "The lower robot explores the bottom.",
+  "It reaches depths of six thousand meters.",
+  "Its camera can examine small organisms from a distance.",
+  "The tradeoff is more equipment to coordinate.",
+  "But separating the jobs gives scientists",
+  "both a close view and a wider perspective."
+ ],
+ "sources": [
+  {
+   "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2018/09/d2-1280x720-1.mp4",
+   "page": "https://oceanexplorer.noaa.gov/technology/subs-rovs/",
+   "credit": "NOAA Office of Ocean Exploration and Research, Gulf of Mexico 2017"
+  },
+  {
+   "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/04/ex2301-dive08-jellies-1280x720-1.mp4",
+   "page": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-express-ex2301-gallery-media-ex2301-dive08-jellies/",
+   "credit": "NOAA Ocean Exploration, 2023 Shakedown + EXPRESS West Coast Exploration"
+  },
+  {
+   "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2022/02/loading-rovs-1280x720-1.mp4",
+   "page": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2201-gallery-media-loading-rovs/",
+   "credit": "NOAA Ocean Exploration, 2022 ROV and Mapping Shakedown"
+  }
+ ],
+ "facts": [
+  "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2201-gallery-media-loading-rovs/",
+  "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-express-ex2301-gallery-media-ex2301-dive08-jellies/",
+  "https://oceanexplorer.noaa.gov/technology/subs-deep-discoverer/",
+  "https://oceanexplorer.noaa.gov/technology/subs-rovs/"
+ ],
+ "clips": [
+  {
+   "source": 1,
+   "start": 5
+  },
+  {
+   "source": 0,
+   "start": 10
+  },
+  {
+   "source": 0,
+   "start": 72
+  },
+  {
+   "source": 0,
+   "start": 14.6
+  },
+  {
+   "source": 2,
+   "start": 21
+  },
+  {
+   "source": 0,
+   "start": 291.3
+  },
+  {
+   "source": 1,
+   "start": 9.5
+  },
+  {
+   "source": 0,
+   "start": 6.2
+  },
+  {
+   "source": 1,
+   "start": 13.2
+  },
+  {
+   "source": 0,
+   "start": 41.5
+  },
+  {
+   "source": 0,
+   "start": 53
+  },
+  {
+   "source": 0,
+   "start": 131
+  },
+  {
+   "source": 0,
+   "start": 84
+  },
+  {
+   "source": 1,
+   "start": 0.5
+  },
+  {
+   "source": 0,
+   "start": 185
+  }
+ ]
+}
