@@ -71,11 +71,11 @@ def main():
                     draw.text((x+4,y+ih+4),label[:65],font=font,fill="white")
                 sheet.save(p.out/f"{name}-{start//cell+1:02d}.jpg",quality=86)
         sheets(list(range(len(points))),"timeline")
-        graphics=[idx for idx,(_,kinds) in enumerate(points) if any(k.startswith("graphic") for k in kinds)]
+        graphics=[idx for idx,(_,kinds) in enumerate(points) if landscape and any(k.startswith("graphic") for k in kinds)]
         if graphics:sheets(graphics,"editorial-graphics")
         if not landscape:
-            # One image for the one-pass review: middle of every shot and graphic.
-            quick=[idx for idx,(_,kinds) in enumerate(points) if any(k.endswith(" mid") or k.startswith("graphic") for k in kinds)]
+            # One image for the one-pass review: middle of every shot.
+            quick=[idx for idx,(_,kinds) in enumerate(points) if any(k.endswith(" mid") for k in kinds)]
             cols=6;rows=math.ceil(len(quick)/cols);tw=200;th=356
             sheet=Image.new("RGB",(cols*tw,rows*(th+20)),(22,29,39));draw=ImageDraw.Draw(sheet);small=ImageFont.truetype("DejaVuSans.ttf",12)
             for k,idx in enumerate(quick):

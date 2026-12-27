@@ -1,4 +1,4 @@
-> **Shorts from 2026-12-27: use [fast review](../daily/FAST_REVIEW.md) instead of the review, sidecar, repair, buffer and operations-check rules on this page.** Documentaries are unchanged.
+> **Shorts: ignore this page and follow [CHATGPT.md](../../CHATGPT.md).** Documentaries are unchanged.
 
 # Independent editorial compliance (One Bolt Later)
 

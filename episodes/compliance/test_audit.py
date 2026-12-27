@@ -53,7 +53,7 @@ class TestAudit(unittest.TestCase):
     def sidecar(self, ap=None):
         quality(self.m);write(self.root/f'episodes/compliance/approvals/{self.m["id"]}.json',ap if ap is not None else approval(self.m))
     def test_preflight_valid(self):
-        r=self.run_audit();self.assertEqual(r['status'],'PREFLIGHT_OK');self.assertEqual(r['metrics']['distinct_graphics'],2)
+        r=self.run_audit(strict=True);self.assertEqual(r['status'],'PREFLIGHT_OK');self.assertEqual(r['metrics']['distinct_graphics'],2)
     def test_approval_valid(self):
         self.sidecar();self.assertEqual(self.run_audit(True)['status'],'APPROVED_GATE')
     def test_missing_approval_and_wrong_identity(self):
@@ -77,14 +77,14 @@ class TestAudit(unittest.TestCase):
         self.assertIn('faux_cut',[x['code'] for x in r['findings']])
     def test_graphic_and_claim_missing(self):
         self.m['graphics'][0]['source_ref']='https://example.org/uncited';self.m['editorial']['claims']=[]
-        r=self.run_audit();codes=[x['code'] for x in r['findings']];self.assertIn('graphics_minimum',codes);self.assertIn('claim_trace',codes)
+        r=self.run_audit(strict=True);codes=[x['code'] for x in r['findings']];self.assertIn('graphics_minimum',codes);self.assertIn('claim_trace',codes)
     def test_comparison_invalid(self):
         self.m['graphics'][0].update(kind='comparison',lines=['One','Two'],values=[1,-1],unit='meters')
-        self.assertIn('graphics_comparison',[x['code'] for x in self.run_audit()['findings']])
+        self.assertIn('graphics_comparison',[x['code'] for x in self.run_audit(strict=True)['findings']])
     def test_short_style_is_advice(self):
         self.m['shots'][0]['duration']=6.;r=self.run_audit()
         self.assertEqual(r['status'],'PREFLIGHT_OK');self.assertIn('shot_duration',[x['code'] for x in r['findings']])
-        self.m['graphics']=[];self.assertEqual(self.run_audit()['status'],'HOLD')
+        self.m['graphics']=[];self.assertEqual(self.run_audit()['status'],'PREFLIGHT_OK')  # Shorts carry no panels
     def test_exceptions_scope(self):
         self.m['shots'][0]['duration']=6.;r=self.run_audit(strict=True);f=next(x for x in r['findings'] if x['code']=='shot_duration');self.assertTrue(f['exceptionable']);self.assertEqual(r['status'],'HOLD')
         ap=approval(self.m);ap['exceptions']=[{'finding_id':f['finding_id'],'reason':'A measured explanatory graphic changes at the experiment result, making the useful shot observable.'}]

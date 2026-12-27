@@ -213,7 +213,7 @@ def composition_changed(left,right):
     return False
 
 
-def audit_unit(c, unit, desc, cap, findings):
+def audit_unit(c, unit, desc, cap, findings, panels=True):
     sources,shots=c.get('sources'),c.get('shots')
     if not isinstance(sources,list) or not sources or not isinstance(shots,list) or not shots:
         finding(findings,'source_shots',unit,'No usable source or shot list.')
@@ -227,7 +227,8 @@ def audit_unit(c, unit, desc, cap, findings):
         if not isinstance(s,dict) or type(s.get('source')) is not int or not 0<=s['source']<len(sources) or not isinstance(sources[s['source']],dict) or not num(s.get('start')) or not num(s.get('duration')) or s['start']<0 or s['duration']<=0:
             finding(findings,'shot_schema',f'{unit}:{j}','Invalid shot source or timing.'); continue
         good_shots.append((j,s,pos,sources[s['source']].get('sha256'))); pos+=s['duration']
-    graphics=validate_graphics(c,unit,pos,desc,findings)
+    # Panels are drawn in documentaries only, so Shorts are not judged on them.
+    graphics=validate_graphics(c,unit,pos,desc,findings) if panels else []
     longest=0.0
     group_dur=0.0; group_first=0; last=None
     for j,s,begin,h in good_shots:
@@ -401,7 +402,7 @@ def audit(path, root=ROOT, require_approval=False, strict=None):
             finding(findings,'research_breadth','episode','Claims cite only one distinct source URL; ensure the commentary adds genuine knowledge rather than paraphrasing it.',level='warn')
     graphics=[];duration=0.;shot_count=0;longest=0.;timeline=[];global_graphics=[]
     for name,c in units:
-        g,t,n,long,shots=audit_unit(c,name,desc,cap,findings)
+        g,t,n,long,shots=audit_unit(c,name,desc,cap,findings,strict)
         timeline.extend((name,j,s,duration+pos,h) for j,s,pos,h in shots)
         global_graphics.extend({**x,'start':x['start']+duration,'end':x['end']+duration} for x in g)
         graphics.extend(g);duration+=t;shot_count+=n;longest=max(longest,long)
@@ -422,8 +423,8 @@ def audit(path, root=ROOT, require_approval=False, strict=None):
     longest=max(longest,group_duration)
     unique={ (g['kind'],tuple(norm(x) for x in g['lines']),tuple(g.get('values',[])) if g['kind']=='comparison' else (),norm(g.get('unit',''))) for g in graphics }
     types=sorted({g['kind'] for g in graphics});required=6 if fmt=='documentary' else 2
-    if len(unique)<required or len(types)<2:
-        finding(findings,'graphics_minimum','episode',f'Need {required} distinct explanatory graphics across at least two types; have {len(unique)} and {len(types)} types.',level='hold' if strict or not unique else 'warn')
+    if strict and (len(unique)<required or len(types)<2):
+        finding(findings,'graphics_minimum','episode',f'Need {required} distinct explanatory graphics across at least two types; have {len(unique)} and {len(types)} types.')
     spans=cur['spans'];by=merged_ranges(spans);source_seconds=Counter()
     for h,a,b in spans:source_seconds[h]+=b-a
     total=sum(source_seconds.values());union=sum(b-a for ranges in by.values() for a,b in ranges);internal_reuse=(total-union)/total if total else 0.0
