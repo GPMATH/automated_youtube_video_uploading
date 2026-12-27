@@ -1,0 +1,8 @@
+{
+  "id": "2026-12-28-1200",
+  "draft": "episodes/daily/qc-requests/2026-12-28-1200-batch-a-v2.json",
+  "preview_run_id": 52035026180,
+  "reviewer": "Claude one-pass review",
+  "checks": {"facts_ok": true, "rights_ok": true, "looks_ok": true},
+  "notes": "Facts matched to NOAA pages, NOAA public-domain terms and credit checked, frames show the stern lettering."
+}
