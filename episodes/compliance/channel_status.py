@@ -8,12 +8,16 @@ ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT))
 TZ=ZoneInfo("Europe/Vilnius")
 UTC=dt.timezone.utc
+# One Short a day while YouTube's Shorts feed is stalled (owner, 2026-12-28).
+# To go back to three a day, change this line to ("0800","1200","2100").
+ACTIVE_SLOTS=("2100",)
+ONE_A_DAY_FROM=dt.date(2026,12,29)
 def expected(now):
     today=now.date()
     for i in range(-4,3):
         d=today+dt.timedelta(days=i)
         if d<dt.date(2026,12,26):continue
-        for slot in ("0800","1200","2100"):
+        for slot in (ACTIVE_SLOTS if d>=ONE_A_DAY_FROM else ("0800","1200","2100")):
             yield "daily",f"{d}-{slot}",dt.datetime.combine(d,dt.time(int(slot[:2])),TZ)
         if d==dt.date(2026,12,26):yield "documentaries",str(d),None
         elif (d-dt.date(2026,12,28)).days>=0 and (d-dt.date(2026,12,28)).days%2==0:
@@ -31,10 +35,10 @@ def state(expected_at,now,manifest,items):
         return "scheduled" if expected_at==a else "wrong_schedule"
     return "unexpected_visibility"
 def publication_readiness(slots,now):
-    # The next six future Shorts are the rolling two-day publication buffer.
+    # Every slot of the next two days, at most six.
     future=sorted((x for x in slots if x["format"]=="daily" and x["expected_at"] and dt.datetime.fromisoformat(x["expected_at"])>now),key=lambda x:x["expected_at"])[:6]
     scheduled=[x["id"] for x in future if x["status"]=="scheduled"]
-    buffer={"target":6,"confirmed_scheduled":len(scheduled),"scheduled_ids":scheduled,"gaps":[x["id"] for x in future if x["status"]!="scheduled"]}
+    buffer={"target":len(future),"confirmed_scheduled":len(scheduled),"scheduled_ids":scheduled,"gaps":[x["id"] for x in future if x["status"]!="scheduled"]}
     risks=[{"id":x["id"],"format":x["format"],"expected_at":x["expected_at"],"status":x["status"]} for x in slots if x["expected_at"] and now<dt.datetime.fromisoformat(x["expected_at"])<=now+dt.timedelta(hours=16) and x["status"]!="scheduled"]
     return buffer,risks
 def to_retry(slots,now,age):
@@ -79,7 +83,7 @@ def main():
     if os.getenv("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f:
             f.write(f"### Read-only channel audit: {len(report['anomalies'])} anomalies\n")
-            f.write(f"Future Shorts buffer: {report['shorts_buffer']['confirmed_scheduled']}/6 scheduled\n")
+            f.write(f"Future Shorts buffer: {report['shorts_buffer']['confirmed_scheduled']}/{report['shorts_buffer']['target']} scheduled\n")
             for x in report["pre_deadline_risks"]:f.write(f"- Upcoming risk: {x['id']}: {x['status']}\n")
             for x in report["anomalies"]:f.write(f"- {x['id']}: {x['status']}\n")
     retry=to_retry(report["slots"],now,ticket_age)
