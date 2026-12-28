@@ -130,6 +130,7 @@ Style: Credit,Liberation Sans,22,&H00FFFFFF,&H00FFFFFF,&H00181716,&H90000000,-1,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
+HIGHLIGHT=r"\N{\c&H0052DEFF&}"  # second caption line in yellow, as in the first two Shorts
 def stamp(t):
     t=round(t*100)
     return f"{t//360000}:{t//6000%60:02d}:{t//100%60:02d}.{t%100:02d}"
@@ -171,7 +172,7 @@ def render(ep, out, *, approved=True, media_dir=None):
                 if not any(x["codec_type"]=="video" for x in probe(dest)["streams"]): raise ValueError("No video")
             files=[];bad=[]
             captions=ASS_HEADER
-            for a,b,text in display_captions(ep["captions"]): captions+=event(a,b,"Sub",338,920,text)
+            for a,b,text in display_captions(ep["captions"]): captions+=event(a,b,"Sub",338,920,text).replace(r"\N",HIGHLIGHT)
             time=0
             for i,s in enumerate(ep["shots"]):
                 n=round((time+s["duration"])*30)-round(time*30)

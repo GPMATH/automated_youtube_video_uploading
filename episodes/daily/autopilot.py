@@ -117,7 +117,17 @@ def contact(source, i, work):
         with Image.open(f) as im: sheet.paste(im, (x, y + 24))
         d.text((x + 4, y + 1), f"source {i}, {t:.0f}s", font=font, fill="black")
     out = work / f"contact{i}.jpg"; sheet.save(out, quality=82)
-    return out, last, cuts(path), bad
+    video = next(x for x in info["streams"] if x["codec_type"] == "video")
+    return out, last, cuts(path), bad, (video["width"], video["height"])
+
+
+def frame(center, size):
+    """Fill the phone screen around the subject. center is 0-100 across the labelled 16:9 picture."""
+    w, h = size; strip = h * 9 / 16
+    if h < 480 or strip >= w: return {"mode": "wide", "x": .5}  # too small to enlarge
+    shown = min(1, w / h / (16 / 9))  # narrower videos have bars at the sides of the contact sheet
+    middle = ((center / 100 - .5) / shown + .5) * w
+    return {"mode": "crop", "x": round(min(1, max(0, (middle - strip / 2) / (w - strip))), 3)}
 
 
 def blanks(path):
@@ -144,23 +154,34 @@ def fit(moment, n, last, marks):
 
 
 def choose_clips(lines, lengths, sources, work, feedback=""):
-    sheets, last, marks, bad = zip(*(contact(s, i, work) for i, s in enumerate(sources)))
+    sheets, last, marks, bad, size = zip(*(contact(s, i, work) for i, s in enumerate(sources)))
     todo = "\n".join(f"{i}. ({n:.1f}s) {t}" for i, (t, n) in enumerate(zip(lines, lengths)))
     got = ask("Choose footage for a short nature/science video. Each image is a contact sheet; labels give source number and second. "
               "For every numbered narration line pick the labelled frame whose picture best shows what the line says. "
-              "Start with the most striking, instantly clear picture of the subject. Use a different frame for every line, spread over the footage. "
+              "The video is upright and full-screen: only a strip about one third as wide as the picture is kept. 'center' is where the middle of the main subject is, from 0 (left edge) to 100 (right edge). "
+              "'fits' is true if that strip still shows what matters; false only if the picture makes no sense without its full width. Prefer frames that fit, with the subject large. "
+              "Line 0 must fit and be the most striking, instantly clear close picture of the subject: viewers decide in one second. "
+              "Also give up to 8 other good frames as spares, with the same rules; they replace a choice whose footage is already used. Use a different frame for every line, spread over the footage. "
               "Never pick title cards, logos, diagrams, charts, text screens, frames with a person's name on them, end credits, black frames, maps or people talking. " + feedback + "\n\nLines:\n" + todo,
-              obj(clips=arr(obj(line=INT, source=INT, second=INT))), sheets)["clips"]
-    picked = {c["line"]: c for c in got}; used = []; shots = []
+              obj(clips=arr(obj(line=INT, source=INT, second=INT, center=INT, fits=BOOL)), spares=arr(obj(source=INT, second=INT, center=INT, fits=BOOL))), sheets)
+    spares, good = ([c for c in got[k] if 0 <= c["source"] < len(sources)] for k in ("spares", "clips")); picked = {c["line"]: c for c in got["clips"]}; used = []; shots = []
     for i, n in enumerate(lengths):
-        c = picked.get(i, {"source": 0, "second": 6})
+        c = picked.get(i, {"source": 0, "second": 6, "center": 50, "fits": False})
         s = c["source"] if 0 <= c["source"] < len(sources) else 0
-        free = lambda t: all(o != s or t + n <= a or t >= b for o, a, b in used) and not any(t - .3 < b < t + n + .3 for b in bad[s])
-        moments = [c["second"]] + sorted(range(4, max(5, int(last[s]) - 3)), key=lambda t: abs(t - c["second"]))
-        starts = [fit(min(m, last[s]), n, last[s], marks[s]) for m in moments]
-        start = next((t for t in starts if free(t)), starts[0])
-        used.append((s, start, start + n)); shots.append({"source": s, "start": start, "duration": n, "mode": "wide", "x": .5})
-    print("Clips:", "; ".join(f"{t[:40]} -> source {s['source']} at {s['start']}s" for t, s in zip(lines, shots)), flush=True)
+        c = {**c, "source": s}
+        def clear(t, s): return not any(t - .3 < b < t + n + .3 for b in bad[s])
+        def free(t, s): return clear(t, s) and all(o != s or t + n <= a or t >= b for o, a, b in used)
+        def shot_of(c):
+            """Moments about one clip away in the same camera shot, nearest first: titles can fade in further away."""
+            a, z, w = min(c["second"], last[c["source"]]), c["source"], int(n) + 1
+            return [{**c, "second": t} for t in sorted(range(max(0, int(a) - w), min(int(last[z]), int(a) + w) + 1), key=lambda t: abs(t - a)) if not any(min(t, a) < m <= max(t, a) for m in marks[z])]
+        # The chosen moment, the rest of its shot, the spares, then other good shots. If all are used, repeat the
+        # chosen moment: an unchosen frame could be a title card.
+        options = [c] + shot_of(c) + [x for y in spares + good for x in [y] + shot_of(y)]
+        options = [(o, fit(min(o["second"], last[o["source"]]), n, last[o["source"]], marks[o["source"]])) for o in options]
+        o, start = next((x for ok in (free, clear) for x in options if ok(x[1], x[0]["source"])), options[0]); s = o["source"]
+        used.append((s, start, start + n)); shots.append({"source": s, "start": start, "duration": n, **(frame(o["center"], size[s]) if o["fits"] or i == 0 else {"mode": "wide", "x": .5})})
+    print("Clips:", "; ".join(f"{t[:40]} -> source {s['source']} at {s['start']}s {s['mode']} {s['x']}" for t, s in zip(lines, shots)), flush=True)
     return shots
 
 
@@ -185,7 +206,7 @@ def build(story, work, feedback=""):
     if any(n > 12 for n in lengths): raise Hold("One line takes over 12 seconds to say. Split it.")
     if story.get("clips"):
         if len(story["clips"]) != len(lines): raise Hold("Give one clip per line, or leave clips out.")
-        shots = [{"source": c["source"], "start": c["start"], "duration": n, "mode": "wide", "x": .5} for c, n in zip(story["clips"], lengths)]
+        shots = [{"source": c["source"], "start": c["start"], "duration": n, "mode": c.get("mode", "wide"), "x": c.get("x", .5)} for c, n in zip(story["clips"], lengths)]
     else: shots = choose_clips(lines, lengths, sources, work, feedback)
     facts = list(dict.fromkeys(list(story.get("facts", [])) + [s["page"] for s in sources]))
     footage = "\n".join(dict.fromkeys(f"{s['credit']} — {s['page']}" for s in sources))
