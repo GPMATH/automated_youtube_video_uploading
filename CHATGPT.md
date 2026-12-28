@@ -43,6 +43,7 @@ Please switch off the other scheduled tasks for Shorts (operations checks, compl
 Views on 2026-12-27 at noon: *How Did This Lobster Catch a Squid?* 5,400, *Which Fish Is Hunting the Sharks?* 1,600, *Why Lava Makes Stone Pillows Underwater* 890, *Why Deep-Sea Robots Work in Pairs* 350 after four hours, *This Octopus Can Guard Its Eggs for Years* 260.
 - Tell one small mystery with a real animal, event or object that can be **seen happening** in the footage. Ask it in the title, show it in the first line, answer it at the end.
 - Most stories: animals doing something surprising. Fewer: how scientists work, methods, dating, sampling.
+- Shorts are cropped to fill the phone screen. Choose footage where the animal or object is **large and close**, and make the first line name what is on screen. The two best Shorts did both.
 - Short spoken sentences. No lecture tone, no summary of the video, no "in this video".
 - Footage, big captions and voice only. **No diagrams, panels, lists, arrows or other graphics on screen.**
 - Do not repeat a story, title or main clip that is already in `episodes/daily/queue/` or `stories/`.
