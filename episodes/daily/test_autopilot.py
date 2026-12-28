@@ -44,7 +44,7 @@ class TestAutopilot(unittest.TestCase):
         for replies in ((bad, bad, bad), ({**OK, "rights_ok": False, "problems": ["r"]},)):
             with self.assertRaises(ap.Hold): go(*replies)
     def test_clips_never_overlap_or_run_past_the_picture(self):
-        with patch.object(ap, "contact", lambda s, i, w: (None, 40, [10.0, 24.0], [2.0], (1280, 720))), patch.object(ap, "ask", lambda *a, **k: {"clips": [{"line": i, "source": 9, "second": 500, "center": 50, "fits": True} for i in range(5)], "spares": [{"source": 0, "second": t, "center": 50, "fits": True} for t in (12, 17, 22, 28)]}):
+        with patch.object(ap, "contact", lambda s, i, w: (None, 40, [10.0, 24.0], [2.0], (1280, 720))), patch.object(ap, "ask", lambda *a, **k: {"clips": [{"line": i, "source": 9, "second": 500, "center": 50, "fits": True} for i in range(5)], "spares": [{"source": 0, "second": t, "center": 50, "fits": True} for t in (12, 17, 22, 28)], "avoid": []}):
             shots = ap.choose_clips(list("abcde"), [4.0] * 5, [{}], None)
         spans = sorted((s["start"], s["start"] + 4) for s in shots); self.assertLessEqual(spans[-1][1], 40); self.assertGreater(spans[0][0], 2)
         self.assertTrue(all(a[1] <= b[0] for a, b in zip(spans, spans[1:])))
@@ -53,15 +53,19 @@ class TestAutopilot(unittest.TestCase):
         self.assertEqual(ap.frame(50, hd), {"mode": "crop", "x": .5}); self.assertEqual(ap.frame(0, hd)["x"], 0); self.assertEqual(ap.frame(100, hd)["x"], 1)
         x = ap.frame(70, hd)["x"]; self.assertAlmostEqual(x * (1280 - 405) + 202.5, 896, delta=2)  # strip is centred on the subject
         self.assertEqual(ap.frame(50, (640, 360))["mode"], "wide"); self.assertEqual(ap.frame(50, (640, 480)), {"mode": "crop", "x": .5})
-        picks = {"clips": [{"line": 0, "source": 0, "second": 12, "center": 30, "fits": False}, {"line": 1, "source": 0, "second": 30, "center": 30, "fits": False}, {"line": 2, "source": 0, "second": 12, "center": 30, "fits": True}], "spares": []}
+        picks = {"clips": [{"line": 0, "source": 0, "second": 12, "center": 30, "fits": False}, {"line": 1, "source": 0, "second": 30, "center": 30, "fits": False}, {"line": 2, "source": 0, "second": 12, "center": 30, "fits": True}], "spares": [], "avoid": []}
         with patch.object(ap, "contact", lambda s, i, w: (None, 60, [], [], hd)), patch.object(ap, "ask", lambda *a, **k: picks):
             self.assertEqual([s["mode"] for s in ap.choose_clips(list("abc"), [4.0] * 3, [{}], None)], ["crop", "wide", "crop"])
         # The chosen camera shot (10-15s) is used up: take the spare and its own position, not a random frame.
-        picks = {"clips": [{"line": i, "source": 0, "second": 12, "center": 30, "fits": True} for i in range(3)], "spares": [{"source": 0, "second": 40, "center": 90, "fits": True}]}
+        picks = {"clips": [{"line": i, "source": 0, "second": 12, "center": 30, "fits": True} for i in range(3)], "spares": [{"source": 0, "second": 40, "center": 90, "fits": True}], "avoid": []}
         with patch.object(ap, "contact", lambda s, i, w: (None, 60, [10.0, 15.0], [], hd)), patch.object(ap, "ask", lambda *a, **k: picks): shots = ap.choose_clips(list("abc"), [4.0] * 3, [{}], None)
         self.assertEqual(shots[1], {"source": 0, "start": 38, "duration": 4.0, "mode": "crop", "x": ap.frame(90, hd)["x"]}); self.assertEqual(shots[2]["x"], shots[1]["x"])
         with patch.object(ap, "contact", lambda s, i, w: (None, 60, [10.0, 15.0], [], hd)), patch.object(ap, "ask", lambda *a, **k: {**picks, "spares": []}): shots = ap.choose_clips(list("abc"), [4.0] * 3, [{}], None)
         self.assertEqual(shots[0], shots[2])  # nothing good is left: repeat it instead of showing an unchosen frame
+    def test_clips_keep_away_from_titles(self):
+        picks = {"clips": [{"line": 0, "source": 0, "second": 12, "center": 50, "fits": True}], "spares": [], "avoid": [{"source": 0, "second": 10}, {"source": 7, "second": 3}]}
+        with patch.object(ap, "contact", lambda s, i, w: (None, 60, [], [], (1280, 720))), patch.object(ap, "ask", lambda *a, **k: picks): shot = ap.choose_clips(["a"], [5.0], [{}], None)[0]
+        self.assertGreater(shot["start"], 11.5); self.assertLessEqual(shot["start"], 16)
     def test_clip_stays_inside_one_shot(self):
         self.assertEqual(ap.fit(12, 4, 60, [10, 20]), 10.1); self.assertEqual(ap.fit(15, 4, 60, [10, 20]), 13); self.assertEqual(ap.fit(19, 4, 60, [10, 20]), 15.9); self.assertLessEqual(ap.fit(59, 4, 60, []), 56)
     def test_release_reserves_slot_even_when_someone_else_pushes(self):

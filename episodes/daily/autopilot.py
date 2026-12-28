@@ -161,9 +161,14 @@ def choose_clips(lines, lengths, sources, work, feedback=""):
               "The video is upright and full-screen: only a strip about one third as wide as the picture is kept. 'center' is where the middle of the main subject is, from 0 (left edge) to 100 (right edge). "
               "'fits' is true if that strip still shows what matters; false only if the picture makes no sense without its full width. Prefer frames that fit, with the subject large. "
               "Line 0 must fit and be the most striking, instantly clear close picture of the subject: viewers decide in one second. "
-              "Also give up to 8 other good frames as spares, with the same rules; they replace a choice whose footage is already used. Use a different frame for every line, spread over the footage. "
+              "Also give up to 8 other good frames as spares, with the same rules; they replace a choice whose footage is already used. "
+              "In 'avoid' list every labelled frame with anything added to the picture: a title, name, text, logo, box or other graphic, even faint, small or half faded in. Use a different frame for every line, spread over the footage. "
               "Never pick title cards, logos, diagrams, charts, text screens, frames with a person's name on them, end credits, black frames, maps or people talking. " + feedback + "\n\nLines:\n" + todo,
-              obj(clips=arr(obj(line=INT, source=INT, second=INT, center=INT, fits=BOOL)), spares=arr(obj(source=INT, second=INT, center=INT, fits=BOOL))), sheets)
+              obj(clips=arr(obj(line=INT, source=INT, second=INT, center=INT, fits=BOOL)), spares=arr(obj(source=INT, second=INT, center=INT, fits=BOOL)), avoid=arr(obj(source=INT, second=INT))), sheets)
+    bad = [list(b) for b in bad]
+    for c in got["avoid"]:
+        # Graphics fade in and out between two labels, so keep a second and a half away.
+        if 0 <= c["source"] < len(sources): bad[c["source"]] += [c["second"] + d / 2 for d in range(-3, 4)]
     spares, good = ([c for c in got[k] if 0 <= c["source"] < len(sources)] for k in ("spares", "clips")); picked = {c["line"]: c for c in got["clips"]}; used = []; shots = []
     for i, n in enumerate(lengths):
         c = picked.get(i, {"source": 0, "second": 6, "center": 50, "fits": False})
