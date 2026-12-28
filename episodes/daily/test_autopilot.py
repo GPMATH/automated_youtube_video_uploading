@@ -14,6 +14,10 @@ class TestAutopilot(unittest.TestCase):
         t = tempfile.TemporaryDirectory(); self.addCleanup(t.cleanup); self.tmp = Path(t.name)
     def test_next_free_slot(self):
         with patch.object(ap, "QUEUE", self.tmp):
+            with patch.object(ap.channel_status, "ACTIVE_SLOTS", ("2100",)):  # one Short a day
+                self.assertEqual(ap.free_slot(None, at("2027-01-05 07:45")), "2027-01-05-2100"); self.assertEqual(ap.free_slot(None, at("2027-01-05 20:45")), "2027-01-06-2100")
+                self.assertEqual([x[1] for x in ap.channel_status.expected(at("2027-01-05 09:00")) if x[0] == "daily"][-1:], ["2027-01-07-2100"])
+        with patch.object(ap, "QUEUE", self.tmp), patch.object(ap.channel_status, "ACTIVE_SLOTS", ("0800", "1200", "2100")):
             self.assertEqual(ap.free_slot(None, at("2027-01-05 07:45")), "2027-01-05-1200")  # too late for 08:00
             (self.tmp / "2027-01-05-1200.json").write_text("{}")
             self.assertEqual(ap.free_slot("2027-01-05-1200", at("2027-01-05 09:00")), "2027-01-05-2100")

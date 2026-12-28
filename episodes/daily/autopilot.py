@@ -15,7 +15,7 @@ from urllib.request import Request, urlopen
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path[:0] = [str(HERE), str(ROOT / "episodes/compliance")]
-import audit, caption_repair, pipeline, quality
+import audit, caption_repair, channel_status, pipeline, quality
 
 MODEL = os.getenv("REVIEW_MODEL") or "gpt-6.1-terra"
 QUEUE = ROOT / "episodes/daily/queue"
@@ -297,7 +297,7 @@ def free_slot(preferred, now=None):
     now = now or datetime.now(pipeline.TZ)
     ids = []
     for day in range(15):
-        for slot in sorted(pipeline.SLOTS):
+        for slot in sorted(channel_status.ACTIVE_SLOTS):
             at = datetime.strptime(f"{(now + timedelta(days=day)).date()}-{slot}", "%Y-%m-%d-%H%M").replace(tzinfo=pipeline.TZ)
             eid = at.strftime("%Y-%m-%d-%H%M")
             if at > now + timedelta(minutes=20) and not (QUEUE / f"{eid}.json").exists(): ids.append(eid)
