@@ -10,6 +10,8 @@ sys.path.insert(0,str(ROOT))
 PACIFIC=ZoneInfo("America/Los_Angeles")
 ANALYTICS="https://youtubeanalytics.googleapis.com/v2/reports"
 METRICS="views,engagedViews,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,shares,comments,subscribersGained,subscribersLost"
+CORE="views,engagedViews,estimatedMinutesWatched,averageViewDuration,averageViewPercentage"
+STALL_VIEWS=30  # Shorts shown in the feed got 270 or more; Shorts that were not got 13 or fewer
 def rows(response):
     names=[x["name"] for x in response.get("columnHeaders",[])]
     return [dict(zip(names,v)) for v in response.get("rows",[])]
@@ -66,6 +68,24 @@ def public_inventory(call,token,api,channel):
             stats={k:int(x) for k,x in v.get("statistics",{}).items() if k in ("viewCount","likeCount","commentCount")}
             result.append({"video":v["id"],"title":s["title"],"publishedAt":s["publishedAt"],"duration_s":yt_duration(v.get("contentDetails",{}).get("duration")),"format":fmt,"episode_id":eid,"editorial":editorial,"public_lifetime":stats})
     return result,items[0].get("statistics",{})
+def video_report(call,token,start,end):
+    """Per-video report. Falls back to simpler requests when YouTube refuses the full one."""
+    tried=[]
+    for dims,metrics in (("video,creatorContentType",METRICS),("video",METRICS),("video",CORE),("video","views,estimatedMinutesWatched")):
+        r=query(call,token,start,end,dimensions=dims,metrics=metrics,sort="-views",maxResults=200)
+        tried.append({"dimensions":dims,"metrics":metrics,"status":r["status"],"error":r.get("error")})
+        if r["status"]!="unavailable":break
+    return {**r,"tried":tried}
+def feed_check(inventory,now):
+    """Is the Shorts feed showing new uploads? Uses public view counts, which have no reporting delay."""
+    recent=[]
+    for v in sorted(inventory,key=lambda x:x["publishedAt"],reverse=True):
+        hours=(now-dt.datetime.fromisoformat(v["publishedAt"].replace("Z","+00:00"))).total_seconds()/3600
+        if v["format"]!="documentary" and (v["duration_s"] or 999)<=180 and 6<=hours<=168:
+            recent.append({"title":v["title"],"hours":round(hours),"views":v["public_lifetime"].get("viewCount",0)})
+    recent=recent[:4];low=[v for v in recent if v["views"]<STALL_VIEWS]
+    state="not_enough_shorts" if len(recent)<2 else "stalled" if len(low)==len(recent) else "partly" if low else "reaching_viewers"
+    return {"state":state,"newest_shorts":recent}
 def enrich(r,inventory):
     idx={v["video"]:v for v in inventory}
     result=[]
@@ -87,14 +107,16 @@ def main():
     inventory,channel_stats=public_inventory(call,token,API,CHANNEL)
     today=dt.datetime.now(PACIFIC).date();end=today-dt.timedelta(days=1);start=end-dt.timedelta(days=27)
     result={"checked_at_utc":dt.datetime.now(dt.timezone.utc).isoformat(),"channel_id":CHANNEL,"auth_mode":mode,"analytics_date_zone":"America/Los_Angeles","inventory":inventory,"channel_public_stats":channel_stats,"limitations":["Public lifetime views are not engaged views or retention.","YouTube Analytics may lag; empty rows are not zero and no report is no evidence.","Stayed-to-watch/swiped-away Studio metric is not inferred from engaged views / total views.","Compare same-format and duration videos at same age; avoid conclusions from one or two uploads."]}
+    result["shorts_feed"]=feed_check(inventory,dt.datetime.now(dt.timezone.utc))
     daily=query(call,token,start,end,dimensions="day",metrics="views,estimatedMinutesWatched",sort="day")
     result["daily_availability"]=daily
     if daily["status"]!="unavailable":
         latest=max((x["day"] for x in daily["rows"]),default=None)
         result["latest_reported_day"]=latest
         for n in (7,28):
-            r=query(call,token,end-dt.timedelta(days=n-1),end,dimensions="video,creatorContentType",metrics=METRICS,sort="-views",maxResults=200)
-            result[f"last_{n}_days"]={"start":str(end-dt.timedelta(days=n-1)),"requested_end":str(end),"status":r["status"],"error":r.get("error"),"videos":enrich(r,inventory)}
+            r=video_report(call,token,end-dt.timedelta(days=n-1),end)
+            result[f"last_{n}_days"]={"start":str(end-dt.timedelta(days=n-1)),"requested_end":str(end),"status":r["status"],"error":r.get("error"),"tried":r["tried"],"videos":enrich(r,inventory)}
+        result["traffic_by_day"]=query(call,token,end-dt.timedelta(days=13),end,dimensions="day,insightTrafficSourceType",metrics="views",sort="day")
         # Same-age comparison: first 3 complete reporting days after publication;
         # avoid partial latest days and keep old/larger channels bounded.
         cohorts=[]
@@ -120,11 +142,15 @@ def main():
     out=Path(os.environ.get("RUNNER_TEMP","."))/"channel-analytics.json"
     out.write_text(json.dumps(result,indent=2))
     print("ANALYTICS:",result["analytics_access"],"public videos",len(inventory),"latest report day",result.get("latest_reported_day"),"error",daily.get("error"))
+    feed=result["shorts_feed"];print("SHORTS FEED:",feed["state"])
+    if feed["state"]=="stalled":print("::warning::The newest Shorts are getting almost no views. The Shorts feed is probably not showing them; check before changing the content.")
+    detail=result.get("last_28_days",{});print("PER-VIDEO REPORT:",detail.get("status"),"rows",len(detail.get("videos",[])),"requests",[(t["dimensions"],t["status"],(t["error"] or {}).get("reason")) for t in detail.get("tried",[])])
     if os.getenv("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f:
             f.write("### YouTube performance feedback\n")
             f.write(f"- Access: {result['analytics_access']}\n- Public videos: {len(inventory)}\n- Latest reported day: {result.get('latest_reported_day')}\n")
             if daily.get("error"):f.write(f"- Reason: {daily['error']['reason']}\n")
-            for v in result.get("last_28_days",{}).get("videos",[])[:8]:
-                a=v["analytics"];f.write(f"- {v['title']}: {a.get('views')} views, {a.get('engagedViews')} engaged, {a.get('averageViewPercentage')}% avg watched\n")
+            # This repository is public: the summary lists public view counts only.
+            f.write(f"- Shorts feed: **{feed['state'].replace('_',' ')}**\n- Per-video report: {detail.get('status')}, {len(detail.get('videos',[]))} videos\n")
+            for v in feed["newest_shorts"]:f.write(f"- {v['title']}: {v['views']} views after {v['hours']} h\n")
 if __name__=="__main__":main()
