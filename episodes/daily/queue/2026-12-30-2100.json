@@ -1,0 +1,11 @@
+{
+  "id": "2026-12-30-2100",
+  "draft": "episodes/daily/qc-requests/fish-with-feet-full-screen-final.json",
+  "preview_run_id": 52375995208,
+  "reviewer": "gpt-6.1-terra automatic review",
+  "checks": {
+    "facts_ok": true,
+    "rights_ok": true,
+    "looks_ok": true
+  }
+}
