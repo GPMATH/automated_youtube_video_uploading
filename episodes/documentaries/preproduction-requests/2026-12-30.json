@@ -1,0 +1,152 @@
+{
+  "voice": "af_bella",
+  "sources": [
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/10/dive15-zoom-1280x720-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2306-gallery-media-dive15-zoom/",
+      "credit": "NOAA Ocean Exploration, Seascape Alaska",
+      "rights_evidence": "Verified 2026-12-29: official NOAA Ocean Exploration page lists this exact downloadable HD video with the quoted NOAA expedition credit and no copyright reservation in its caption. NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ and media kit https://oceanexplorer.noaa.gov/about/media-kit/ permit public-domain dissemination unless specifically copyrighted; preserve visible source attribution; original source audio excluded."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/11/dive09-seafloor-eyes-1280x720-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1907-dailyupdates-nov16-media-dive09-seafloor-eyes/",
+      "credit": "NOAA Ocean Exploration, 2019 Southeastern U.S. Deep-sea Exploration",
+      "rights_evidence": "Verified 2026-12-29: official NOAA Ocean Exploration page lists this exact downloadable HD video with the quoted NOAA expedition credit and no copyright reservation in its caption. NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ and media kit https://oceanexplorer.noaa.gov/about/media-kit/ permit public-domain dissemination unless specifically copyrighted; preserve visible source attribution; original source audio excluded."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2018/05/sampling_1280x720.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1702-sampling/",
+      "credit": "NOAA Ocean Exploration, 2017 American Samoa",
+      "rights_evidence": "Verified 2026-12-29: official NOAA Ocean Exploration page lists this exact downloadable HD video with the quoted NOAA expedition credit and no copyright reservation in its caption. NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ and media kit https://oceanexplorer.noaa.gov/about/media-kit/ permit public-domain dissemination unless specifically copyrighted; preserve visible source attribution; original source audio excluded."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/07/value-1920x1080-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-dailyupdates-value-value/",
+      "credit": "NOAA Office of Ocean Exploration and Research, Windows to the Deep 2019",
+      "rights_evidence": "Verified 2026-12-29: official NOAA Ocean Exploration page lists this exact downloadable HD video with the quoted NOAA expedition credit and no copyright reservation in its caption. NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ and media kit https://oceanexplorer.noaa.gov/about/media-kit/ permit public-domain dissemination unless specifically copyrighted; preserve visible source attribution; original source audio excluded."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2018/06/leg2-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/edu-themes-seamounts-media-video-multimedia-ne-us-canyons/",
+      "credit": "NOAA Ocean Exploration, Northeast U.S. Canyons Expedition 2013",
+      "rights_evidence": "Verified 2026-12-29: official NOAA Ocean Exploration page lists this exact downloadable HD video with the quoted NOAA expedition credit and no copyright reservation in its caption. NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ and media kit https://oceanexplorer.noaa.gov/about/media-kit/ permit public-domain dissemination unless specifically copyrighted; preserve visible source attribution; original source audio excluded."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2026/11/ex2606-summary.mp4",
+      "page": "https://oceanexplorer.noaa.gov/expedition/ex2606/",
+      "credit": "NOAA Ocean Exploration, 2026 American Samoa ROV + Mapping Exploration",
+      "rights_evidence": "Verified 2026-12-29: official NOAA Ocean Exploration page lists this exact downloadable HD video with the quoted NOAA expedition credit and no copyright reservation in its caption. NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ and media kit https://oceanexplorer.noaa.gov/about/media-kit/ permit public-domain dissemination unless specifically copyrighted; preserve visible source attribution; original source audio excluded."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2026/10/ex2606-dive10-nodules_HD.mp4",
+      "page": "https://oceanexplorer.noaa.gov/expedition/ex2606/",
+      "credit": "NOAA Ocean Exploration, 2026 American Samoa ROV + Mapping Exploration",
+      "rights_evidence": "Verified 2026-12-29: official NOAA Ocean Exploration page lists this exact downloadable HD video with the quoted NOAA expedition credit and no copyright reservation in its caption. NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ and media kit https://oceanexplorer.noaa.gov/about/media-kit/ permit public-domain dissemination unless specifically copyrighted; preserve visible source attribution; original source audio excluded."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2026/10/ex2606-dive06-coral.mp4",
+      "page": "https://oceanexplorer.noaa.gov/expedition/ex2606/",
+      "credit": "NOAA Ocean Exploration, 2026 American Samoa ROV + Mapping Exploration",
+      "rights_evidence": "Verified 2026-12-29: official NOAA Ocean Exploration page lists this exact downloadable HD video with the quoted NOAA expedition credit and no copyright reservation in its caption. NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ and media kit https://oceanexplorer.noaa.gov/about/media-kit/ permit public-domain dissemination unless specifically copyrighted; preserve visible source attribution; original source audio excluded."
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_title": "What a camera cannot answer",
+      "lines": [
+        "Look closely at this creature on the ocean floor.",
+        "You can see its shape, its colour, and perhaps what it is doing.",
+        "A camera can reveal an animal alive in its own habitat.",
+        "But try answering a different question.",
+        "Is it the same species as an almost identical animal on another seamount?",
+        "Or was the rock underneath it formed by a volcano?",
+        "Those questions may require evidence the picture alone cannot supply.",
+        "Today, follow the journey from seeing something extraordinary to establishing what it actually is.",
+        "The crucial instrument turns out to be the combination of several very different kinds of evidence."
+      ],
+      "voice": "af_bella",
+      "speed": 1.04
+    },
+    {
+      "chapter_title": "Finding the question",
+      "lines": [
+        "Before a robot reaches the bottom, scientists can survey the terrain.",
+        "In twenty nineteen, the ship Okeanos Explorer mapped deep water off the southeastern United States.",
+        "A second leg combined mapping with nineteen underwater robot dives.",
+        "A map helps reveal where to look, not everything living there.",
+        "At the bottom, close images give the team additional information.",
+        "The robot Deep Discoverer can zoom in on an organism about three inches long from ten feet away.",
+        "A wider view from its companion vehicle places that detail in its surroundings.",
+        "A close view and a landscape view answer different questions.",
+        "Together, they help scientists decide which observations deserve a closer investigation."
+      ],
+      "voice": "af_bella",
+      "speed": 1.04
+    },
+    {
+      "chapter_title": "The rock that cannot speak",
+      "lines": [
+        "In twenty seventeen, the team visited an underwater mountain called Seamount D, near American Samoa.",
+        "The site was in the eastern portion of the Samoan exclusive economic zone.",
+        "Geological specimens from that area could help researchers understand how the region evolved.",
+        "A camera records the rock where it was found, with the structures around it.",
+        "But a rock does not announce its chemical composition in a video.",
+        "Laboratory measurements of a physical specimen can constrain composition, age and origin.",
+        "The robot's arm is a bridge between the two kinds of evidence.",
+        "A specimen with recorded context is much more informative than a rock without a location.",
+        "This is why the collection and the recording belong together."
+      ],
+      "voice": "af_bella",
+      "speed": 1.04
+    },
+    {
+      "chapter_title": "A living animal, two records",
+      "lines": [
+        "Now consider a living coral rather than a piece of rock.",
+        "The video preserves information about the living animal that a preserved fragment may lose.",
+        "It can show the animal's habitat, colour, and interactions with its neighbours.",
+        "A carefully collected fragment, on the other hand, can enable genetic or anatomical examination.",
+        "On the twenty seventeen Samoa expedition, scientists photographed specimens and made tentative identifications aboard ship.",
+        "Selected coral and sponge material was preserved for classification, genetic work, and sometimes tissue examination.",
+        "The tentative label is not the final answer.",
+        "The sample can be examined again, by someone who never joined the original dive.",
+        "The value of the image grows when it stays connected to that specimen."
+      ],
+      "voice": "af_bella",
+      "speed": 1.04
+    },
+    {
+      "chapter_title": "A journey after the dive",
+      "lines": [
+        "The discovery does not end when the robot returns to the deck.",
+        "In the twenty seventeen expedition, specimens went to specialist collections after cataloguing.",
+        "Biological material was made accessible through the Smithsonian's National Museum of Natural History.",
+        "Geological samples were sent to Oregon State University's Marine Geology Repository.",
+        "Now an observation from a remote mountain can be checked against other specimens.",
+        "The public recording and the preserved material serve different purposes.",
+        "A viewer can examine the animal's behaviour, while a researcher can request material for analysis.",
+        "That is a way to make a brief encounter outlast the particular ship and crew.",
+        "The expedition becomes the beginning of a scientific record."
+      ],
+      "voice": "af_bella",
+      "speed": 1.04
+    },
+    {
+      "chapter_title": "A larger picture",
+      "lines": [
+        "Nine years later, NOAA returned to explore deep waters around American Samoa.",
+        "The twenty twenty six expedition reported twelve dives and mapped over forty six thousand square kilometres.",
+        "It explored three abyssal nodule fields at depths of more than five thousand metres.",
+        "The investigators recorded differences in the shapes, sizes, and visually estimated abundance of these nodules.",
+        "Those observations help guide questions about the mineral deposits.",
+        "But a preliminary visual estimate is not a chemical assay, or a complete resource assessment.",
+        "Think back to that first camera view.",
+        "A map locates the question, video preserves context, and samples permit other tests.",
+        "A robot doesn't need to solve every mystery on the bottom.",
+        "Its real achievement is bringing the evidence together, so people can keep investigating after it leaves."
+      ],
+      "voice": "af_bella",
+      "speed": 1.04
+    }
+  ]
+}
