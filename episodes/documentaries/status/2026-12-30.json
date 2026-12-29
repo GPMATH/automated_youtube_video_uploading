@@ -1,23 +1,25 @@
 {
   "id": "2026-12-30",
   "title": "Why Deep-Sea Discoveries Don’t End When the Robot Surfaces",
-  "state": "repair_preview_pending",
+  "state": "final_repair_preview_pending",
   "scheduled_local": "2026-12-30T19:00:00+02:00",
   "duration_seconds": 296.167,
-  "preview_run_id": 52452458392,
+  "preview_run_id": 52453672463,
   "preflight": "PREFLIGHT_OK: no holds or warnings; 49 shots, 21 graphics, 8 exact hashed sources, 0 exact prior footage overlap",
-  "manifest_sha256": "714c63ed25b939a46f455d34b8e9cf79f56f73c975319c4b8c7138ffd2b385b3",
+  "manifest_sha256": "20c71eece697410076338fcb8ddc5a1beb54533a54109e0476ac243d1674507f",
   "preproduction_run_ids": [
     52449723245,
     52450344825,
     52451744069
   ],
   "repair_attempts": 2,
-  "technical_review": "REDO on first preview; pending second exact preview",
-  "editorial_review": "REDO on first preview; pending second exact preview",
-  "next_action": "Obtain both independent approvals on repaired exact preview. If any remaining hard hold or exhausted repair, use a distinct eligible replacement only with exact approvals, otherwise hold and escalate to Operations.",
-  "checked_at_utc": "2026-12-29 04:56:19 UTC",
-  "previous_preview_run_id": 52450734306,
-  "previous_preview_sha256": "751e975e97c88385e7c450ba37671a9e9b7ab997b1011861652d49fc556d17b9",
-  "repair_summary": "Improved caption timing and narration clarity, removed original source watermark/caption and promo/voice-credit collisions, clarified illustrative context, revised recap cuts. No queue or upload."
+  "technical_review": "REDO on second preview (brief voice attribution and caption/map collision); final revised exact preview pending",
+  "editorial_review": "APPROVED second preview only; stale on revision; final revised exact preview pending",
+  "next_action": "Final exact independent review. No more revised renders for this candidate if any remaining hold. No release queue or upload yet.",
+  "checked_at_utc": "2026-12-29 05:05:42 UTC",
+  "previous_preview_run_id": 52452458392,
+  "previous_preview_sha256": "979b2362385cbad2f5d587d31682520c7ac8937934b37679eae618e1b69e8bfe",
+  "repair_summary": "Three narrowly adjusted source start points in chapters 2 and 5, to clear source voice lower-third, map label and talking head. All audio/captions/graphics otherwise unchanged.",
+  "preproduction_length_adjustments": 1,
+  "repair_count_note": "Two exact reviewed-draft revision attempts; the earlier chapter-six length adjustment occurred before a complete draft or preview."
 }
