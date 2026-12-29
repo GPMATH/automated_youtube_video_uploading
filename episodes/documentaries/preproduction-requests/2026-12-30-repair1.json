@@ -1,0 +1,30 @@
+{
+  "voice": "af_bella",
+  "sources": [
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2018/05/sampling_1280x720.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1702-sampling/",
+      "credit": "NOAA Ocean Exploration, 2017 American Samoa",
+      "rights_evidence": "Verified 2026-12-29: official NOAA Ocean Exploration page lists this exact downloadable HD video with the quoted NOAA expedition credit and no copyright reservation in its caption. NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ and media kit https://oceanexplorer.noaa.gov/about/media-kit/ permit public-domain dissemination unless specifically copyrighted; preserve visible source attribution; original source audio excluded."
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_title": "A larger picture",
+      "voice": "af_bella",
+      "speed": 1.04,
+      "lines": [
+        "Nine years later, NOAA returned to deep waters near American Samoa.",
+        "In twenty twenty six, it reported twelve dives and mapped over forty six thousand square kilometres.",
+        "Three nodule fields lay more than five thousand metres down.",
+        "Researchers documented the nodules' shapes, sizes, and visually estimated abundance.",
+        "These observations guide questions about mineral deposits.",
+        "But a visual estimate is not a chemical assay.",
+        "Think back to that first camera view.",
+        "A map locates the question, video preserves context, and samples permit other tests.",
+        "The robot doesn't need to solve every mystery.",
+        "It brings the evidence together so the investigation can continue."
+      ]
+    }
+  ]
+}
