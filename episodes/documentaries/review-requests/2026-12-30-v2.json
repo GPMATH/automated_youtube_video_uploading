@@ -1,0 +1,172 @@
+{
+  "id": "2026-12-30",
+  "producer": "One Bolt Later Documentary Producer",
+  "title": "Why Deep-Sea Discoveries Don’t End When the Robot Surfaces",
+  "description": "A deep-sea picture is a starting point, not the whole answer. Explore how scientists connect maps, video, preserved rock and biological material to make observations testable after a dive. Separate expeditions and illustrative footage are credited; no image is claimed to show the cataloged specimen. AI-generated narration (Kokoro af_bella). No source audio or music.\n\nFootage credits:\nNOAA Ocean Exploration, Seascape Alaska — https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2306-gallery-media-dive15-zoom/\nNOAA Ocean Exploration, 2019 Southeastern U.S. Deep-sea Exploration — https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1907-dailyupdates-nov16-media-dive09-seafloor-eyes/\nNOAA Ocean Exploration, 2017 American Samoa — https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1702-sampling/\nNOAA Office of Ocean Exploration and Research, Windows to the Deep 2019 — https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-dailyupdates-value-value/\nNOAA Ocean Exploration, Northeast U.S. Canyons Expedition 2013 — https://oceanexplorer.noaa.gov/multimedia/edu-themes-seamounts-media-video-multimedia-ne-us-canyons/\nNOAA Ocean Exploration, 2026 American Samoa ROV + Mapping Exploration — https://oceanexplorer.noaa.gov/expedition/ex2606/\n\nResearch and usage references:\nhttps://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2306-gallery-media-dive15-zoom/\nhttps://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1907-dailyupdates-nov16-media-dive09-seafloor-eyes/\nhttps://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1702-sampling/\nhttps://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-dailyupdates-value-value/\nhttps://oceanexplorer.noaa.gov/multimedia/edu-themes-seamounts-media-video-multimedia-ne-us-canyons/\nhttps://oceanexplorer.noaa.gov/expedition/ex2606/\nhttps://oceanexplorer.noaa.gov/technology/subs-deep-discoverer/\nhttps://oceanexplorer.noaa.gov/technology/subs-seirios/\nhttps://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1702/logs/feb23/welcome.html\nhttps://oceanexplorer.noaa.gov/data/ex-sample-access/\nhttps://oceanexplorer.noaa.gov/okeanos/collaboration-tools/sampling/\nhttps://oceanexplorer.noaa.gov/expedition-feature/data-collected-on-okeanos-explorer/\nhttps://oceanexplorer.noaa.gov/expedition-feature/okeanos-ex2104-features-data-management/\nhttps://collections.si.edu/search/results.htm?fq=scientific_name%3A%22Anthomastus+sp.%22&q=%22Deep+Discoverer+ROV%3B+Okeanos+Explorer+R%2FV%22\nhttps://oceanexplorer.noaa.gov/faqs/\nhttps://huggingface.co/hexgrad/Kokoro-82M\nVideo courtesy of the NOAA Office of Ocean Exploration and Research, Windows to the Deep 2019.",
+  "original_contribution": "Connect separate expeditions into a traceable evidence-chain argument: live context, sample-specific evidence, curated records, and limits of visual estimates. Contrast actual 2017 Seamount D sampling and archived 2017 specimen data with the 2026 nodule fields; imagery is credited as distinct, not conflated. Original diagram sequences and quantitative depth comparison explain what each evidence type can and cannot establish.",
+  "narrative_arc": "Start from a real camera view and an unresolved classification question, follow the evidence from map to live observation to specimen to archive, then apply those distinct tests to the newer nodule field as a concrete payoff.",
+  "editorial": {
+    "topic": "Evidence chain in deep-sea mapping, imaging, sampling and specimen curation",
+    "hook_style": "Close observation followed by an unanswerable identification question",
+    "structure": "Process journey: image, map, specimen, laboratory, archive, applied case",
+    "visual_style": "data_story",
+    "narrator_id": "Kokoro-82M af_bella",
+    "delivery": "Patient, precise explanatory narration; curious opening, pause before distinctions, no sensationalized claims",
+    "thesis": "An observation becomes durable scientific evidence through complementary records. Maps locate the observation, live footage captures context, and curated physical material enables independent further tests.",
+    "claims": [
+      {
+        "claim": "Living imagery records morphology, behaviour and habitat, whereas physical samples can inform chemistry, age, origin, morphology, genetic and tissue analyses.",
+        "source_refs": [
+          "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1702/logs/feb23/welcome.html",
+          "https://oceanexplorer.noaa.gov/expedition-feature/data-collected-on-okeanos-explorer/",
+          "https://oceanexplorer.noaa.gov/expedition-feature/okeanos-ex2104-features-data-management/"
+        ]
+      },
+      {
+        "claim": "Windows to the Deep 2019 first leg mapped, second leg mapped and completed 19 ROV dives.",
+        "source_refs": [
+          "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-dailyupdates-value-value/"
+        ]
+      },
+      {
+        "claim": "Deep Discoverer can image a 3-inch organism from 10 feet; its two-body system supplies a wider contextual view.",
+        "source_refs": [
+          "https://oceanexplorer.noaa.gov/technology/subs-deep-discoverer/",
+          "https://oceanexplorer.noaa.gov/technology/subs-seirios/",
+          "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2306-gallery-media-dive15-zoom/"
+        ]
+      },
+      {
+        "claim": "In 2017 Seamount D in the eastern Samoan EEZ was sampled to support geological interpretation.",
+        "source_refs": [
+          "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1702-sampling/",
+          "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1702/logs/feb23/welcome.html"
+        ]
+      },
+      {
+        "claim": "For 2017 American Samoa, onboard scientists photographed specimens and supplied tentative identifications; coral and sponge material was preserved for classification, genetic and sometimes tissue analysis.",
+        "source_refs": [
+          "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1702/logs/feb23/welcome.html"
+        ]
+      },
+      {
+        "claim": "2017 biological specimens were archived at Smithsonian NMNH and geological samples sent to Oregon State University Marine Geology Repository; access to curated samples supports later inquiry.",
+        "source_refs": [
+          "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1702/logs/feb23/welcome.html",
+          "https://oceanexplorer.noaa.gov/data/ex-sample-access/",
+          "https://oceanexplorer.noaa.gov/okeanos/collaboration-tools/sampling/"
+        ]
+      },
+      {
+        "claim": "The Smithsonian catalog contains an example 2017 expedition coral specimen record, Anthomastus sp., collected February 18 at 388.96 m, USNM 1453844; it does not identify any animal shown in this documentary.",
+        "source_refs": [
+          "https://collections.si.edu/search/results.htm?fq=scientific_name%3A%22Anthomastus+sp.%22&q=%22Deep+Discoverer+ROV%3B+Okeanos+Explorer+R%2FV%22"
+        ]
+      },
+      {
+        "claim": "In 2026 NOAA mapped 46,552 square km and made 12 dives, including three nodule-field dives at 5,125–5,529 m, documenting nodule morphology, size and visual abundance.",
+        "source_refs": [
+          "https://oceanexplorer.noaa.gov/expedition/ex2606/"
+        ]
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "path": "episodes/documentaries/chapters/2026-12-30/01.json",
+      "sha256": "7985a91adf668274c5f2b20131fe806717bf77668e5ce0d9364f1a5eff3d660e"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-30/02.json",
+      "sha256": "cd4ff1ee540dee9931711996abb45c3f4380ce1512c7a69ecdea6968bda784ac"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-30/03.json",
+      "sha256": "271112d5126235cc957a15e9973dad020d44f2fc7b08ba6d322841d3890359a9"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-30/04.json",
+      "sha256": "610731b3288934c9cd16236183ee3660cf28e81ed2352bf9ade5b2d0f5be992c"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-30/05.json",
+      "sha256": "b1d97801d0004dc484c5398aa7ec45c4d03dae5850f79356b2661f613b9edfb7"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-30/06.json",
+      "sha256": "2fe08877a36de839d107f456e5adaa89d8bc4a1afb9af83e1e12c68156ce3363"
+    }
+  ],
+  "preproduction": {
+    "run_id": 52449723245,
+    "artifact_id": 18115277043,
+    "voice": "af_bella",
+    "engine": "Kokoro-82M",
+    "request": "episodes/documentaries/preproduction-requests/2026-12-30.json",
+    "narration_receipts": [
+      {
+        "chapter": 1,
+        "receipt_sha256": "a1e081d0cb7fb6174d38ec53ad922a9c0c81c944aab2bafe4dc2f0a290a2f871",
+        "voice_ogg_sha256": "719934a2ca086f0bdb42c3ee602f28f512d5cebcb12132712e4a1e6e861140bd"
+      },
+      {
+        "chapter": 2,
+        "receipt_sha256": "49d01bbe91dbc8fbe572e86661b64b950dd2c04c5918f19008dbd6c087446aac",
+        "voice_ogg_sha256": "de56b346c2c7a7bca3ec0d573bb4c1c3ac6e541aa76638e1163a1d89304d1190"
+      },
+      {
+        "chapter": 3,
+        "receipt_sha256": "254426022125c6c42bb235ecfd821161dee065c716b0ac05f260b49b1b62cd08",
+        "voice_ogg_sha256": "dc06975012a6d6f65425b3c966310d6cd5594f41ba0596b160ed9bc9531c854f"
+      },
+      {
+        "chapter": 4,
+        "receipt_sha256": "3e986d7d865ce3ff055fe8576d0ce98d7d34b2c396826b8de901bb214760f199",
+        "voice_ogg_sha256": "861a172b154da1699474fc1b9daf9f7f6bbd8296501cae5bd40aea183d71e8ad"
+      },
+      {
+        "chapter": 5,
+        "receipt_sha256": "d4721432eca8b3adaa46e1445db378b8a6930eace87cffb066c05859f884f262",
+        "voice_ogg_sha256": "8d23883fe240311678d2adb01e0eac10e858cbb3cb568cf6372aa6610cd770f7"
+      },
+      {
+        "chapter": 6,
+        "receipt_sha256": "88d09803d776f67d2bb9b2661facd50856f06b22cd8f6b34f9404af8c1155c3c",
+        "voice_ogg_sha256": "ce1212c37d8a9fd48a2952cfd07a20f933974a5f5eb25979781cf87f2989698c"
+      }
+    ],
+    "note": "Initial workflow produced all eight verified assets and chapters 1–5, and stopped when chapter six exceeded its duration cap; only chapter six narration was regenerated.",
+    "repair_voice": {
+      "run_id": 52450344825,
+      "artifact_id": 18114079287,
+      "chapter": 6,
+      "request": "episodes/documentaries/preproduction-requests/2026-12-30-repair1.json",
+      "receipt_sha256": "f4709f8cfdcad8d34ce59e01e60e768134971948e19fefb3ba9d16f8a654cefe",
+      "voice_ogg_sha256": "52cd085e0ff5a504ec0f7511a69dafa241b08a6ae98f3b07d3877c39f9b97acd"
+    },
+    "second_repair": {
+      "run_id": 52451744069,
+      "artifact_id": 18114944983,
+      "request": "episodes/documentaries/preproduction-requests/2026-12-30-repair2.json",
+      "chapters": [
+        2,
+        6
+      ],
+      "mastering": [
+        {
+          "chapter": 2,
+          "raw_ogg_sha256": "de56b346c2c7a7bca3ec0d573bb4c1c3ac6e541aa76638e1163a1d89304d1190",
+          "mastered_ogg_sha256": "3bd1de5b836ad92cc41330e6567542566b4dde71b8a2990d4b965fdd3400f9ee",
+          "processing": "Local FFmpeg compressor/loudness/limiter; consistent voice, no music/source audio."
+        },
+        {
+          "chapter": 6,
+          "raw_ogg_sha256": "ce1212c37d8a9fd48a2952cfd07a20f933974a5f5eb25979781cf87f2989698c",
+          "mastered_ogg_sha256": "0360ef8c2f45ece906cef37a6b960162489b6223067aadeaec89012787bc9ba9",
+          "processing": "Local FFmpeg compressor/loudness/limiter; consistent voice, no music/source audio."
+        }
+      ]
+    }
+  },
+  "repair_note": "Second repair: revised chapters 2/6 for narrator pronunciation and number clarity; unchanged factual content preserved with equivalent numeral and US spelling display. Rebalanced and ASR-aligned captions in unchanged narration chapters; mastered revised audio. Removed source promo, watermark collisions, map-label conflicts and on-camera/voice labels; clarified illustrative provenance; strengthened recap and reduced overlay coverage. A new exact preview and independent reviews are mandatory."
+}
