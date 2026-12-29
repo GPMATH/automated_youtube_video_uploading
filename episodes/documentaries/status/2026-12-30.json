@@ -1,19 +1,23 @@
 {
   "id": "2026-12-30",
   "title": "Why Deep-Sea Discoveries Don’t End When the Robot Surfaces",
-  "state": "preview_pending",
+  "state": "repair_preview_pending",
   "scheduled_local": "2026-12-30T19:00:00+02:00",
-  "duration_seconds": 295.6,
-  "preview_run_id": 52450734306,
+  "duration_seconds": 296.167,
+  "preview_run_id": 52452458392,
   "preflight": "PREFLIGHT_OK: no holds or warnings; 49 shots, 21 graphics, 8 exact hashed sources, 0 exact prior footage overlap",
-  "manifest_sha256": "119a32d9af1a80f64c287da7551a72b1ff16b0b18d01e24b525e24b61f55d249",
+  "manifest_sha256": "714c63ed25b939a46f455d34b8e9cf79f56f73c975319c4b8c7138ffd2b385b3",
   "preproduction_run_ids": [
     52449723245,
-    52450344825
+    52450344825,
+    52451744069
   ],
-  "repair_attempts": 1,
-  "technical_review": "pending actual exact preview",
-  "editorial_review": "pending actual exact preview",
-  "next_action": "Retrieve compact-editorial-review from exact preview, independently inspect, repair if necessary; no queue or upload before both approvals.",
-  "checked_at_utc": "2026-12-29T04:42:00Z"
+  "repair_attempts": 2,
+  "technical_review": "REDO on first preview; pending second exact preview",
+  "editorial_review": "REDO on first preview; pending second exact preview",
+  "next_action": "Obtain both independent approvals on repaired exact preview. If any remaining hard hold or exhausted repair, use a distinct eligible replacement only with exact approvals, otherwise hold and escalate to Operations.",
+  "checked_at_utc": "2026-12-29 04:56:19 UTC",
+  "previous_preview_run_id": 52450734306,
+  "previous_preview_sha256": "751e975e97c88385e7c450ba37671a9e9b7ab997b1011861652d49fc556d17b9",
+  "repair_summary": "Improved caption timing and narration clarity, removed original source watermark/caption and promo/voice-credit collisions, clarified illustrative context, revised recap cuts. No queue or upload."
 }
