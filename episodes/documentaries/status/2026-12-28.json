@@ -1,14 +1,14 @@
 {
   "id": "2026-12-28",
   "title": "The Underwater Waterfall That Left a Chemical Shoreline",
-  "state": "scheduled",
+  "state": "public",
   "video_id": "SIlftEmJVr4",
   "watch_url": "https://www.youtube.com/watch?v=SIlftEmJVr4",
   "publish_at": "2026-12-28T17:00:00Z",
   "scheduled_local": "2026-12-28T19:00:00+02:00",
   "duration_seconds": 344.588,
   "channel_id": "UCFl7kh850ws6CjGeU84ISdw",
-  "checked_at_utc": "2026-12-27 04:59:08 UTC",
+  "checked_at_utc": "2026-12-28T23:51:58.223629Z",
   "release_run_id": 52059707498,
   "receipt_artifact_id": 17955922951,
   "preview_run_id": 52058683533,
@@ -18,5 +18,9 @@
   "editorial_review": "APPROVED measured",
   "repair_attempts": 1,
   "warning": "16.6% within-documentary exact-footage overlap evaluated by the independent editorial reviewer as purposeful returns to evidence; no prior episode overlap.",
-  "next_action": "Verify public visibility after the authorized slot. Do not retry upload."
+  "next_action": "Monitor normally, do not retry upload.",
+  "observed_public_at_utc": "2026-12-28T23:51:58.223629Z",
+  "api_published_at_utc": "2026-12-28T17:00:21Z",
+  "channel_health_run_id": 52411911745,
+  "channel_health_artifact_id": 18097238658
 }
