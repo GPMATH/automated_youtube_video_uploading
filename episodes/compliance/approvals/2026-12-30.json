@@ -1,0 +1,23 @@
+{
+  "reviewer": "/root/editorial_reviewer",
+  "verdict": "APPROVED",
+  "issues": [],
+  "manifest_sha256": "20c71eece697410076338fcb8ddc5a1beb54533a54109e0476ac243d1674507f",
+  "preview_sha256": "a0ed3b096953e0b049fcc12c64f1a5065ea0b4924e7a6a587f66882f05d0e701",
+  "preview_run_id": 52453672463,
+  "checks": {
+    "original_research_and_commentary": true,
+    "rights_and_traceability": true,
+    "meaningful_visual_transformation": true,
+    "channel_variation_and_inventory": true,
+    "narration_and_delivery": true
+  },
+  "evidence": {
+    "original_research_and_commentary": "Independent research review: NOAA EX1903, Deep Discoverer/Seirios, 2017 Seamount D and lab/curation logs, NOAA 2021/2026 data pages, EX2606 official summary, Smithsonian Anthomastus sp. USNM1453844 dated Feb 18 2017, 388.96 m support the evidence-chain thesis. Maps, live context, physical material and archives have distinct evidentiary uses; 2026 nodule visual density is explicitly not chemical composition. Final script/claims match independently checked version; concrete application and distinction across expeditions form a new narrative rather than a compilation.",
+    "rights_and_traceability": "Independently checked each of eight exact NOAA asset SHA/URL pairs against preproduction inventory and permission/credit pages, including precise HD links and NOAA FAQ; no reservation detected. All six chapter file and voice byte hashes match exact final QC. Description credits/citations and separate-expedition disclosures retained. Kokoro af_bella Apache-2.0 fallback with narration disclosure. No source audio, music or watermark removal observed. Internal approval is not legal or YPP guarantee.",
+    "meaningful_visual_transformation": "Exact run review: all 25 timeline and two graphics sheets compared, 21 timeline and one graphics sheet identical to independently inspected previous render, reopened all changed sheets. 390 frames sampled on 2s grid plus boundaries/cues. 49 shots, longest 6.3s; 21 distinct graphics of 3 kinds, 202.915s. Substantive moments: 46.47s 19 dives map, 67.93s 7.6cm/3m, 78.47s two views, 94.83s Seamount D, 118.67s observation/sample/test, 134.30s provenance, 167.73s processing, 210.23s destinations, 224.07s Smithsonian record, 255.5s 12 dives/46,552 km², 264.63s 5125–5529m depth comparison, 274.73s visual limits, 286.6s recap. Final fixes verified at 53.57s conflicting lower-third removed, 194–196s genuine ROV recovery imagery, 198.97s 2017 workflow/other dives disclosure retained over fish, 199.73–200.60s former speaking head now actual seabed and 2026 credit at 200s, specimen prep at 203.57s. No new concern.",
+    "channel_variation_and_inventory": "Compared 13 earlier inventory entries (11 shorts/2 docs) and exact new preflight, zero holds. No exact cross-inventory footage overlap; 3.2% internal overlap. A patient process/evidence chain across different expeditions is distinct from earlier documentary subjects and short hooks; claims, structure and data-story visual treatment add new substance.",
+    "narration_and_delivery": "Six final exact ASR reports pass, no WER errors (including Seamount D), cue agreement 1, max offset .725s; LUFS -16.79 to -16.05, peak -2.84 to -1.31, max silence 1.15s. Consistent authorized af_bella voice, varied from prior am_michael; patient delivery designed for evidence chain. Measured independent fallback used exact timeline/graphics, ASR and signal, not direct continuous playback/listening; subjective timbre/intonation unverified."
+  },
+  "exceptions": []
+}
