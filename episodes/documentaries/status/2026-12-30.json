@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-30",
+  "title": "Why Deep-Sea Discoveries Don’t End When the Robot Surfaces",
+  "state": "preview_pending",
+  "scheduled_local": "2026-12-30T19:00:00+02:00",
+  "duration_seconds": 295.6,
+  "preview_run_id": 52450734306,
+  "preflight": "PREFLIGHT_OK: no holds or warnings; 49 shots, 21 graphics, 8 exact hashed sources, 0 exact prior footage overlap",
+  "manifest_sha256": "119a32d9af1a80f64c287da7551a72b1ff16b0b18d01e24b525e24b61f55d249",
+  "preproduction_run_ids": [
+    52449723245,
+    52450344825
+  ],
+  "repair_attempts": 1,
+  "technical_review": "pending actual exact preview",
+  "editorial_review": "pending actual exact preview",
+  "next_action": "Retrieve compact-editorial-review from exact preview, independently inspect, repair if necessary; no queue or upload before both approvals.",
+  "checked_at_utc": "2026-12-29T04:42:00Z"
+}
