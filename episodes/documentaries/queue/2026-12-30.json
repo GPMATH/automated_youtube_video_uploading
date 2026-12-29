@@ -1,0 +1,5137 @@
+{
+  "id": "2026-12-30",
+  "producer": "One Bolt Later Documentary Producer",
+  "title": "Why Deep-Sea Discoveries Don’t End When the Robot Surfaces",
+  "description": "A deep-sea picture is a starting point, not the whole answer. Explore how scientists connect maps, video, preserved rock and biological material to make observations testable after a dive. Separate expeditions and illustrative footage are credited; no image is claimed to show the cataloged specimen. AI-generated narration (Kokoro af_bella). No source audio or music.\n\nFootage credits:\nNOAA Ocean Exploration, Seascape Alaska — https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2306-gallery-media-dive15-zoom/\nNOAA Ocean Exploration, 2019 Southeastern U.S. Deep-sea Exploration — https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1907-dailyupdates-nov16-media-dive09-seafloor-eyes/\nNOAA Ocean Exploration, 2017 American Samoa — https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1702-sampling/\nNOAA Office of Ocean Exploration and Research, Windows to the Deep 2019 — https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-dailyupdates-value-value/\nNOAA Ocean Exploration, Northeast U.S. Canyons Expedition 2013 — https://oceanexplorer.noaa.gov/multimedia/edu-themes-seamounts-media-video-multimedia-ne-us-canyons/\nNOAA Ocean Exploration, 2026 American Samoa ROV + Mapping Exploration — https://oceanexplorer.noaa.gov/expedition/ex2606/\n\nResearch and usage references:\nhttps://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2306-gallery-media-dive15-zoom/\nhttps://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1907-dailyupdates-nov16-media-dive09-seafloor-eyes/\nhttps://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1702-sampling/\nhttps://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-dailyupdates-value-value/\nhttps://oceanexplorer.noaa.gov/multimedia/edu-themes-seamounts-media-video-multimedia-ne-us-canyons/\nhttps://oceanexplorer.noaa.gov/expedition/ex2606/\nhttps://oceanexplorer.noaa.gov/technology/subs-deep-discoverer/\nhttps://oceanexplorer.noaa.gov/technology/subs-seirios/\nhttps://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1702/logs/feb23/welcome.html\nhttps://oceanexplorer.noaa.gov/data/ex-sample-access/\nhttps://oceanexplorer.noaa.gov/okeanos/collaboration-tools/sampling/\nhttps://oceanexplorer.noaa.gov/expedition-feature/data-collected-on-okeanos-explorer/\nhttps://oceanexplorer.noaa.gov/expedition-feature/okeanos-ex2104-features-data-management/\nhttps://collections.si.edu/search/results.htm?fq=scientific_name%3A%22Anthomastus+sp.%22&q=%22Deep+Discoverer+ROV%3B+Okeanos+Explorer+R%2FV%22\nhttps://oceanexplorer.noaa.gov/faqs/\nhttps://huggingface.co/hexgrad/Kokoro-82M\nVideo courtesy of the NOAA Office of Ocean Exploration and Research, Windows to the Deep 2019.",
+  "original_contribution": "Connect separate expeditions into a traceable evidence-chain argument: live context, sample-specific evidence, curated records, and limits of visual estimates. Contrast actual 2017 Seamount D sampling and archived 2017 specimen data with the 2026 nodule fields; imagery is credited as distinct, not conflated. Original diagram sequences and quantitative depth comparison explain what each evidence type can and cannot establish.",
+  "narrative_arc": "Start from a real camera view and an unresolved classification question, follow the evidence from map to live observation to specimen to archive, then apply those distinct tests to the newer nodule field as a concrete payoff.",
+  "editorial": {
+    "topic": "Evidence chain in deep-sea mapping, imaging, sampling and specimen curation",
+    "hook_style": "Close observation followed by an unanswerable identification question",
+    "structure": "Process journey: image, map, specimen, laboratory, archive, applied case",
+    "visual_style": "data_story",
+    "narrator_id": "Kokoro-82M af_bella",
+    "delivery": "Patient, precise explanatory narration; curious opening, pause before distinctions, no sensationalized claims",
+    "thesis": "An observation becomes durable scientific evidence through complementary records. Maps locate the observation, live footage captures context, and curated physical material enables independent further tests.",
+    "claims": [
+      {
+        "claim": "Living imagery records morphology, behaviour and habitat, whereas physical samples can inform chemistry, age, origin, morphology, genetic and tissue analyses.",
+        "source_refs": [
+          "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1702/logs/feb23/welcome.html",
+          "https://oceanexplorer.noaa.gov/expedition-feature/data-collected-on-okeanos-explorer/",
+          "https://oceanexplorer.noaa.gov/expedition-feature/okeanos-ex2104-features-data-management/"
+        ]
+      },
+      {
+        "claim": "Windows to the Deep 2019 first leg mapped, second leg mapped and completed 19 ROV dives.",
+        "source_refs": [
+          "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-dailyupdates-value-value/"
+        ]
+      },
+      {
+        "claim": "Deep Discoverer can image a 3-inch organism from 10 feet; its two-body system supplies a wider contextual view.",
+        "source_refs": [
+          "https://oceanexplorer.noaa.gov/technology/subs-deep-discoverer/",
+          "https://oceanexplorer.noaa.gov/technology/subs-seirios/",
+          "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2306-gallery-media-dive15-zoom/"
+        ]
+      },
+      {
+        "claim": "In 2017 Seamount D in the eastern Samoan EEZ was sampled to support geological interpretation.",
+        "source_refs": [
+          "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1702-sampling/",
+          "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1702/logs/feb23/welcome.html"
+        ]
+      },
+      {
+        "claim": "For 2017 American Samoa, onboard scientists photographed specimens and supplied tentative identifications; coral and sponge material was preserved for classification, genetic and sometimes tissue analysis.",
+        "source_refs": [
+          "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1702/logs/feb23/welcome.html"
+        ]
+      },
+      {
+        "claim": "2017 biological specimens were archived at Smithsonian NMNH and geological samples sent to Oregon State University Marine Geology Repository; access to curated samples supports later inquiry.",
+        "source_refs": [
+          "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1702/logs/feb23/welcome.html",
+          "https://oceanexplorer.noaa.gov/data/ex-sample-access/",
+          "https://oceanexplorer.noaa.gov/okeanos/collaboration-tools/sampling/"
+        ]
+      },
+      {
+        "claim": "The Smithsonian catalog contains an example 2017 expedition coral specimen record, Anthomastus sp., collected February 18 at 388.96 m, USNM 1453844; it does not identify any animal shown in this documentary.",
+        "source_refs": [
+          "https://collections.si.edu/search/results.htm?fq=scientific_name%3A%22Anthomastus+sp.%22&q=%22Deep+Discoverer+ROV%3B+Okeanos+Explorer+R%2FV%22"
+        ]
+      },
+      {
+        "claim": "In 2026 NOAA mapped 46,552 square km and made 12 dives, including three nodule-field dives at 5,125–5,529 m, documenting nodule morphology, size and visual abundance.",
+        "source_refs": [
+          "https://oceanexplorer.noaa.gov/expedition/ex2606/"
+        ]
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "path": "episodes/documentaries/chapters/2026-12-30/01.json",
+      "sha256": "7985a91adf668274c5f2b20131fe806717bf77668e5ce0d9364f1a5eff3d660e"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-30/02.json",
+      "sha256": "04daa95073859eff9303e3fbfe5aa95f8fcba8dcab12032c0ab447c3d3618ea0"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-30/03.json",
+      "sha256": "271112d5126235cc957a15e9973dad020d44f2fc7b08ba6d322841d3890359a9"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-30/04.json",
+      "sha256": "610731b3288934c9cd16236183ee3660cf28e81ed2352bf9ade5b2d0f5be992c"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-30/05.json",
+      "sha256": "3101657a7e0f589b384d606cbc954cc9024b008fab3113bfee0629bd7ddd7e47"
+    },
+    {
+      "path": "episodes/documentaries/chapters/2026-12-30/06.json",
+      "sha256": "2fe08877a36de839d107f456e5adaa89d8bc4a1afb9af83e1e12c68156ce3363"
+    }
+  ],
+  "preproduction": {
+    "run_id": 52449723245,
+    "artifact_id": 18115277043,
+    "voice": "af_bella",
+    "engine": "Kokoro-82M",
+    "request": "episodes/documentaries/preproduction-requests/2026-12-30.json",
+    "narration_receipts": [
+      {
+        "chapter": 1,
+        "receipt_sha256": "a1e081d0cb7fb6174d38ec53ad922a9c0c81c944aab2bafe4dc2f0a290a2f871",
+        "voice_ogg_sha256": "719934a2ca086f0bdb42c3ee602f28f512d5cebcb12132712e4a1e6e861140bd"
+      },
+      {
+        "chapter": 2,
+        "receipt_sha256": "49d01bbe91dbc8fbe572e86661b64b950dd2c04c5918f19008dbd6c087446aac",
+        "voice_ogg_sha256": "de56b346c2c7a7bca3ec0d573bb4c1c3ac6e541aa76638e1163a1d89304d1190"
+      },
+      {
+        "chapter": 3,
+        "receipt_sha256": "254426022125c6c42bb235ecfd821161dee065c716b0ac05f260b49b1b62cd08",
+        "voice_ogg_sha256": "dc06975012a6d6f65425b3c966310d6cd5594f41ba0596b160ed9bc9531c854f"
+      },
+      {
+        "chapter": 4,
+        "receipt_sha256": "3e986d7d865ce3ff055fe8576d0ce98d7d34b2c396826b8de901bb214760f199",
+        "voice_ogg_sha256": "861a172b154da1699474fc1b9daf9f7f6bbd8296501cae5bd40aea183d71e8ad"
+      },
+      {
+        "chapter": 5,
+        "receipt_sha256": "d4721432eca8b3adaa46e1445db378b8a6930eace87cffb066c05859f884f262",
+        "voice_ogg_sha256": "8d23883fe240311678d2adb01e0eac10e858cbb3cb568cf6372aa6610cd770f7"
+      },
+      {
+        "chapter": 6,
+        "receipt_sha256": "88d09803d776f67d2bb9b2661facd50856f06b22cd8f6b34f9404af8c1155c3c",
+        "voice_ogg_sha256": "ce1212c37d8a9fd48a2952cfd07a20f933974a5f5eb25979781cf87f2989698c"
+      }
+    ],
+    "note": "Initial workflow produced all eight verified assets and chapters 1–5, and stopped when chapter six exceeded its duration cap; only chapter six narration was regenerated.",
+    "repair_voice": {
+      "run_id": 52450344825,
+      "artifact_id": 18114079287,
+      "chapter": 6,
+      "request": "episodes/documentaries/preproduction-requests/2026-12-30-repair1.json",
+      "receipt_sha256": "f4709f8cfdcad8d34ce59e01e60e768134971948e19fefb3ba9d16f8a654cefe",
+      "voice_ogg_sha256": "52cd085e0ff5a504ec0f7511a69dafa241b08a6ae98f3b07d3877c39f9b97acd"
+    },
+    "second_repair": {
+      "run_id": 52451744069,
+      "artifact_id": 18114944983,
+      "request": "episodes/documentaries/preproduction-requests/2026-12-30-repair2.json",
+      "chapters": [
+        2,
+        6
+      ],
+      "mastering": [
+        {
+          "chapter": 2,
+          "raw_ogg_sha256": "de56b346c2c7a7bca3ec0d573bb4c1c3ac6e541aa76638e1163a1d89304d1190",
+          "mastered_ogg_sha256": "3bd1de5b836ad92cc41330e6567542566b4dde71b8a2990d4b965fdd3400f9ee",
+          "processing": "Local FFmpeg compressor/loudness/limiter; consistent voice, no music/source audio."
+        },
+        {
+          "chapter": 6,
+          "raw_ogg_sha256": "ce1212c37d8a9fd48a2952cfd07a20f933974a5f5eb25979781cf87f2989698c",
+          "mastered_ogg_sha256": "0360ef8c2f45ece906cef37a6b960162489b6223067aadeaec89012787bc9ba9",
+          "processing": "Local FFmpeg compressor/loudness/limiter; consistent voice, no music/source audio."
+        }
+      ]
+    }
+  },
+  "repair_note": "Second repair: revised chapters 2/6 for narrator pronunciation and number clarity; unchanged factual content preserved with equivalent numeral and US spelling display. Rebalanced and ASR-aligned captions in unchanged narration chapters; mastered revised audio. Removed source promo, watermark collisions, map-label conflicts and on-camera/voice labels; clarified illustrative provenance; strengthened recap and reduced overlay coverage. A new exact preview and independent reviews are mandatory. Final exact-preview repair (second reviewed-draft revision; initial preproduction-only narration length adjustment preceded first completed draft): advance 2019 ship/ROV cut and sample-handling insert to clean source portions, replace ch5 map overlap with deck/coral B-roll. Earlier audio, diagrams and captions preserved. Review the new exact preview; no further repair of this candidate if it fails.",
+  "review": {
+    "reviewer": "Independent Technical Reviewer (/root/technical_reviewer)",
+    "verdict": "APPROVED",
+    "issues": [],
+    "manifest_sha256": "20c71eece697410076338fcb8ddc5a1beb54533a54109e0476ac243d1674507f",
+    "preview_sha256": "a0ed3b096953e0b049fcc12c64f1a5065ea0b4924e7a6a587f66882f05d0e701",
+    "preview_run_id": 52453672463,
+    "review_mode": "measured",
+    "checks": {
+      "facts_and_context": true,
+      "commercial_rights_and_attribution": true,
+      "original_story_and_pacing": true,
+      "caption_and_visual_quality": true,
+      "audio_quality": true,
+      "title_description_and_disclosure": true,
+      "originality_and_inventory": true,
+      "advertiser_safety": true,
+      "chapter_transitions": true,
+      "watched_full_preview": false,
+      "listened_full_audio": false
+    },
+    "visual_evidence": {
+      "full_decode": true,
+      "all_shots_cues_and_transitions_inspected": true,
+      "frames_inspected": 390,
+      "preview_sha256": "a0ed3b096953e0b049fcc12c64f1a5065ea0b4924e7a6a587f66882f05d0e701",
+      "method": "Independent reviewer inspected all 390 full-timeline frames in preceding exact pack, compared final all 27 JPEGs byte-for-byte, newly inspected changed timeline sheets 05/06/16/17 and graphics 01; all remaining sheets identical. Full decode; each shot in/mid/out, cue, graphic, chapter transition, 2s grid, start/end represented. Corrected prior three issues. No direct playback/headphone listening possible; minor isolated single cut-frame credit, tiny text/bright-scene credit contrast and montage opening nonblocking."
+    },
+    "chapter_audio_evidence": [
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "5771678a5d61a6e1b8389a8230b6ac50288a88ec8b0286a334bf7a0b32d1c0a9",
+        "preview_sha256": "147e05467204cad96303b3a6054e39ec4a5705b6761d7034366629f742b09cc9",
+        "voice_sha256": "719934a2ca086f0bdb42c3ee602f28f512d5cebcb12132712e4a1e6e861140bd",
+        "script_wer": 0.0,
+        "caption_match_fraction": 1.0,
+        "max_caption_offset_seconds": 0.1,
+        "min_cue_match_fraction": 1.0,
+        "signal": {
+          "lufs": -16.78,
+          "true_peak_dbfs": -1.37,
+          "longest_silence_s": 1.05,
+          "duration_s": 41.4506875
+        },
+        "transcript": "Look closely at this creature on the ocean floor. You can see its shape, its color, and perhaps what it is doing. A camera can reveal an animal alive in its own habitat. But try answering a different question. Is it the same species as an almost identical animal on another seamount? Or was the rock underneath it formed by a volcano? Those questions may require evidence the picture alone cannot supply. Today, follow the journey from seeing something extraordinary to establishing what it actually is. The crucial instrument turns out to be the combination of several very different kinds of evidence.",
+        "segments": [
+          {
+            "text": " Look closely at this creature on the ocean floor.",
+            "start": 0.0,
+            "end": 2.66,
+            "avg_logprob": -0.22623583826483512,
+            "words": [
+              {
+                "word": " Look",
+                "start": 0.0,
+                "end": 0.52,
+                "probability": 0.7570399641990662
+              },
+              {
+                "word": " closely",
+                "start": 0.52,
+                "end": 0.9,
+                "probability": 0.996303915977478
+              },
+              {
+                "word": " at",
+                "start": 0.9,
+                "end": 1.1,
+                "probability": 0.997786283493042
+              },
+              {
+                "word": " this",
+                "start": 1.1,
+                "end": 1.26,
+                "probability": 0.9965404868125916
+              },
+              {
+                "word": " creature",
+                "start": 1.26,
+                "end": 1.6,
+                "probability": 0.9970352649688721
+              },
+              {
+                "word": " on",
+                "start": 1.6,
+                "end": 1.88,
+                "probability": 0.9900202751159668
+              },
+              {
+                "word": " the",
+                "start": 1.88,
+                "end": 1.98,
+                "probability": 0.9993755221366882
+              },
+              {
+                "word": " ocean",
+                "start": 1.98,
+                "end": 2.28,
+                "probability": 0.9967235922813416
+              },
+              {
+                "word": " floor.",
+                "start": 2.28,
+                "end": 2.66,
+                "probability": 0.9982631802558899
+              }
+            ]
+          },
+          {
+            "text": " You can see its shape, its color, and perhaps what it is doing.",
+            "start": 3.52,
+            "end": 7.02,
+            "avg_logprob": -0.22623583826483512,
+            "words": [
+              {
+                "word": " You",
+                "start": 3.52,
+                "end": 3.92,
+                "probability": 0.9903315305709839
+              },
+              {
+                "word": " can",
+                "start": 3.92,
+                "end": 4.06,
+                "probability": 0.9987686276435852
+              },
+              {
+                "word": " see",
+                "start": 4.06,
+                "end": 4.28,
+                "probability": 0.9988595247268677
+              },
+              {
+                "word": " its",
+                "start": 4.28,
+                "end": 4.48,
+                "probability": 0.9800372123718262
+              },
+              {
+                "word": " shape,",
+                "start": 4.48,
+                "end": 4.82,
+                "probability": 0.9990882873535156
+              },
+              {
+                "word": " its",
+                "start": 5.08,
+                "end": 5.24,
+                "probability": 0.9797931909561157
+              },
+              {
+                "word": " color,",
+                "start": 5.24,
+                "end": 5.52,
+                "probability": 0.9573682546615601
+              },
+              {
+                "word": " and",
+                "start": 5.82,
+                "end": 5.98,
+                "probability": 0.9983404874801636
+              },
+              {
+                "word": " perhaps",
+                "start": 5.98,
+                "end": 6.24,
+                "probability": 0.9726008176803589
+              },
+              {
+                "word": " what",
+                "start": 6.24,
+                "end": 6.48,
+                "probability": 0.9835464954376221
+              },
+              {
+                "word": " it",
+                "start": 6.48,
+                "end": 6.58,
+                "probability": 0.9952297210693359
+              },
+              {
+                "word": " is",
+                "start": 6.58,
+                "end": 6.72,
+                "probability": 0.9971559047698975
+              },
+              {
+                "word": " doing.",
+                "start": 6.72,
+                "end": 7.02,
+                "probability": 0.9993674159049988
+              }
+            ]
+          },
+          {
+            "text": " A camera can reveal an animal alive in its own habitat.",
+            "start": 8.06,
+            "end": 11.48,
+            "avg_logprob": -0.22623583826483512,
+            "words": [
+              {
+                "word": " A",
+                "start": 8.06,
+                "end": 8.26,
+                "probability": 0.9895044565200806
+              },
+              {
+                "word": " camera",
+                "start": 8.26,
+                "end": 8.56,
+                "probability": 0.9946421384811401
+              },
+              {
+                "word": " can",
+                "start": 8.56,
+                "end": 8.84,
+                "probability": 0.9992908239364624
+              },
+              {
+                "word": " reveal",
+                "start": 8.84,
+                "end": 9.14,
+                "probability": 0.9982244372367859
+              },
+              {
+                "word": " an",
+                "start": 9.14,
+                "end": 9.36,
+                "probability": 0.9968806505203247
+              },
+              {
+                "word": " animal",
+                "start": 9.36,
+                "end": 9.74,
+                "probability": 0.9991515874862671
+              },
+              {
+                "word": " alive",
+                "start": 9.74,
+                "end": 10.14,
+                "probability": 0.996607780456543
+              },
+              {
+                "word": " in",
+                "start": 10.14,
+                "end": 10.62,
+                "probability": 0.8451321721076965
+              },
+              {
+                "word": " its",
+                "start": 10.62,
+                "end": 10.74,
+                "probability": 0.9962277412414551
+              },
+              {
+                "word": " own",
+                "start": 10.74,
+                "end": 10.98,
+                "probability": 0.99945467710495
+              },
+              {
+                "word": " habitat.",
+                "start": 10.98,
+                "end": 11.48,
+                "probability": 0.9980411529541016
+              }
+            ]
+          },
+          {
+            "text": " But try answering a different question.",
+            "start": 12.52,
+            "end": 14.34,
+            "avg_logprob": -0.22623583826483512,
+            "words": [
+              {
+                "word": " But",
+                "start": 12.52,
+                "end": 12.74,
+                "probability": 0.9852989912033081
+              },
+              {
+                "word": " try",
+                "start": 12.74,
+                "end": 13.0,
+                "probability": 0.9849756360054016
+              },
+              {
+                "word": " answering",
+                "start": 13.0,
+                "end": 13.48,
+                "probability": 0.9977905750274658
+              },
+              {
+                "word": " a",
+                "start": 13.48,
+                "end": 13.68,
+                "probability": 0.9992102384567261
+              },
+              {
+                "word": " different",
+                "start": 13.68,
+                "end": 13.9,
+                "probability": 0.9994404911994934
+              },
+              {
+                "word": " question.",
+                "start": 13.9,
+                "end": 14.34,
+                "probability": 0.9992214441299438
+              }
+            ]
+          },
+          {
+            "text": " Is it the same species as an almost identical animal on another seamount?",
+            "start": 15.2,
+            "end": 19.76,
+            "avg_logprob": -0.22623583826483512,
+            "words": [
+              {
+                "word": " Is",
+                "start": 15.2,
+                "end": 15.6,
+                "probability": 0.9705458283424377
+              },
+              {
+                "word": " it",
+                "start": 15.6,
+                "end": 15.72,
+                "probability": 0.9974051117897034
+              },
+              {
+                "word": " the",
+                "start": 15.72,
+                "end": 15.88,
+                "probability": 0.9993159770965576
+              },
+              {
+                "word": " same",
+                "start": 15.88,
+                "end": 16.12,
+                "probability": 0.9998273849487305
+              },
+              {
+                "word": " species",
+                "start": 16.12,
+                "end": 16.62,
+                "probability": 0.9996057152748108
+              },
+              {
+                "word": " as",
+                "start": 16.62,
+                "end": 17.24,
+                "probability": 0.9762589931488037
+              },
+              {
+                "word": " an",
+                "start": 17.24,
+                "end": 17.36,
+                "probability": 0.9952097535133362
+              },
+              {
+                "word": " almost",
+                "start": 17.36,
+                "end": 17.7,
+                "probability": 0.9990772008895874
+              },
+              {
+                "word": " identical",
+                "start": 17.7,
+                "end": 18.18,
+                "probability": 0.97577965259552
+              },
+              {
+                "word": " animal",
+                "start": 18.18,
+                "end": 18.68,
+                "probability": 0.9992076754570007
+              },
+              {
+                "word": " on",
+                "start": 18.68,
+                "end": 18.94,
+                "probability": 0.9968758821487427
+              },
+              {
+                "word": " another",
+                "start": 18.94,
+                "end": 19.24,
+                "probability": 0.9989294409751892
+              },
+              {
+                "word": " seamount?",
+                "start": 19.24,
+                "end": 19.76,
+                "probability": 0.9562569856643677
+              }
+            ]
+          },
+          {
+            "text": " Or was the rock underneath it formed by a volcano?",
+            "start": 20.76,
+            "end": 23.02,
+            "avg_logprob": -0.22623583826483512,
+            "words": [
+              {
+                "word": " Or",
+                "start": 20.76,
+                "end": 21.04,
+                "probability": 0.9844962358474731
+              },
+              {
+                "word": " was",
+                "start": 21.04,
+                "end": 21.2,
+                "probability": 0.9715425372123718
+              },
+              {
+                "word": " the",
+                "start": 21.2,
+                "end": 21.36,
+                "probability": 0.998430073261261
+              },
+              {
+                "word": " rock",
+                "start": 21.36,
+                "end": 21.54,
+                "probability": 0.9966408014297485
+              },
+              {
+                "word": " underneath",
+                "start": 21.54,
+                "end": 21.9,
+                "probability": 0.9943721294403076
+              },
+              {
+                "word": " it",
+                "start": 21.9,
+                "end": 22.14,
+                "probability": 0.9978393316268921
+              },
+              {
+                "word": " formed",
+                "start": 22.14,
+                "end": 22.34,
+                "probability": 0.9974297881126404
+              },
+              {
+                "word": " by",
+                "start": 22.34,
+                "end": 22.58,
+                "probability": 0.9995225667953491
+              },
+              {
+                "word": " a",
+                "start": 22.58,
+                "end": 22.68,
+                "probability": 0.9987454414367676
+              },
+              {
+                "word": " volcano?",
+                "start": 22.68,
+                "end": 23.02,
+                "probability": 0.997593343257904
+              }
+            ]
+          },
+          {
+            "text": " Those questions may require evidence the picture alone cannot supply.",
+            "start": 24.24,
+            "end": 28.34,
+            "avg_logprob": -0.22623583826483512,
+            "words": [
+              {
+                "word": " Those",
+                "start": 24.24,
+                "end": 24.64,
+                "probability": 0.9921293258666992
+              },
+              {
+                "word": " questions",
+                "start": 24.64,
+                "end": 25.1,
+                "probability": 0.9995716214179993
+              },
+              {
+                "word": " may",
+                "start": 25.1,
+                "end": 25.66,
+                "probability": 0.9969732761383057
+              },
+              {
+                "word": " require",
+                "start": 25.66,
+                "end": 26.12,
+                "probability": 0.9995021820068359
+              },
+              {
+                "word": " evidence",
+                "start": 26.12,
+                "end": 26.56,
+                "probability": 0.9995039701461792
+              },
+              {
+                "word": " the",
+                "start": 26.56,
+                "end": 26.78,
+                "probability": 0.9785462021827698
+              },
+              {
+                "word": " picture",
+                "start": 26.78,
+                "end": 27.08,
+                "probability": 0.9986409544944763
+              },
+              {
+                "word": " alone",
+                "start": 27.08,
+                "end": 27.42,
+                "probability": 0.9989107847213745
+              },
+              {
+                "word": " cannot",
+                "start": 27.42,
+                "end": 27.8,
+                "probability": 0.9873250722885132
+              },
+              {
+                "word": " supply.",
+                "start": 27.8,
+                "end": 28.34,
+                "probability": 0.9988534450531006
+              }
+            ]
+          },
+          {
+            "text": " Today, follow the journey from seeing something extraordinary to establishing what it actually is.",
+            "start": 29.04,
+            "end": 34.76,
+            "avg_logprob": -0.17258558226259132,
+            "words": [
+              {
+                "word": " Today,",
+                "start": 29.04,
+                "end": 29.72,
+                "probability": 0.7200042009353638
+              },
+              {
+                "word": " follow",
+                "start": 30.1,
+                "end": 30.38,
+                "probability": 0.9940740466117859
+              },
+              {
+                "word": " the",
+                "start": 30.38,
+                "end": 30.6,
+                "probability": 0.9980265498161316
+              },
+              {
+                "word": " journey",
+                "start": 30.6,
+                "end": 30.86,
+                "probability": 0.9972482323646545
+              },
+              {
+                "word": " from",
+                "start": 30.86,
+                "end": 31.12,
+                "probability": 0.9973836541175842
+              },
+              {
+                "word": " seeing",
+                "start": 31.12,
+                "end": 31.4,
+                "probability": 0.9954871535301208
+              },
+              {
+                "word": " something",
+                "start": 31.4,
+                "end": 31.78,
+                "probability": 0.9989583492279053
+              },
+              {
+                "word": " extraordinary",
+                "start": 31.78,
+                "end": 32.48,
+                "probability": 0.9979779124259949
+              },
+              {
+                "word": " to",
+                "start": 32.48,
+                "end": 33.04,
+                "probability": 0.8540533185005188
+              },
+              {
+                "word": " establishing",
+                "start": 33.04,
+                "end": 33.54,
+                "probability": 0.9978929162025452
+              },
+              {
+                "word": " what",
+                "start": 33.54,
+                "end": 33.88,
+                "probability": 0.9984791874885559
+              },
+              {
+                "word": " it",
+                "start": 33.88,
+                "end": 33.98,
+                "probability": 0.9949374198913574
+              },
+              {
+                "word": " actually",
+                "start": 33.98,
+                "end": 34.32,
+                "probability": 0.9986733198165894
+              },
+              {
+                "word": " is.",
+                "start": 34.32,
+                "end": 34.76,
+                "probability": 0.9988670349121094
+              }
+            ]
+          },
+          {
+            "text": " The crucial instrument turns out to be the combination of several very different kinds of evidence.",
+            "start": 35.62,
+            "end": 40.7,
+            "avg_logprob": -0.17258558226259132,
+            "words": [
+              {
+                "word": " The",
+                "start": 35.62,
+                "end": 35.86,
+                "probability": 0.9922053217887878
+              },
+              {
+                "word": " crucial",
+                "start": 35.86,
+                "end": 36.18,
+                "probability": 0.8833352327346802
+              },
+              {
+                "word": " instrument",
+                "start": 36.18,
+                "end": 36.7,
+                "probability": 0.9982326030731201
+              },
+              {
+                "word": " turns",
+                "start": 36.7,
+                "end": 37.28,
+                "probability": 0.9962491393089294
+              },
+              {
+                "word": " out",
+                "start": 37.28,
+                "end": 37.54,
+                "probability": 0.9986032843589783
+              },
+              {
+                "word": " to",
+                "start": 37.54,
+                "end": 37.7,
+                "probability": 0.9984830021858215
+              },
+              {
+                "word": " be",
+                "start": 37.7,
+                "end": 37.8,
+                "probability": 0.9991583824157715
+              },
+              {
+                "word": " the",
+                "start": 37.8,
+                "end": 37.94,
+                "probability": 0.9921320080757141
+              },
+              {
+                "word": " combination",
+                "start": 37.94,
+                "end": 38.38,
+                "probability": 0.9990785121917725
+              },
+              {
+                "word": " of",
+                "start": 38.38,
+                "end": 38.78,
+                "probability": 0.9990047812461853
+              },
+              {
+                "word": " several",
+                "start": 38.78,
+                "end": 39.18,
+                "probability": 0.9990672469139099
+              },
+              {
+                "word": " very",
+                "start": 39.18,
+                "end": 39.48,
+                "probability": 0.9660231471061707
+              },
+              {
+                "word": " different",
+                "start": 39.48,
+                "end": 39.92,
+                "probability": 0.9983114004135132
+              },
+              {
+                "word": " kinds",
+                "start": 39.92,
+                "end": 40.18,
+                "probability": 0.9975964426994324
+              },
+              {
+                "word": " of",
+                "start": 40.18,
+                "end": 40.36,
+                "probability": 0.9994131326675415
+              },
+              {
+                "word": " evidence.",
+                "start": 40.36,
+                "end": 40.7,
+                "probability": 0.9990124702453613
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "Look closely at this creature on the ocean\nfloor.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "You can see its shape, its color, and perhaps\nwhat it is doing.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "A camera can reveal an animal alive in its own\nhabitat.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "But try answering a different question.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Is it the same species as an almost identical\nanimal on another seamount?",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Or was the rock underneath it formed by a\nvolcano?",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Those questions may require evidence the\npicture alone cannot supply.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Today, follow the journey from seeing\nsomething",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.1
+          },
+          {
+            "text": "extraordinary to establishing what it actually\nis.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The crucial instrument turns out to be the\ncombination",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.1
+          },
+          {
+            "text": "of several very different kinds of evidence.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      },
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "0c4362f985ed3d2d86443956f4ba3a6a411b79f920174d64ce9ca3aaf322e7d7",
+        "preview_sha256": "ef668daf8c1ec8430162f82d5eab7dee470b5b557b8e3ad3975bf851fa3b3a14",
+        "voice_sha256": "3bd1de5b836ad92cc41330e6567542566b4dde71b8a2990d4b965fdd3400f9ee",
+        "script_wer": 0.0,
+        "caption_match_fraction": 1.0,
+        "max_caption_offset_seconds": 0.546,
+        "min_cue_match_fraction": 1.0,
+        "signal": {
+          "lufs": -16.05,
+          "true_peak_dbfs": -2.42,
+          "longest_silence_s": 1.1,
+          "duration_s": 48.32
+        },
+        "transcript": "Before a robot reaches the bottom, scientists can survey the terrain. In 2019, NOAA's exploration ship mapped deep water off the southeastern United States. The next leg combined mapping with 19 robot trips to the seafloor. A map helps reveal where to look, not everything living there. At the bottom, close images give the team additional information. The robot deep discoverer can zoom in on a 3-inch organism from 10 feet away. A wider view from its companion vehicle places that detail in its surroundings. A close view and a landscape view answer different questions. Together, they help scientists decide which observations deserve a closer investigation.",
+        "segments": [
+          {
+            "text": " Before a robot reaches the bottom, scientists can survey the terrain.",
+            "start": 0.0,
+            "end": 4.1,
+            "avg_logprob": -0.07315881458329565,
+            "words": [
+              {
+                "word": " Before",
+                "start": 0.0,
+                "end": 0.62,
+                "probability": 0.6840348243713379
+              },
+              {
+                "word": " a",
+                "start": 0.62,
+                "end": 0.8,
+                "probability": 0.9838472008705139
+              },
+              {
+                "word": " robot",
+                "start": 0.8,
+                "end": 1.08,
+                "probability": 0.9949871301651001
+              },
+              {
+                "word": " reaches",
+                "start": 1.08,
+                "end": 1.44,
+                "probability": 0.995284378528595
+              },
+              {
+                "word": " the",
+                "start": 1.44,
+                "end": 1.64,
+                "probability": 0.9987174272537231
+              },
+              {
+                "word": " bottom,",
+                "start": 1.64,
+                "end": 1.98,
+                "probability": 0.9985128045082092
+              },
+              {
+                "word": " scientists",
+                "start": 2.52,
+                "end": 2.86,
+                "probability": 0.9864930510520935
+              },
+              {
+                "word": " can",
+                "start": 2.86,
+                "end": 3.18,
+                "probability": 0.9987465143203735
+              },
+              {
+                "word": " survey",
+                "start": 3.18,
+                "end": 3.54,
+                "probability": 0.9849680066108704
+              },
+              {
+                "word": " the",
+                "start": 3.54,
+                "end": 3.74,
+                "probability": 0.9987682700157166
+              },
+              {
+                "word": " terrain.",
+                "start": 3.74,
+                "end": 4.1,
+                "probability": 0.998742401599884
+              }
+            ]
+          },
+          {
+            "text": " In 2019, NOAA's exploration ship mapped deep water off the southeastern United States.",
+            "start": 5.32,
+            "end": 11.36,
+            "avg_logprob": -0.07315881458329565,
+            "words": [
+              {
+                "word": " In",
+                "start": 5.32,
+                "end": 5.42,
+                "probability": 0.9838902354240417
+              },
+              {
+                "word": " 2019,",
+                "start": 5.42,
+                "end": 6.12,
+                "probability": 0.9953224062919617
+              },
+              {
+                "word": " NOAA's",
+                "start": 6.8,
+                "end": 7.38,
+                "probability": 0.9251303374767303
+              },
+              {
+                "word": " exploration",
+                "start": 7.38,
+                "end": 7.9,
+                "probability": 0.9444329142570496
+              },
+              {
+                "word": " ship",
+                "start": 7.9,
+                "end": 8.42,
+                "probability": 0.9952190518379211
+              },
+              {
+                "word": " mapped",
+                "start": 8.42,
+                "end": 8.84,
+                "probability": 0.9763231873512268
+              },
+              {
+                "word": " deep",
+                "start": 8.84,
+                "end": 9.1,
+                "probability": 0.995872437953949
+              },
+              {
+                "word": " water",
+                "start": 9.1,
+                "end": 9.46,
+                "probability": 0.9943549633026123
+              },
+              {
+                "word": " off",
+                "start": 9.46,
+                "end": 9.74,
+                "probability": 0.9917885661125183
+              },
+              {
+                "word": " the",
+                "start": 9.74,
+                "end": 9.92,
+                "probability": 0.9840413331985474
+              },
+              {
+                "word": " southeastern",
+                "start": 9.92,
+                "end": 10.3,
+                "probability": 0.8754797577857971
+              },
+              {
+                "word": " United",
+                "start": 10.3,
+                "end": 10.78,
+                "probability": 0.9940113425254822
+              },
+              {
+                "word": " States.",
+                "start": 10.78,
+                "end": 11.36,
+                "probability": 0.9973503351211548
+              }
+            ]
+          },
+          {
+            "text": " The next leg combined mapping with 19 robot trips to the seafloor.",
+            "start": 12.36,
+            "end": 16.46,
+            "avg_logprob": -0.07315881458329565,
+            "words": [
+              {
+                "word": " The",
+                "start": 12.36,
+                "end": 12.52,
+                "probability": 0.9929682612419128
+              },
+              {
+                "word": " next",
+                "start": 12.52,
+                "end": 12.74,
+                "probability": 0.9952806830406189
+              },
+              {
+                "word": " leg",
+                "start": 12.74,
+                "end": 13.04,
+                "probability": 0.9980213642120361
+              },
+              {
+                "word": " combined",
+                "start": 13.04,
+                "end": 13.68,
+                "probability": 0.8653599619865417
+              },
+              {
+                "word": " mapping",
+                "start": 13.68,
+                "end": 14.18,
+                "probability": 0.9913130402565002
+              },
+              {
+                "word": " with",
+                "start": 14.18,
+                "end": 14.44,
+                "probability": 0.9904980063438416
+              },
+              {
+                "word": " 19",
+                "start": 14.44,
+                "end": 14.94,
+                "probability": 0.930226743221283
+              },
+              {
+                "word": " robot",
+                "start": 14.94,
+                "end": 15.4,
+                "probability": 0.9852169156074524
+              },
+              {
+                "word": " trips",
+                "start": 15.4,
+                "end": 15.66,
+                "probability": 0.9980946183204651
+              },
+              {
+                "word": " to",
+                "start": 15.66,
+                "end": 15.9,
+                "probability": 0.9990611672401428
+              },
+              {
+                "word": " the",
+                "start": 15.9,
+                "end": 16.02,
+                "probability": 0.9992383718490601
+              },
+              {
+                "word": " seafloor.",
+                "start": 16.02,
+                "end": 16.46,
+                "probability": 0.9349164962768555
+              }
+            ]
+          },
+          {
+            "text": " A map helps reveal where to look, not everything living there.",
+            "start": 17.48,
+            "end": 20.84,
+            "avg_logprob": -0.07315881458329565,
+            "words": [
+              {
+                "word": " A",
+                "start": 17.48,
+                "end": 17.66,
+                "probability": 0.9925820827484131
+              },
+              {
+                "word": " map",
+                "start": 17.66,
+                "end": 17.88,
+                "probability": 0.9990286827087402
+              },
+              {
+                "word": " helps",
+                "start": 17.88,
+                "end": 18.18,
+                "probability": 0.9968746900558472
+              },
+              {
+                "word": " reveal",
+                "start": 18.18,
+                "end": 18.52,
+                "probability": 0.9914031624794006
+              },
+              {
+                "word": " where",
+                "start": 18.52,
+                "end": 18.76,
+                "probability": 0.9984923601150513
+              },
+              {
+                "word": " to",
+                "start": 18.76,
+                "end": 18.88,
+                "probability": 0.9990504384040833
+              },
+              {
+                "word": " look,",
+                "start": 18.88,
+                "end": 19.18,
+                "probability": 0.9994100332260132
+              },
+              {
+                "word": " not",
+                "start": 19.5,
+                "end": 19.72,
+                "probability": 0.9974800944328308
+              },
+              {
+                "word": " everything",
+                "start": 19.72,
+                "end": 20.14,
+                "probability": 0.9982168078422546
+              },
+              {
+                "word": " living",
+                "start": 20.14,
+                "end": 20.4,
+                "probability": 0.99800044298172
+              },
+              {
+                "word": " there.",
+                "start": 20.4,
+                "end": 20.84,
+                "probability": 0.9984198808670044
+              }
+            ]
+          },
+          {
+            "text": " At the bottom, close images give the team additional information.",
+            "start": 21.74,
+            "end": 25.26,
+            "avg_logprob": -0.07315881458329565,
+            "words": [
+              {
+                "word": " At",
+                "start": 21.74,
+                "end": 21.96,
+                "probability": 0.9954065084457397
+              },
+              {
+                "word": " the",
+                "start": 21.96,
+                "end": 22.06,
+                "probability": 0.9997817873954773
+              },
+              {
+                "word": " bottom,",
+                "start": 22.06,
+                "end": 22.44,
+                "probability": 0.9998362064361572
+              },
+              {
+                "word": " close",
+                "start": 22.82,
+                "end": 23.06,
+                "probability": 0.998336136341095
+              },
+              {
+                "word": " images",
+                "start": 23.06,
+                "end": 23.44,
+                "probability": 0.9988341927528381
+              },
+              {
+                "word": " give",
+                "start": 23.44,
+                "end": 23.72,
+                "probability": 0.9956033229827881
+              },
+              {
+                "word": " the",
+                "start": 23.72,
+                "end": 23.88,
+                "probability": 0.9993935823440552
+              },
+              {
+                "word": " team",
+                "start": 23.88,
+                "end": 24.18,
+                "probability": 0.9981227517127991
+              },
+              {
+                "word": " additional",
+                "start": 24.18,
+                "end": 24.62,
+                "probability": 0.9980266690254211
+              },
+              {
+                "word": " information.",
+                "start": 24.62,
+                "end": 25.26,
+                "probability": 0.9996886253356934
+              }
+            ]
+          },
+          {
+            "text": " The robot deep discoverer can zoom in on a 3-inch organism from 10 feet away.",
+            "start": 26.26,
+            "end": 31.26,
+            "avg_logprob": -0.09657424265768991,
+            "words": [
+              {
+                "word": " The",
+                "start": 26.2,
+                "end": 26.54,
+                "probability": 0.7784930467605591
+              },
+              {
+                "word": " robot",
+                "start": 26.54,
+                "end": 26.9,
+                "probability": 0.9321833252906799
+              },
+              {
+                "word": " deep",
+                "start": 26.9,
+                "end": 27.18,
+                "probability": 0.19869039952754974
+              },
+              {
+                "word": " discoverer",
+                "start": 27.18,
+                "end": 27.84,
+                "probability": 0.7746671537558237
+              },
+              {
+                "word": " can",
+                "start": 27.84,
+                "end": 28.2,
+                "probability": 0.9794577360153198
+              },
+              {
+                "word": " zoom",
+                "start": 28.2,
+                "end": 28.46,
+                "probability": 0.995712161064148
+              },
+              {
+                "word": " in",
+                "start": 28.46,
+                "end": 28.72,
+                "probability": 0.9790905714035034
+              },
+              {
+                "word": " on",
+                "start": 28.72,
+                "end": 28.88,
+                "probability": 0.9951567053794861
+              },
+              {
+                "word": " a",
+                "start": 28.88,
+                "end": 29.02,
+                "probability": 0.9918387532234192
+              },
+              {
+                "word": " 3",
+                "start": 29.02,
+                "end": 29.28,
+                "probability": 0.560453474521637
+              },
+              {
+                "word": "-inch",
+                "start": 29.28,
+                "end": 29.44,
+                "probability": 0.8069582879543304
+              },
+              {
+                "word": " organism",
+                "start": 29.44,
+                "end": 30.06,
+                "probability": 0.9958943128585815
+              },
+              {
+                "word": " from",
+                "start": 30.06,
+                "end": 30.4,
+                "probability": 0.9941787719726562
+              },
+              {
+                "word": " 10",
+                "start": 30.4,
+                "end": 30.7,
+                "probability": 0.9146367907524109
+              },
+              {
+                "word": " feet",
+                "start": 30.7,
+                "end": 30.9,
+                "probability": 0.946792483329773
+              },
+              {
+                "word": " away.",
+                "start": 30.9,
+                "end": 31.26,
+                "probability": 0.9975874423980713
+              }
+            ]
+          },
+          {
+            "text": " A wider view from its companion vehicle places that detail in its surroundings.",
+            "start": 32.4,
+            "end": 36.76,
+            "avg_logprob": -0.09657424265768991,
+            "words": [
+              {
+                "word": " A",
+                "start": 32.4,
+                "end": 32.54,
+                "probability": 0.985752284526825
+              },
+              {
+                "word": " wider",
+                "start": 32.54,
+                "end": 32.82,
+                "probability": 0.99334716796875
+              },
+              {
+                "word": " view",
+                "start": 32.82,
+                "end": 33.16,
+                "probability": 0.9980804920196533
+              },
+              {
+                "word": " from",
+                "start": 33.16,
+                "end": 33.42,
+                "probability": 0.9955828785896301
+              },
+              {
+                "word": " its",
+                "start": 33.42,
+                "end": 33.56,
+                "probability": 0.9781237244606018
+              },
+              {
+                "word": " companion",
+                "start": 33.56,
+                "end": 34.04,
+                "probability": 0.9968171715736389
+              },
+              {
+                "word": " vehicle",
+                "start": 34.04,
+                "end": 34.4,
+                "probability": 0.97999107837677
+              },
+              {
+                "word": " places",
+                "start": 34.4,
+                "end": 34.94,
+                "probability": 0.9941169023513794
+              },
+              {
+                "word": " that",
+                "start": 34.94,
+                "end": 35.52,
+                "probability": 0.9299536943435669
+              },
+              {
+                "word": " detail",
+                "start": 35.52,
+                "end": 35.92,
+                "probability": 0.9941468238830566
+              },
+              {
+                "word": " in",
+                "start": 35.92,
+                "end": 36.18,
+                "probability": 0.9941241145133972
+              },
+              {
+                "word": " its",
+                "start": 36.18,
+                "end": 36.3,
+                "probability": 0.9903562068939209
+              },
+              {
+                "word": " surroundings.",
+                "start": 36.3,
+                "end": 36.76,
+                "probability": 0.9964535236358643
+              }
+            ]
+          },
+          {
+            "text": " A close view and a landscape view answer different questions.",
+            "start": 37.92,
+            "end": 41.24,
+            "avg_logprob": -0.09657424265768991,
+            "words": [
+              {
+                "word": " A",
+                "start": 37.92,
+                "end": 38.12,
+                "probability": 0.9926625490188599
+              },
+              {
+                "word": " close",
+                "start": 38.12,
+                "end": 38.34,
+                "probability": 0.9956951141357422
+              },
+              {
+                "word": " view",
+                "start": 38.34,
+                "end": 38.68,
+                "probability": 0.9968072175979614
+              },
+              {
+                "word": " and",
+                "start": 38.68,
+                "end": 39.14,
+                "probability": 0.8799099326133728
+              },
+              {
+                "word": " a",
+                "start": 39.14,
+                "end": 39.26,
+                "probability": 0.9741612672805786
+              },
+              {
+                "word": " landscape",
+                "start": 39.26,
+                "end": 39.6,
+                "probability": 0.9871730804443359
+              },
+              {
+                "word": " view",
+                "start": 39.6,
+                "end": 40.02,
+                "probability": 0.9979599714279175
+              },
+              {
+                "word": " answer",
+                "start": 40.02,
+                "end": 40.4,
+                "probability": 0.9654468297958374
+              },
+              {
+                "word": " different",
+                "start": 40.4,
+                "end": 40.78,
+                "probability": 0.9981156587600708
+              },
+              {
+                "word": " questions.",
+                "start": 40.78,
+                "end": 41.24,
+                "probability": 0.9986031651496887
+              }
+            ]
+          },
+          {
+            "text": " Together, they help scientists decide which observations deserve a closer investigation.",
+            "start": 42.42,
+            "end": 47.46,
+            "avg_logprob": -0.09657424265768991,
+            "words": [
+              {
+                "word": " Together,",
+                "start": 42.42,
+                "end": 42.72,
+                "probability": 0.9964193105697632
+              },
+              {
+                "word": " they",
+                "start": 43.08,
+                "end": 43.34,
+                "probability": 0.9978030323982239
+              },
+              {
+                "word": " help",
+                "start": 43.34,
+                "end": 43.54,
+                "probability": 0.9962612986564636
+              },
+              {
+                "word": " scientists",
+                "start": 43.54,
+                "end": 44.14,
+                "probability": 0.9889218807220459
+              },
+              {
+                "word": " decide",
+                "start": 44.14,
+                "end": 44.7,
+                "probability": 0.9971070885658264
+              },
+              {
+                "word": " which",
+                "start": 44.7,
+                "end": 44.98,
+                "probability": 0.9966347813606262
+              },
+              {
+                "word": " observations",
+                "start": 44.98,
+                "end": 45.7,
+                "probability": 0.9966051578521729
+              },
+              {
+                "word": " deserve",
+                "start": 45.7,
+                "end": 46.2,
+                "probability": 0.9985259175300598
+              },
+              {
+                "word": " a",
+                "start": 46.2,
+                "end": 46.44,
+                "probability": 0.9968799352645874
+              },
+              {
+                "word": " closer",
+                "start": 46.44,
+                "end": 46.76,
+                "probability": 0.9982390403747559
+              },
+              {
+                "word": " investigation.",
+                "start": 46.76,
+                "end": 47.46,
+                "probability": 0.9997586607933044
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "Before a robot reaches the bottom, scientists\ncan survey the terrain.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "In 2019, NOAA's exploration ship mapped deep",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.546
+          },
+          {
+            "text": "water off the southeastern United States.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The next leg combined mapping with 19 robot\ntrips to the seafloor.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "A map helps reveal where to look, not\neverything living there.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "At the bottom, close images give the team\nadditional information.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The robot Deep Discoverer can zoom in",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "on a 3-inch organism from 10 feet away.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.254
+          },
+          {
+            "text": "A wider view from its companion vehicle",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "places that detail in its surroundings.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.427
+          },
+          {
+            "text": "A close view and a landscape view answer\ndifferent questions.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Together, they help scientists decide which",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "observations deserve a closer investigation.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.174
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      },
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "8557b8620eb3fcf0f8efe84e2e362437c462f5c63e73b1c666b59cd370008f25",
+        "preview_sha256": "a70afea9ba0b9b090bce3eec19d31c2f9a4e4757fdb09f1c6c9701b46038be7f",
+        "voice_sha256": "dc06975012a6d6f65425b3c966310d6cd5594f41ba0596b160ed9bc9531c854f",
+        "script_wer": 0.0,
+        "caption_match_fraction": 1.0,
+        "max_caption_offset_seconds": 0.1,
+        "min_cue_match_fraction": 1.0,
+        "signal": {
+          "lufs": -16.66,
+          "true_peak_dbfs": -1.31,
+          "longest_silence_s": 1.1,
+          "duration_s": 50.1333125
+        },
+        "transcript": "In 2017, the team visited an underwater mountain called Seamount D, near American Samoa. The site was in the eastern portion of the Samoan-exclusive economic zone. Geological specimens from that area could help researchers understand how the region evolved. A camera records the rock where it was found, with the structures around it. But a rock does not announce its chemical composition in a video. Laboratory measurements of a physical specimen can constrain composition, age, and origin. The robot's arm is a bridge between the two kinds of evidence. A specimen with recorded context is much more informative than a rock without a location. This is why the collection and the recording belong together.",
+        "segments": [
+          {
+            "text": " In 2017, the team visited an underwater mountain called Seamount D, near American Samoa.",
+            "start": 0.0,
+            "end": 6.3,
+            "avg_logprob": -0.1442969058241163,
+            "words": [
+              {
+                "word": " In",
+                "start": 0.0,
+                "end": 0.52,
+                "probability": 0.6063248515129089
+              },
+              {
+                "word": " 2017,",
+                "start": 0.52,
+                "end": 1.12,
+                "probability": 0.9650614857673645
+              },
+              {
+                "word": " the",
+                "start": 1.8,
+                "end": 1.92,
+                "probability": 0.992594301700592
+              },
+              {
+                "word": " team",
+                "start": 1.92,
+                "end": 2.14,
+                "probability": 0.9991047978401184
+              },
+              {
+                "word": " visited",
+                "start": 2.14,
+                "end": 2.5,
+                "probability": 0.9971537590026855
+              },
+              {
+                "word": " an",
+                "start": 2.5,
+                "end": 2.7,
+                "probability": 0.992447018623352
+              },
+              {
+                "word": " underwater",
+                "start": 2.7,
+                "end": 3.18,
+                "probability": 0.9810303449630737
+              },
+              {
+                "word": " mountain",
+                "start": 3.18,
+                "end": 3.66,
+                "probability": 0.9972991347312927
+              },
+              {
+                "word": " called",
+                "start": 3.66,
+                "end": 4.0,
+                "probability": 0.9941332936286926
+              },
+              {
+                "word": " Seamount",
+                "start": 4.0,
+                "end": 4.42,
+                "probability": 0.5087020993232727
+              },
+              {
+                "word": " D,",
+                "start": 4.42,
+                "end": 4.78,
+                "probability": 0.9026020169258118
+              },
+              {
+                "word": " near",
+                "start": 5.2,
+                "end": 5.38,
+                "probability": 0.9979525804519653
+              },
+              {
+                "word": " American",
+                "start": 5.38,
+                "end": 5.94,
+                "probability": 0.9918056726455688
+              },
+              {
+                "word": " Samoa.",
+                "start": 5.94,
+                "end": 6.3,
+                "probability": 0.9970781803131104
+              }
+            ]
+          },
+          {
+            "text": " The site was in the eastern portion of the Samoan-exclusive economic zone.",
+            "start": 7.38,
+            "end": 11.74,
+            "avg_logprob": -0.1442969058241163,
+            "words": [
+              {
+                "word": " The",
+                "start": 7.38,
+                "end": 7.64,
+                "probability": 0.993646502494812
+              },
+              {
+                "word": " site",
+                "start": 7.64,
+                "end": 7.88,
+                "probability": 0.986227810382843
+              },
+              {
+                "word": " was",
+                "start": 7.88,
+                "end": 8.1,
+                "probability": 0.9984234571456909
+              },
+              {
+                "word": " in",
+                "start": 8.1,
+                "end": 8.24,
+                "probability": 0.9959355592727661
+              },
+              {
+                "word": " the",
+                "start": 8.24,
+                "end": 8.32,
+                "probability": 0.9967664480209351
+              },
+              {
+                "word": " eastern",
+                "start": 8.32,
+                "end": 8.68,
+                "probability": 0.9484459757804871
+              },
+              {
+                "word": " portion",
+                "start": 8.68,
+                "end": 9.2,
+                "probability": 0.9988756775856018
+              },
+              {
+                "word": " of",
+                "start": 9.2,
+                "end": 9.62,
+                "probability": 0.8441033363342285
+              },
+              {
+                "word": " the",
+                "start": 9.62,
+                "end": 9.7,
+                "probability": 0.9945059418678284
+              },
+              {
+                "word": " Samoan",
+                "start": 9.7,
+                "end": 10.14,
+                "probability": 0.9786585867404938
+              },
+              {
+                "word": "-exclusive",
+                "start": 10.14,
+                "end": 10.66,
+                "probability": 0.8156502544879913
+              },
+              {
+                "word": " economic",
+                "start": 10.66,
+                "end": 11.32,
+                "probability": 0.6595110297203064
+              },
+              {
+                "word": " zone.",
+                "start": 11.32,
+                "end": 11.74,
+                "probability": 0.999289870262146
+              }
+            ]
+          },
+          {
+            "text": " Geological specimens from that area could help researchers understand how the region",
+            "start": 12.96,
+            "end": 17.6,
+            "avg_logprob": -0.1442969058241163,
+            "words": [
+              {
+                "word": " Geological",
+                "start": 12.96,
+                "end": 13.32,
+                "probability": 0.8972784876823425
+              },
+              {
+                "word": " specimens",
+                "start": 13.32,
+                "end": 13.98,
+                "probability": 0.9983587861061096
+              },
+              {
+                "word": " from",
+                "start": 13.98,
+                "end": 14.24,
+                "probability": 0.998666524887085
+              },
+              {
+                "word": " that",
+                "start": 14.24,
+                "end": 14.48,
+                "probability": 0.9981258511543274
+              },
+              {
+                "word": " area",
+                "start": 14.48,
+                "end": 14.88,
+                "probability": 0.9988341927528381
+              },
+              {
+                "word": " could",
+                "start": 14.88,
+                "end": 15.32,
+                "probability": 0.9955223798751831
+              },
+              {
+                "word": " help",
+                "start": 15.32,
+                "end": 15.54,
+                "probability": 0.9996308088302612
+              },
+              {
+                "word": " researchers",
+                "start": 15.54,
+                "end": 16.14,
+                "probability": 0.9979098439216614
+              },
+              {
+                "word": " understand",
+                "start": 16.14,
+                "end": 16.8,
+                "probability": 0.9974898099899292
+              },
+              {
+                "word": " how",
+                "start": 16.8,
+                "end": 17.12,
+                "probability": 0.9988200068473816
+              },
+              {
+                "word": " the",
+                "start": 17.12,
+                "end": 17.26,
+                "probability": 0.9992085099220276
+              },
+              {
+                "word": " region",
+                "start": 17.26,
+                "end": 17.6,
+                "probability": 0.9992274045944214
+              }
+            ]
+          },
+          {
+            "text": " evolved.",
+            "start": 17.6,
+            "end": 18.14,
+            "avg_logprob": -0.1442969058241163,
+            "words": [
+              {
+                "word": " evolved.",
+                "start": 17.6,
+                "end": 18.14,
+                "probability": 0.9971227049827576
+              }
+            ]
+          },
+          {
+            "text": " A camera records the rock where it was found, with the structures around it.",
+            "start": 19.14,
+            "end": 23.34,
+            "avg_logprob": -0.1442969058241163,
+            "words": [
+              {
+                "word": " A",
+                "start": 19.14,
+                "end": 19.38,
+                "probability": 0.9874163866043091
+              },
+              {
+                "word": " camera",
+                "start": 19.38,
+                "end": 19.7,
+                "probability": 0.9983966946601868
+              },
+              {
+                "word": " records",
+                "start": 19.7,
+                "end": 20.24,
+                "probability": 0.9962449669837952
+              },
+              {
+                "word": " the",
+                "start": 20.24,
+                "end": 20.46,
+                "probability": 0.998222291469574
+              },
+              {
+                "word": " rock",
+                "start": 20.46,
+                "end": 20.68,
+                "probability": 0.9974431991577148
+              },
+              {
+                "word": " where",
+                "start": 20.68,
+                "end": 20.88,
+                "probability": 0.9950385689735413
+              },
+              {
+                "word": " it",
+                "start": 20.88,
+                "end": 20.98,
+                "probability": 0.9975760579109192
+              },
+              {
+                "word": " was",
+                "start": 20.98,
+                "end": 21.1,
+                "probability": 0.9991648197174072
+              },
+              {
+                "word": " found,",
+                "start": 21.1,
+                "end": 21.5,
+                "probability": 0.9997981190681458
+              },
+              {
+                "word": " with",
+                "start": 21.76,
+                "end": 22.02,
+                "probability": 0.9991017580032349
+              },
+              {
+                "word": " the",
+                "start": 22.02,
+                "end": 22.16,
+                "probability": 0.9968311190605164
+              },
+              {
+                "word": " structures",
+                "start": 22.16,
+                "end": 22.48,
+                "probability": 0.998330295085907
+              },
+              {
+                "word": " around",
+                "start": 22.48,
+                "end": 22.9,
+                "probability": 0.9993120431900024
+              },
+              {
+                "word": " it.",
+                "start": 22.9,
+                "end": 23.34,
+                "probability": 0.9992161989212036
+              }
+            ]
+          },
+          {
+            "text": " But a rock does not announce its chemical composition in a video.",
+            "start": 24.12,
+            "end": 27.66,
+            "avg_logprob": -0.1442969058241163,
+            "words": [
+              {
+                "word": " But",
+                "start": 24.12,
+                "end": 24.32,
+                "probability": 0.9948470592498779
+              },
+              {
+                "word": " a",
+                "start": 24.32,
+                "end": 24.44,
+                "probability": 0.9863150119781494
+              },
+              {
+                "word": " rock",
+                "start": 24.44,
+                "end": 24.72,
+                "probability": 0.9991340041160583
+              },
+              {
+                "word": " does",
+                "start": 24.72,
+                "end": 25.16,
+                "probability": 0.994733452796936
+              },
+              {
+                "word": " not",
+                "start": 25.16,
+                "end": 25.42,
+                "probability": 0.9992432594299316
+              },
+              {
+                "word": " announce",
+                "start": 25.42,
+                "end": 25.78,
+                "probability": 0.9988777041435242
+              },
+              {
+                "word": " its",
+                "start": 25.78,
+                "end": 25.96,
+                "probability": 0.9931837916374207
+              },
+              {
+                "word": " chemical",
+                "start": 25.96,
+                "end": 26.32,
+                "probability": 0.9966681599617004
+              },
+              {
+                "word": " composition",
+                "start": 26.32,
+                "end": 26.96,
+                "probability": 0.9996681213378906
+              },
+              {
+                "word": " in",
+                "start": 26.96,
+                "end": 27.28,
+                "probability": 0.9990108013153076
+              },
+              {
+                "word": " a",
+                "start": 27.28,
+                "end": 27.4,
+                "probability": 0.9988238215446472
+              },
+              {
+                "word": " video.",
+                "start": 27.4,
+                "end": 27.66,
+                "probability": 0.9998579025268555
+              }
+            ]
+          },
+          {
+            "text": " Laboratory measurements of a physical specimen can constrain composition, age, and origin.",
+            "start": 28.46,
+            "end": 34.34,
+            "avg_logprob": -0.17487329402656265,
+            "words": [
+              {
+                "word": " Laboratory",
+                "start": 28.46,
+                "end": 29.18,
+                "probability": 0.7628154754638672
+              },
+              {
+                "word": " measurements",
+                "start": 29.18,
+                "end": 29.84,
+                "probability": 0.9884541630744934
+              },
+              {
+                "word": " of",
+                "start": 29.84,
+                "end": 30.02,
+                "probability": 0.9986942410469055
+              },
+              {
+                "word": " a",
+                "start": 30.02,
+                "end": 30.14,
+                "probability": 0.9972304701805115
+              },
+              {
+                "word": " physical",
+                "start": 30.14,
+                "end": 30.42,
+                "probability": 0.9969220757484436
+              },
+              {
+                "word": " specimen",
+                "start": 30.42,
+                "end": 30.98,
+                "probability": 0.9970756769180298
+              },
+              {
+                "word": " can",
+                "start": 30.98,
+                "end": 31.58,
+                "probability": 0.987445592880249
+              },
+              {
+                "word": " constrain",
+                "start": 31.58,
+                "end": 32.12,
+                "probability": 0.9945515096187592
+              },
+              {
+                "word": " composition,",
+                "start": 32.12,
+                "end": 32.82,
+                "probability": 0.9984506368637085
+              },
+              {
+                "word": " age,",
+                "start": 33.46,
+                "end": 33.64,
+                "probability": 0.9958374500274658
+              },
+              {
+                "word": " and",
+                "start": 33.88,
+                "end": 33.92,
+                "probability": 0.9978718757629395
+              },
+              {
+                "word": " origin.",
+                "start": 33.92,
+                "end": 34.34,
+                "probability": 0.9988504648208618
+              }
+            ]
+          },
+          {
+            "text": " The robot's arm is a bridge between the two kinds of evidence.",
+            "start": 35.44,
+            "end": 38.7,
+            "avg_logprob": -0.17487329402656265,
+            "words": [
+              {
+                "word": " The",
+                "start": 35.44,
+                "end": 35.62,
+                "probability": 0.9934561848640442
+              },
+              {
+                "word": " robot's",
+                "start": 35.62,
+                "end": 36.12,
+                "probability": 0.9781673550605774
+              },
+              {
+                "word": " arm",
+                "start": 36.12,
+                "end": 36.32,
+                "probability": 0.9986703395843506
+              },
+              {
+                "word": " is",
+                "start": 36.32,
+                "end": 36.8,
+                "probability": 0.9979863166809082
+              },
+              {
+                "word": " a",
+                "start": 36.8,
+                "end": 36.92,
+                "probability": 0.9956011772155762
+              },
+              {
+                "word": " bridge",
+                "start": 36.92,
+                "end": 37.16,
+                "probability": 0.9994907379150391
+              },
+              {
+                "word": " between",
+                "start": 37.16,
+                "end": 37.54,
+                "probability": 0.9992969036102295
+              },
+              {
+                "word": " the",
+                "start": 37.54,
+                "end": 37.68,
+                "probability": 0.9977658987045288
+              },
+              {
+                "word": " two",
+                "start": 37.68,
+                "end": 37.86,
+                "probability": 0.9919841885566711
+              },
+              {
+                "word": " kinds",
+                "start": 37.86,
+                "end": 38.1,
+                "probability": 0.9986826777458191
+              },
+              {
+                "word": " of",
+                "start": 38.1,
+                "end": 38.26,
+                "probability": 0.9992424249649048
+              },
+              {
+                "word": " evidence.",
+                "start": 38.26,
+                "end": 38.7,
+                "probability": 0.9995248317718506
+              }
+            ]
+          },
+          {
+            "text": " A specimen with recorded context is much more informative than a rock without a location.",
+            "start": 39.76,
+            "end": 45.0,
+            "avg_logprob": -0.17487329402656265,
+            "words": [
+              {
+                "word": " A",
+                "start": 39.76,
+                "end": 39.94,
+                "probability": 0.9948282837867737
+              },
+              {
+                "word": " specimen",
+                "start": 39.94,
+                "end": 40.4,
+                "probability": 0.9989005327224731
+              },
+              {
+                "word": " with",
+                "start": 40.4,
+                "end": 40.64,
+                "probability": 0.9886569380760193
+              },
+              {
+                "word": " recorded",
+                "start": 40.64,
+                "end": 41.08,
+                "probability": 0.9954074025154114
+              },
+              {
+                "word": " context",
+                "start": 41.08,
+                "end": 41.74,
+                "probability": 0.996752142906189
+              },
+              {
+                "word": " is",
+                "start": 41.74,
+                "end": 42.34,
+                "probability": 0.9953580498695374
+              },
+              {
+                "word": " much",
+                "start": 42.34,
+                "end": 42.56,
+                "probability": 0.9971469044685364
+              },
+              {
+                "word": " more",
+                "start": 42.56,
+                "end": 42.78,
+                "probability": 0.9997019171714783
+              },
+              {
+                "word": " informative",
+                "start": 42.78,
+                "end": 43.3,
+                "probability": 0.9982078075408936
+              },
+              {
+                "word": " than",
+                "start": 43.3,
+                "end": 43.66,
+                "probability": 0.9959210157394409
+              },
+              {
+                "word": " a",
+                "start": 43.66,
+                "end": 43.8,
+                "probability": 0.9976640939712524
+              },
+              {
+                "word": " rock",
+                "start": 43.8,
+                "end": 44.06,
+                "probability": 0.9983280301094055
+              },
+              {
+                "word": " without",
+                "start": 44.06,
+                "end": 44.4,
+                "probability": 0.9938030242919922
+              },
+              {
+                "word": " a",
+                "start": 44.4,
+                "end": 44.54,
+                "probability": 0.9949104189872742
+              },
+              {
+                "word": " location.",
+                "start": 44.54,
+                "end": 45.0,
+                "probability": 0.9995391368865967
+              }
+            ]
+          },
+          {
+            "text": " This is why the collection and the recording belong together.",
+            "start": 46.14,
+            "end": 49.46,
+            "avg_logprob": -0.17487329402656265,
+            "words": [
+              {
+                "word": " This",
+                "start": 46.14,
+                "end": 46.42,
+                "probability": 0.996711254119873
+              },
+              {
+                "word": " is",
+                "start": 46.42,
+                "end": 46.72,
+                "probability": 0.9991395473480225
+              },
+              {
+                "word": " why",
+                "start": 46.72,
+                "end": 47.02,
+                "probability": 0.9986515641212463
+              },
+              {
+                "word": " the",
+                "start": 47.02,
+                "end": 47.16,
+                "probability": 0.9990628361701965
+              },
+              {
+                "word": " collection",
+                "start": 47.16,
+                "end": 47.62,
+                "probability": 0.9936001300811768
+              },
+              {
+                "word": " and",
+                "start": 47.62,
+                "end": 48.1,
+                "probability": 0.9847254157066345
+              },
+              {
+                "word": " the",
+                "start": 48.1,
+                "end": 48.2,
+                "probability": 0.9904806017875671
+              },
+              {
+                "word": " recording",
+                "start": 48.2,
+                "end": 48.66,
+                "probability": 0.9993937015533447
+              },
+              {
+                "word": " belong",
+                "start": 48.66,
+                "end": 49.04,
+                "probability": 0.982680082321167
+              },
+              {
+                "word": " together.",
+                "start": 49.04,
+                "end": 49.46,
+                "probability": 0.9995132684707642
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "In 2017, the team visited an underwater",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.1
+          },
+          {
+            "text": "mountain called Seamount D, near American\nSamoa.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The site was in the eastern portion of the\nSamoan exclusive economic zone.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Geological specimens from that area could help",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.1
+          },
+          {
+            "text": "researchers understand how the region evolved.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "A camera records the rock where it was found,\nwith the structures around it.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "But a rock does not announce its chemical\ncomposition in a video.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Laboratory measurements of a physical specimen",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.1
+          },
+          {
+            "text": "can constrain composition, age and origin.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The robot's arm is a bridge between the two\nkinds of evidence.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "A specimen with recorded context is much more",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.1
+          },
+          {
+            "text": "informative than a rock without a location.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "This is why the collection and the recording\nbelong together.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      },
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "288935340d157bbc623469fb362797cdcb70ca5f4b04cec7b5313ac6a6e299ff",
+        "preview_sha256": "5eb8be3b07dba9a7df26d30585c4eb4964d5884d58b7e15c440e30195d94dca8",
+        "voice_sha256": "861a172b154da1699474fc1b9daf9f7f6bbd8296501cae5bd40aea183d71e8ad",
+        "script_wer": 0.0,
+        "caption_match_fraction": 1.0,
+        "max_caption_offset_seconds": 0.1,
+        "min_cue_match_fraction": 1.0,
+        "signal": {
+          "lufs": -16.55,
+          "true_peak_dbfs": -1.34,
+          "longest_silence_s": 1.15,
+          "duration_s": 53.952
+        },
+        "transcript": "Now consider a living coral rather than a piece of rock. The video preserves information about the living animal that a preserved fragment may lose. It can show the animal's habitat, color, and interactions with its neighbors. A carefully collected fragment, on the other hand, can enable genetic or anatomical examination. On the 2017 Samoa expedition, scientists photographed specimens and made tentative identifications aboard ship. Selected coral and sponge material was preserved for classification, genetic work, and sometimes tissue examination. The tentative label is not the final answer. The sample can be examined again by someone who never joined the original dive. The value of the image grows when it stays connected to that specimen.",
+        "segments": [
+          {
+            "text": " Now consider a living coral rather than a piece of rock.",
+            "start": 0.0,
+            "end": 3.28,
+            "avg_logprob": -0.14928248645954353,
+            "words": [
+              {
+                "word": " Now",
+                "start": 0.0,
+                "end": 0.6,
+                "probability": 0.6454339027404785
+              },
+              {
+                "word": " consider",
+                "start": 0.6,
+                "end": 0.98,
+                "probability": 0.8902233839035034
+              },
+              {
+                "word": " a",
+                "start": 0.98,
+                "end": 1.2,
+                "probability": 0.9969923496246338
+              },
+              {
+                "word": " living",
+                "start": 1.2,
+                "end": 1.42,
+                "probability": 0.9943878054618835
+              },
+              {
+                "word": " coral",
+                "start": 1.42,
+                "end": 1.76,
+                "probability": 0.9893474578857422
+              },
+              {
+                "word": " rather",
+                "start": 1.76,
+                "end": 2.38,
+                "probability": 0.8297639489173889
+              },
+              {
+                "word": " than",
+                "start": 2.38,
+                "end": 2.6,
+                "probability": 0.9982670545578003
+              },
+              {
+                "word": " a",
+                "start": 2.6,
+                "end": 2.7,
+                "probability": 0.9993751645088196
+              },
+              {
+                "word": " piece",
+                "start": 2.7,
+                "end": 2.86,
+                "probability": 0.9964585900306702
+              },
+              {
+                "word": " of",
+                "start": 2.86,
+                "end": 3.02,
+                "probability": 0.999584972858429
+              },
+              {
+                "word": " rock.",
+                "start": 3.02,
+                "end": 3.28,
+                "probability": 0.9921161532402039
+              }
+            ]
+          },
+          {
+            "text": " The video preserves information about the living animal that a preserved fragment may",
+            "start": 4.42,
+            "end": 9.08,
+            "avg_logprob": -0.14928248645954353,
+            "words": [
+              {
+                "word": " The",
+                "start": 4.42,
+                "end": 4.48,
+                "probability": 0.9827815890312195
+              },
+              {
+                "word": " video",
+                "start": 4.48,
+                "end": 4.78,
+                "probability": 0.9986748695373535
+              },
+              {
+                "word": " preserves",
+                "start": 4.78,
+                "end": 5.36,
+                "probability": 0.9771658182144165
+              },
+              {
+                "word": " information",
+                "start": 5.36,
+                "end": 5.86,
+                "probability": 0.9975523352622986
+              },
+              {
+                "word": " about",
+                "start": 5.86,
+                "end": 6.36,
+                "probability": 0.9980412721633911
+              },
+              {
+                "word": " the",
+                "start": 6.36,
+                "end": 6.52,
+                "probability": 0.9981738328933716
+              },
+              {
+                "word": " living",
+                "start": 6.52,
+                "end": 6.78,
+                "probability": 0.9971064925193787
+              },
+              {
+                "word": " animal",
+                "start": 6.78,
+                "end": 7.2,
+                "probability": 0.9987491369247437
+              },
+              {
+                "word": " that",
+                "start": 7.2,
+                "end": 7.76,
+                "probability": 0.982016384601593
+              },
+              {
+                "word": " a",
+                "start": 7.76,
+                "end": 7.86,
+                "probability": 0.9979337453842163
+              },
+              {
+                "word": " preserved",
+                "start": 7.86,
+                "end": 8.32,
+                "probability": 0.9972213506698608
+              },
+              {
+                "word": " fragment",
+                "start": 8.32,
+                "end": 8.82,
+                "probability": 0.9977732300758362
+              },
+              {
+                "word": " may",
+                "start": 8.82,
+                "end": 9.08,
+                "probability": 0.9982037544250488
+              }
+            ]
+          },
+          {
+            "text": " lose.",
+            "start": 9.08,
+            "end": 9.5,
+            "avg_logprob": -0.14928248645954353,
+            "words": [
+              {
+                "word": " lose.",
+                "start": 9.08,
+                "end": 9.5,
+                "probability": 0.9934007525444031
+              }
+            ]
+          },
+          {
+            "text": " It can show the animal's habitat, color, and interactions with its neighbors.",
+            "start": 10.44,
+            "end": 14.76,
+            "avg_logprob": -0.14928248645954353,
+            "words": [
+              {
+                "word": " It",
+                "start": 10.44,
+                "end": 10.66,
+                "probability": 0.9895926713943481
+              },
+              {
+                "word": " can",
+                "start": 10.66,
+                "end": 10.82,
+                "probability": 0.9995248317718506
+              },
+              {
+                "word": " show",
+                "start": 10.82,
+                "end": 11.04,
+                "probability": 0.998979389667511
+              },
+              {
+                "word": " the",
+                "start": 11.04,
+                "end": 11.22,
+                "probability": 0.9991492033004761
+              },
+              {
+                "word": " animal's",
+                "start": 11.22,
+                "end": 11.72,
+                "probability": 0.9175827503204346
+              },
+              {
+                "word": " habitat,",
+                "start": 11.72,
+                "end": 12.12,
+                "probability": 0.997478187084198
+              },
+              {
+                "word": " color,",
+                "start": 12.68,
+                "end": 12.86,
+                "probability": 0.9569839239120483
+              },
+              {
+                "word": " and",
+                "start": 13.3,
+                "end": 13.46,
+                "probability": 0.9993165731430054
+              },
+              {
+                "word": " interactions",
+                "start": 13.46,
+                "end": 13.9,
+                "probability": 0.997316300868988
+              },
+              {
+                "word": " with",
+                "start": 13.9,
+                "end": 14.26,
+                "probability": 0.9993950128555298
+              },
+              {
+                "word": " its",
+                "start": 14.26,
+                "end": 14.46,
+                "probability": 0.9978170394897461
+              },
+              {
+                "word": " neighbors.",
+                "start": 14.46,
+                "end": 14.76,
+                "probability": 0.9910992980003357
+              }
+            ]
+          },
+          {
+            "text": " A carefully collected fragment, on the other hand, can enable genetic or anatomical examination.",
+            "start": 15.92,
+            "end": 21.76,
+            "avg_logprob": -0.14928248645954353,
+            "words": [
+              {
+                "word": " A",
+                "start": 15.92,
+                "end": 16.12,
+                "probability": 0.9945105314254761
+              },
+              {
+                "word": " carefully",
+                "start": 16.12,
+                "end": 16.5,
+                "probability": 0.9984758496284485
+              },
+              {
+                "word": " collected",
+                "start": 16.5,
+                "end": 16.96,
+                "probability": 0.9745247960090637
+              },
+              {
+                "word": " fragment,",
+                "start": 16.96,
+                "end": 17.48,
+                "probability": 0.9989757537841797
+              },
+              {
+                "word": " on",
+                "start": 17.92,
+                "end": 18.02,
+                "probability": 0.9991920590400696
+              },
+              {
+                "word": " the",
+                "start": 18.02,
+                "end": 18.12,
+                "probability": 0.9997932314872742
+              },
+              {
+                "word": " other",
+                "start": 18.12,
+                "end": 18.28,
+                "probability": 0.9998226761817932
+              },
+              {
+                "word": " hand,",
+                "start": 18.28,
+                "end": 18.66,
+                "probability": 0.999462902545929
+              },
+              {
+                "word": " can",
+                "start": 19.02,
+                "end": 19.24,
+                "probability": 0.9983306527137756
+              },
+              {
+                "word": " enable",
+                "start": 19.24,
+                "end": 19.58,
+                "probability": 0.9985106587409973
+              },
+              {
+                "word": " genetic",
+                "start": 19.58,
+                "end": 20.1,
+                "probability": 0.9974550604820251
+              },
+              {
+                "word": " or",
+                "start": 20.1,
+                "end": 20.42,
+                "probability": 0.9949435591697693
+              },
+              {
+                "word": " anatomical",
+                "start": 20.42,
+                "end": 21.02,
+                "probability": 0.9985337257385254
+              },
+              {
+                "word": " examination.",
+                "start": 21.02,
+                "end": 21.76,
+                "probability": 0.9985496401786804
+              }
+            ]
+          },
+          {
+            "text": " On the 2017 Samoa expedition, scientists photographed specimens and made tentative",
+            "start": 22.98,
+            "end": 28.92,
+            "avg_logprob": -0.14928248645954353,
+            "words": [
+              {
+                "word": " On",
+                "start": 22.98,
+                "end": 23.26,
+                "probability": 0.9892205595970154
+              },
+              {
+                "word": " the",
+                "start": 23.26,
+                "end": 23.36,
+                "probability": 0.9986696243286133
+              },
+              {
+                "word": " 2017",
+                "start": 23.36,
+                "end": 24.08,
+                "probability": 0.9966866374015808
+              },
+              {
+                "word": " Samoa",
+                "start": 24.08,
+                "end": 24.72,
+                "probability": 0.9679359197616577
+              },
+              {
+                "word": " expedition,",
+                "start": 24.72,
+                "end": 25.32,
+                "probability": 0.9106173515319824
+              },
+              {
+                "word": " scientists",
+                "start": 25.96,
+                "end": 26.48,
+                "probability": 0.9942508935928345
+              },
+              {
+                "word": " photographed",
+                "start": 26.48,
+                "end": 27.1,
+                "probability": 0.9942724704742432
+              },
+              {
+                "word": " specimens",
+                "start": 27.1,
+                "end": 27.7,
+                "probability": 0.999204695224762
+              },
+              {
+                "word": " and",
+                "start": 27.7,
+                "end": 28.32,
+                "probability": 0.9829494953155518
+              },
+              {
+                "word": " made",
+                "start": 28.32,
+                "end": 28.5,
+                "probability": 0.9982068538665771
+              },
+              {
+                "word": " tentative",
+                "start": 28.5,
+                "end": 28.92,
+                "probability": 0.9955904483795166
+              }
+            ]
+          },
+          {
+            "text": " identifications aboard ship.",
+            "start": 28.92,
+            "end": 30.74,
+            "avg_logprob": -0.1506406386961808,
+            "words": [
+              {
+                "word": " identifications",
+                "start": 28.92,
+                "end": 30.02,
+                "probability": 0.5782942026853561
+              },
+              {
+                "word": " aboard",
+                "start": 30.02,
+                "end": 30.34,
+                "probability": 0.9943956136703491
+              },
+              {
+                "word": " ship.",
+                "start": 30.34,
+                "end": 30.74,
+                "probability": 0.9658499956130981
+              }
+            ]
+          },
+          {
+            "text": " Selected coral and sponge material was preserved for classification, genetic work, and sometimes",
+            "start": 32.3,
+            "end": 37.94,
+            "avg_logprob": -0.1506406386961808,
+            "words": [
+              {
+                "word": " Selected",
+                "start": 32.3,
+                "end": 32.3,
+                "probability": 0.9534019231796265
+              },
+              {
+                "word": " coral",
+                "start": 32.3,
+                "end": 32.66,
+                "probability": 0.9868476986885071
+              },
+              {
+                "word": " and",
+                "start": 32.66,
+                "end": 32.96,
+                "probability": 0.9834749698638916
+              },
+              {
+                "word": " sponge",
+                "start": 32.96,
+                "end": 33.26,
+                "probability": 0.9977541565895081
+              },
+              {
+                "word": " material",
+                "start": 33.26,
+                "end": 33.74,
+                "probability": 0.9970591068267822
+              },
+              {
+                "word": " was",
+                "start": 33.74,
+                "end": 34.12,
+                "probability": 0.9966235160827637
+              },
+              {
+                "word": " preserved",
+                "start": 34.12,
+                "end": 34.58,
+                "probability": 0.9988667964935303
+              },
+              {
+                "word": " for",
+                "start": 34.58,
+                "end": 34.84,
+                "probability": 0.9992589354515076
+              },
+              {
+                "word": " classification,",
+                "start": 34.84,
+                "end": 35.46,
+                "probability": 0.9987658262252808
+              },
+              {
+                "word": " genetic",
+                "start": 36.22,
+                "end": 36.5,
+                "probability": 0.9983548521995544
+              },
+              {
+                "word": " work,",
+                "start": 36.5,
+                "end": 36.9,
+                "probability": 0.9987584352493286
+              },
+              {
+                "word": " and",
+                "start": 37.4,
+                "end": 37.48,
+                "probability": 0.9988454580307007
+              },
+              {
+                "word": " sometimes",
+                "start": 37.48,
+                "end": 37.94,
+                "probability": 0.9779620170593262
+              }
+            ]
+          },
+          {
+            "text": " tissue examination.",
+            "start": 37.94,
+            "end": 39.12,
+            "avg_logprob": -0.1506406386961808,
+            "words": [
+              {
+                "word": " tissue",
+                "start": 37.94,
+                "end": 38.42,
+                "probability": 0.9912711381912231
+              },
+              {
+                "word": " examination.",
+                "start": 38.42,
+                "end": 39.12,
+                "probability": 0.9966166615486145
+              }
+            ]
+          },
+          {
+            "text": " The tentative label is not the final answer.",
+            "start": 40.28,
+            "end": 42.86,
+            "avg_logprob": -0.1506406386961808,
+            "words": [
+              {
+                "word": " The",
+                "start": 40.28,
+                "end": 40.5,
+                "probability": 0.9925421476364136
+              },
+              {
+                "word": " tentative",
+                "start": 40.5,
+                "end": 40.82,
+                "probability": 0.9579944014549255
+              },
+              {
+                "word": " label",
+                "start": 40.82,
+                "end": 41.28,
+                "probability": 0.9970574378967285
+              },
+              {
+                "word": " is",
+                "start": 41.28,
+                "end": 41.74,
+                "probability": 0.9969804883003235
+              },
+              {
+                "word": " not",
+                "start": 41.74,
+                "end": 41.94,
+                "probability": 0.9991668462753296
+              },
+              {
+                "word": " the",
+                "start": 41.94,
+                "end": 42.12,
+                "probability": 0.9989927411079407
+              },
+              {
+                "word": " final",
+                "start": 42.12,
+                "end": 42.42,
+                "probability": 0.9994627833366394
+              },
+              {
+                "word": " answer.",
+                "start": 42.42,
+                "end": 42.86,
+                "probability": 0.9996453523635864
+              }
+            ]
+          },
+          {
+            "text": " The sample can be examined again by someone who never joined the original dive.",
+            "start": 43.92,
+            "end": 48.26,
+            "avg_logprob": -0.1506406386961808,
+            "words": [
+              {
+                "word": " The",
+                "start": 43.92,
+                "end": 44.1,
+                "probability": 0.9974932670593262
+              },
+              {
+                "word": " sample",
+                "start": 44.1,
+                "end": 44.42,
+                "probability": 0.9988177418708801
+              },
+              {
+                "word": " can",
+                "start": 44.42,
+                "end": 44.66,
+                "probability": 0.9991981387138367
+              },
+              {
+                "word": " be",
+                "start": 44.66,
+                "end": 44.8,
+                "probability": 0.9992848038673401
+              },
+              {
+                "word": " examined",
+                "start": 44.8,
+                "end": 45.24,
+                "probability": 0.9992951154708862
+              },
+              {
+                "word": " again",
+                "start": 45.24,
+                "end": 45.62,
+                "probability": 0.9874852299690247
+              },
+              {
+                "word": " by",
+                "start": 45.62,
+                "end": 46.18,
+                "probability": 0.9392140507698059
+              },
+              {
+                "word": " someone",
+                "start": 46.18,
+                "end": 46.5,
+                "probability": 0.9979037046432495
+              },
+              {
+                "word": " who",
+                "start": 46.5,
+                "end": 46.74,
+                "probability": 0.9990153312683105
+              },
+              {
+                "word": " never",
+                "start": 46.74,
+                "end": 46.98,
+                "probability": 0.9991481304168701
+              },
+              {
+                "word": " joined",
+                "start": 46.98,
+                "end": 47.36,
+                "probability": 0.9979315996170044
+              },
+              {
+                "word": " the",
+                "start": 47.36,
+                "end": 47.54,
+                "probability": 0.9992029070854187
+              },
+              {
+                "word": " original",
+                "start": 47.54,
+                "end": 47.9,
+                "probability": 0.9987071752548218
+              },
+              {
+                "word": " dive.",
+                "start": 47.9,
+                "end": 48.26,
+                "probability": 0.9939765930175781
+              }
+            ]
+          },
+          {
+            "text": " The value of the image grows when it stays connected to that specimen.",
+            "start": 49.32,
+            "end": 53.18,
+            "avg_logprob": -0.1506406386961808,
+            "words": [
+              {
+                "word": " The",
+                "start": 49.32,
+                "end": 49.54,
+                "probability": 0.9977745413780212
+              },
+              {
+                "word": " value",
+                "start": 49.54,
+                "end": 49.82,
+                "probability": 0.9992867112159729
+              },
+              {
+                "word": " of",
+                "start": 49.82,
+                "end": 50.0,
+                "probability": 0.9995390176773071
+              },
+              {
+                "word": " the",
+                "start": 50.0,
+                "end": 50.1,
+                "probability": 0.9989136457443237
+              },
+              {
+                "word": " image",
+                "start": 50.1,
+                "end": 50.5,
+                "probability": 0.9980358481407166
+              },
+              {
+                "word": " grows",
+                "start": 50.5,
+                "end": 51.02,
+                "probability": 0.9985600113868713
+              },
+              {
+                "word": " when",
+                "start": 51.02,
+                "end": 51.52,
+                "probability": 0.9968808889389038
+              },
+              {
+                "word": " it",
+                "start": 51.52,
+                "end": 51.6,
+                "probability": 0.998969554901123
+              },
+              {
+                "word": " stays",
+                "start": 51.6,
+                "end": 51.86,
+                "probability": 0.9975956082344055
+              },
+              {
+                "word": " connected",
+                "start": 51.86,
+                "end": 52.32,
+                "probability": 0.9988383650779724
+              },
+              {
+                "word": " to",
+                "start": 52.32,
+                "end": 52.58,
+                "probability": 0.9993336796760559
+              },
+              {
+                "word": " that",
+                "start": 52.58,
+                "end": 52.78,
+                "probability": 0.9987320303916931
+              },
+              {
+                "word": " specimen.",
+                "start": 52.78,
+                "end": 53.18,
+                "probability": 0.9996750354766846
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "Now consider a living coral rather than a\npiece of rock.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The video preserves information about the\nliving",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.1
+          },
+          {
+            "text": "animal that a preserved fragment may lose.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "It can show the animal's habitat, color, and\ninteractions with its neighbors.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "A carefully collected fragment, on the other\nhand,",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "can enable genetic or anatomical examination.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "On the 2017 Samoa expedition, scientists\nphotographed",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.1
+          },
+          {
+            "text": "specimens and made tentative identifications\naboard ship.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Selected coral and sponge material was\npreserved for",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.1
+          },
+          {
+            "text": "classification, genetic work, and sometimes\ntissue examination.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The tentative label is not the final answer.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The sample can be examined again, by",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.1
+          },
+          {
+            "text": "someone who never joined the original dive.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The value of the image grows when it stays\nconnected to that specimen.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      },
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "e9a9722277753c9cf677dfb82aa98a0d3ffc65874d2d5f99e0de0f58756b0b03",
+        "preview_sha256": "3bcbc67c154274d11286bfa30c03a336e1fc8316c4719f42bc1c30ecc438a56c",
+        "voice_sha256": "8d23883fe240311678d2adb01e0eac10e858cbb3cb568cf6372aa6610cd770f7",
+        "script_wer": 0.0,
+        "caption_match_fraction": 1.0,
+        "max_caption_offset_seconds": 0.1,
+        "min_cue_match_fraction": 1.0,
+        "signal": {
+          "lufs": -16.79,
+          "true_peak_dbfs": -1.45,
+          "longest_silence_s": 1.05,
+          "duration_s": 51.968
+        },
+        "transcript": "The discovery does not end when the robot returns to the deck. In the 2017 expedition, specimens went to specialist collections after cataloging. Biological material was made accessible through the Smithsonian's National Museum of Natural History. Geological samples were sent to Oregon State University's Marine Geology Repository. Now, an observation from a remote mountain can be checked against other specimens. The public recording and the preserved material serve different purposes. A viewer can examine the animal's behavior, while a researcher can request material for analysis. That is a way to make a brief encounter, outlast the particular ship and crew. The expedition becomes the beginning of a scientific record.",
+        "segments": [
+          {
+            "text": " The discovery does not end when the robot returns to the deck.",
+            "start": 0.0,
+            "end": 4.12,
+            "avg_logprob": -0.17376775240552597,
+            "words": [
+              {
+                "word": " The",
+                "start": 0.0,
+                "end": 0.48,
+                "probability": 0.9029690623283386
+              },
+              {
+                "word": " discovery",
+                "start": 0.48,
+                "end": 0.96,
+                "probability": 0.9934350252151489
+              },
+              {
+                "word": " does",
+                "start": 0.96,
+                "end": 1.44,
+                "probability": 0.9976638555526733
+              },
+              {
+                "word": " not",
+                "start": 1.44,
+                "end": 1.7,
+                "probability": 0.9991710186004639
+              },
+              {
+                "word": " end",
+                "start": 1.7,
+                "end": 2.1,
+                "probability": 0.9988892674446106
+              },
+              {
+                "word": " when",
+                "start": 2.1,
+                "end": 2.54,
+                "probability": 0.9936016201972961
+              },
+              {
+                "word": " the",
+                "start": 2.54,
+                "end": 2.66,
+                "probability": 0.9984862804412842
+              },
+              {
+                "word": " robot",
+                "start": 2.66,
+                "end": 3.0,
+                "probability": 0.9966404438018799
+              },
+              {
+                "word": " returns",
+                "start": 3.0,
+                "end": 3.46,
+                "probability": 0.9985180497169495
+              },
+              {
+                "word": " to",
+                "start": 3.46,
+                "end": 3.76,
+                "probability": 0.9994246959686279
+              },
+              {
+                "word": " the",
+                "start": 3.76,
+                "end": 3.86,
+                "probability": 0.9991725087165833
+              },
+              {
+                "word": " deck.",
+                "start": 3.86,
+                "end": 4.12,
+                "probability": 0.9932525753974915
+              }
+            ]
+          },
+          {
+            "text": " In the 2017 expedition, specimens went to specialist collections after cataloging.",
+            "start": 5.12,
+            "end": 10.78,
+            "avg_logprob": -0.17376775240552597,
+            "words": [
+              {
+                "word": " In",
+                "start": 5.12,
+                "end": 5.3,
+                "probability": 0.9849221110343933
+              },
+              {
+                "word": " the",
+                "start": 5.3,
+                "end": 5.4,
+                "probability": 0.9960766434669495
+              },
+              {
+                "word": " 2017",
+                "start": 5.4,
+                "end": 6.16,
+                "probability": 0.997631311416626
+              },
+              {
+                "word": " expedition,",
+                "start": 6.16,
+                "end": 6.92,
+                "probability": 0.9675018787384033
+              },
+              {
+                "word": " specimens",
+                "start": 7.62,
+                "end": 7.86,
+                "probability": 0.9936589598655701
+              },
+              {
+                "word": " went",
+                "start": 7.86,
+                "end": 8.22,
+                "probability": 0.9995222091674805
+              },
+              {
+                "word": " to",
+                "start": 8.22,
+                "end": 8.4,
+                "probability": 0.9984538555145264
+              },
+              {
+                "word": " specialist",
+                "start": 8.4,
+                "end": 8.82,
+                "probability": 0.9844064712524414
+              },
+              {
+                "word": " collections",
+                "start": 8.82,
+                "end": 9.46,
+                "probability": 0.9978164434432983
+              },
+              {
+                "word": " after",
+                "start": 9.46,
+                "end": 9.9,
+                "probability": 0.9975401163101196
+              },
+              {
+                "word": " cataloging.",
+                "start": 9.9,
+                "end": 10.78,
+                "probability": 0.905522495508194
+              }
+            ]
+          },
+          {
+            "text": " Biological material was made accessible through the Smithsonian's National Museum of Natural",
+            "start": 11.58,
+            "end": 17.18,
+            "avg_logprob": -0.17376775240552597,
+            "words": [
+              {
+                "word": " Biological",
+                "start": 11.58,
+                "end": 12.14,
+                "probability": 0.9906820058822632
+              },
+              {
+                "word": " material",
+                "start": 12.14,
+                "end": 12.76,
+                "probability": 0.9982839226722717
+              },
+              {
+                "word": " was",
+                "start": 12.76,
+                "end": 13.4,
+                "probability": 0.9990150928497314
+              },
+              {
+                "word": " made",
+                "start": 13.4,
+                "end": 13.6,
+                "probability": 0.9992941617965698
+              },
+              {
+                "word": " accessible",
+                "start": 13.6,
+                "end": 14.04,
+                "probability": 0.9990336894989014
+              },
+              {
+                "word": " through",
+                "start": 14.04,
+                "end": 14.4,
+                "probability": 0.9975165128707886
+              },
+              {
+                "word": " the",
+                "start": 14.4,
+                "end": 14.58,
+                "probability": 0.9867486953735352
+              },
+              {
+                "word": " Smithsonian's",
+                "start": 14.58,
+                "end": 15.46,
+                "probability": 0.9867522120475769
+              },
+              {
+                "word": " National",
+                "start": 15.46,
+                "end": 15.84,
+                "probability": 0.9887346625328064
+              },
+              {
+                "word": " Museum",
+                "start": 15.84,
+                "end": 16.32,
+                "probability": 0.999009370803833
+              },
+              {
+                "word": " of",
+                "start": 16.32,
+                "end": 16.74,
+                "probability": 0.9984750151634216
+              },
+              {
+                "word": " Natural",
+                "start": 16.74,
+                "end": 17.18,
+                "probability": 0.9964843988418579
+              }
+            ]
+          },
+          {
+            "text": " History.",
+            "start": 17.18,
+            "end": 17.7,
+            "avg_logprob": -0.17376775240552597,
+            "words": [
+              {
+                "word": " History.",
+                "start": 17.18,
+                "end": 17.7,
+                "probability": 0.996751070022583
+              }
+            ]
+          },
+          {
+            "text": " Geological samples were sent to Oregon State University's Marine Geology Repository.",
+            "start": 18.96,
+            "end": 24.3,
+            "avg_logprob": -0.17376775240552597,
+            "words": [
+              {
+                "word": " Geological",
+                "start": 18.96,
+                "end": 19.24,
+                "probability": 0.9463698267936707
+              },
+              {
+                "word": " samples",
+                "start": 19.24,
+                "end": 19.92,
+                "probability": 0.9983731508255005
+              },
+              {
+                "word": " were",
+                "start": 19.92,
+                "end": 20.44,
+                "probability": 0.9987887740135193
+              },
+              {
+                "word": " sent",
+                "start": 20.44,
+                "end": 20.68,
+                "probability": 0.9995679259300232
+              },
+              {
+                "word": " to",
+                "start": 20.68,
+                "end": 20.86,
+                "probability": 0.9980177879333496
+              },
+              {
+                "word": " Oregon",
+                "start": 20.86,
+                "end": 21.18,
+                "probability": 0.9994428753852844
+              },
+              {
+                "word": " State",
+                "start": 21.18,
+                "end": 21.6,
+                "probability": 0.9927225708961487
+              },
+              {
+                "word": " University's",
+                "start": 21.6,
+                "end": 22.7,
+                "probability": 0.9976094365119934
+              },
+              {
+                "word": " Marine",
+                "start": 22.7,
+                "end": 22.98,
+                "probability": 0.7280925512313843
+              },
+              {
+                "word": " Geology",
+                "start": 22.98,
+                "end": 23.62,
+                "probability": 0.9850619733333588
+              },
+              {
+                "word": " Repository.",
+                "start": 23.62,
+                "end": 24.3,
+                "probability": 0.9134351313114166
+              }
+            ]
+          },
+          {
+            "text": " Now, an observation from a remote mountain can be checked against other specimens.",
+            "start": 24.3,
+            "end": 29.82,
+            "avg_logprob": -0.15659245304964683,
+            "words": [
+              {
+                "word": " Now,",
+                "start": 24.3,
+                "end": 25.68,
+                "probability": 0.6821928024291992
+              },
+              {
+                "word": " an",
+                "start": 25.82,
+                "end": 25.9,
+                "probability": 0.9963040351867676
+              },
+              {
+                "word": " observation",
+                "start": 25.9,
+                "end": 26.44,
+                "probability": 0.9992941617965698
+              },
+              {
+                "word": " from",
+                "start": 26.44,
+                "end": 26.8,
+                "probability": 0.9973013997077942
+              },
+              {
+                "word": " a",
+                "start": 26.8,
+                "end": 26.9,
+                "probability": 0.998702883720398
+              },
+              {
+                "word": " remote",
+                "start": 26.9,
+                "end": 27.2,
+                "probability": 0.9993398785591125
+              },
+              {
+                "word": " mountain",
+                "start": 27.2,
+                "end": 27.64,
+                "probability": 0.9980364441871643
+              },
+              {
+                "word": " can",
+                "start": 27.64,
+                "end": 28.18,
+                "probability": 0.991905927658081
+              },
+              {
+                "word": " be",
+                "start": 28.18,
+                "end": 28.32,
+                "probability": 0.9991652965545654
+              },
+              {
+                "word": " checked",
+                "start": 28.32,
+                "end": 28.64,
+                "probability": 0.9986788630485535
+              },
+              {
+                "word": " against",
+                "start": 28.64,
+                "end": 28.98,
+                "probability": 0.9986942410469055
+              },
+              {
+                "word": " other",
+                "start": 28.98,
+                "end": 29.32,
+                "probability": 0.9980213642120361
+              },
+              {
+                "word": " specimens.",
+                "start": 29.32,
+                "end": 29.82,
+                "probability": 0.9990384578704834
+              }
+            ]
+          },
+          {
+            "text": " The public recording and the preserved material serve different purposes.",
+            "start": 30.86,
+            "end": 34.94,
+            "avg_logprob": -0.15659245304964683,
+            "words": [
+              {
+                "word": " The",
+                "start": 30.86,
+                "end": 31.1,
+                "probability": 0.9936202168464661
+              },
+              {
+                "word": " public",
+                "start": 31.1,
+                "end": 31.4,
+                "probability": 0.9977032542228699
+              },
+              {
+                "word": " recording",
+                "start": 31.4,
+                "end": 31.88,
+                "probability": 0.9971946477890015
+              },
+              {
+                "word": " and",
+                "start": 31.88,
+                "end": 32.44,
+                "probability": 0.9595444202423096
+              },
+              {
+                "word": " the",
+                "start": 32.44,
+                "end": 32.56,
+                "probability": 0.9981558918952942
+              },
+              {
+                "word": " preserved",
+                "start": 32.56,
+                "end": 32.92,
+                "probability": 0.9940804839134216
+              },
+              {
+                "word": " material",
+                "start": 32.92,
+                "end": 33.46,
+                "probability": 0.9984287619590759
+              },
+              {
+                "word": " serve",
+                "start": 33.46,
+                "end": 34.04,
+                "probability": 0.982660710811615
+              },
+              {
+                "word": " different",
+                "start": 34.04,
+                "end": 34.46,
+                "probability": 0.999098539352417
+              },
+              {
+                "word": " purposes.",
+                "start": 34.46,
+                "end": 34.94,
+                "probability": 0.9990108013153076
+              }
+            ]
+          },
+          {
+            "text": " A viewer can examine the animal's behavior, while a researcher can request material for",
+            "start": 36.06,
+            "end": 41.02,
+            "avg_logprob": -0.15659245304964683,
+            "words": [
+              {
+                "word": " A",
+                "start": 36.06,
+                "end": 36.28,
+                "probability": 0.9958986639976501
+              },
+              {
+                "word": " viewer",
+                "start": 36.28,
+                "end": 36.48,
+                "probability": 0.9974350333213806
+              },
+              {
+                "word": " can",
+                "start": 36.48,
+                "end": 36.76,
+                "probability": 0.9994576573371887
+              },
+              {
+                "word": " examine",
+                "start": 36.76,
+                "end": 37.18,
+                "probability": 0.9978051781654358
+              },
+              {
+                "word": " the",
+                "start": 37.18,
+                "end": 37.4,
+                "probability": 0.9990745782852173
+              },
+              {
+                "word": " animal's",
+                "start": 37.4,
+                "end": 37.94,
+                "probability": 0.9602700471878052
+              },
+              {
+                "word": " behavior,",
+                "start": 37.94,
+                "end": 38.34,
+                "probability": 0.9743645191192627
+              },
+              {
+                "word": " while",
+                "start": 38.7,
+                "end": 39.06,
+                "probability": 0.9974161386489868
+              },
+              {
+                "word": " a",
+                "start": 39.06,
+                "end": 39.16,
+                "probability": 0.9978052973747253
+              },
+              {
+                "word": " researcher",
+                "start": 39.16,
+                "end": 39.54,
+                "probability": 0.9973410964012146
+              },
+              {
+                "word": " can",
+                "start": 39.54,
+                "end": 39.86,
+                "probability": 0.9992367029190063
+              },
+              {
+                "word": " request",
+                "start": 39.86,
+                "end": 40.2,
+                "probability": 0.9992851614952087
+              },
+              {
+                "word": " material",
+                "start": 40.2,
+                "end": 40.74,
+                "probability": 0.9970689415931702
+              },
+              {
+                "word": " for",
+                "start": 40.74,
+                "end": 41.02,
+                "probability": 0.9995180368423462
+              }
+            ]
+          },
+          {
+            "text": " analysis.",
+            "start": 41.02,
+            "end": 41.52,
+            "avg_logprob": -0.15659245304964683,
+            "words": [
+              {
+                "word": " analysis.",
+                "start": 41.02,
+                "end": 41.52,
+                "probability": 0.9990633130073547
+              }
+            ]
+          },
+          {
+            "text": " That is a way to make a brief encounter, outlast the particular ship and crew.",
+            "start": 42.56,
+            "end": 46.84,
+            "avg_logprob": -0.15659245304964683,
+            "words": [
+              {
+                "word": " That",
+                "start": 42.56,
+                "end": 42.86,
+                "probability": 0.9937431216239929
+              },
+              {
+                "word": " is",
+                "start": 42.86,
+                "end": 42.96,
+                "probability": 0.9982433319091797
+              },
+              {
+                "word": " a",
+                "start": 42.96,
+                "end": 43.06,
+                "probability": 0.9974908828735352
+              },
+              {
+                "word": " way",
+                "start": 43.06,
+                "end": 43.18,
+                "probability": 0.9996987581253052
+              },
+              {
+                "word": " to",
+                "start": 43.18,
+                "end": 43.32,
+                "probability": 0.9994829893112183
+              },
+              {
+                "word": " make",
+                "start": 43.32,
+                "end": 43.44,
+                "probability": 0.9995768666267395
+              },
+              {
+                "word": " a",
+                "start": 43.44,
+                "end": 43.6,
+                "probability": 0.9985554814338684
+              },
+              {
+                "word": " brief",
+                "start": 43.6,
+                "end": 43.82,
+                "probability": 0.9966368675231934
+              },
+              {
+                "word": " encounter,",
+                "start": 43.82,
+                "end": 44.34,
+                "probability": 0.9976884126663208
+              },
+              {
+                "word": " outlast",
+                "start": 44.8,
+                "end": 45.26,
+                "probability": 0.9638652503490448
+              },
+              {
+                "word": " the",
+                "start": 45.26,
+                "end": 45.5,
+                "probability": 0.9953033924102783
+              },
+              {
+                "word": " particular",
+                "start": 45.5,
+                "end": 45.88,
+                "probability": 0.9989863038063049
+              },
+              {
+                "word": " ship",
+                "start": 45.88,
+                "end": 46.32,
+                "probability": 0.9979094862937927
+              },
+              {
+                "word": " and",
+                "start": 46.32,
+                "end": 46.54,
+                "probability": 0.9973065853118896
+              },
+              {
+                "word": " crew.",
+                "start": 46.54,
+                "end": 46.84,
+                "probability": 0.9995062351226807
+              }
+            ]
+          },
+          {
+            "text": " The expedition becomes the beginning of a scientific record.",
+            "start": 46.84,
+            "end": 51.32,
+            "avg_logprob": -0.2979163114841168,
+            "words": [
+              {
+                "word": " The",
+                "start": 46.84,
+                "end": 48.08,
+                "probability": 0.7869558930397034
+              },
+              {
+                "word": " expedition",
+                "start": 48.08,
+                "end": 48.5,
+                "probability": 0.9690801501274109
+              },
+              {
+                "word": " becomes",
+                "start": 48.5,
+                "end": 49.2,
+                "probability": 0.9896563291549683
+              },
+              {
+                "word": " the",
+                "start": 49.2,
+                "end": 49.44,
+                "probability": 0.9980403780937195
+              },
+              {
+                "word": " beginning",
+                "start": 49.44,
+                "end": 49.82,
+                "probability": 0.9985149502754211
+              },
+              {
+                "word": " of",
+                "start": 49.82,
+                "end": 50.26,
+                "probability": 0.9737417697906494
+              },
+              {
+                "word": " a",
+                "start": 50.26,
+                "end": 50.36,
+                "probability": 0.9918590188026428
+              },
+              {
+                "word": " scientific",
+                "start": 50.36,
+                "end": 50.8,
+                "probability": 0.9953945279121399
+              },
+              {
+                "word": " record.",
+                "start": 50.8,
+                "end": 51.32,
+                "probability": 0.9993670582771301
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "The discovery does not end when the robot\nreturns to the deck.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "In the 2017 expedition, specimens went to",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.1
+          },
+          {
+            "text": "specialist collections after cataloging.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Biological material was made accessible\nthrough the",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.1
+          },
+          {
+            "text": "Smithsonian's National Museum of Natural\nHistory.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Geological samples were sent to Oregon State",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.1
+          },
+          {
+            "text": "University's Marine Geology Repository.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.1
+          },
+          {
+            "text": "Now an observation from a remote mountain",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.1
+          },
+          {
+            "text": "can be checked against other specimens.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "The public recording and the preserved\nmaterial serve different purposes.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "A viewer can examine the animal's behavior,\nwhile",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.1
+          },
+          {
+            "text": "a researcher can request material for\nanalysis.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "That is a way to make a brief encounter\noutlast the particular ship and crew.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.1
+          },
+          {
+            "text": "The expedition becomes the beginning of a\nscientific record.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      },
+      {
+        "method": "whisper_word_timestamps_ffmpeg_signal_v1",
+        "manifest_sha256": "56138fadab9abb62dc01763248b5b47bc5883c1d7dc9d8a99ea93899e9505e84",
+        "preview_sha256": "41f15e38f062e04786462785f2d18036ef1ee67c3d83bbe0db0fb5b8cd1f4d17",
+        "voice_sha256": "0360ef8c2f45ece906cef37a6b960162489b6223067aadeaec89012787bc9ba9",
+        "script_wer": 0.0,
+        "caption_match_fraction": 1.0,
+        "max_caption_offset_seconds": 0.725,
+        "min_cue_match_fraction": 1.0,
+        "signal": {
+          "lufs": -16.19,
+          "true_peak_dbfs": -2.84,
+          "longest_silence_s": 1.1,
+          "duration_s": 50.0693125
+        },
+        "transcript": "Nine years later, NOAA returned to deep waters near American Samoa. In 2026, the expedition made 12 trips to the seafloor and mapped over 46,000 square kilometers. Three nodule fields lay more than 5,000 meters down. Researchers documented the shapes, sizes, and visually estimated abundance of the nodules. These observations guide questions about mineral deposits. But a visual estimate is not a chemical assay. Think back to that first camera view. A map locates the question, video preserves context, and samples permit other tests. The robot doesn't need to solve every mystery. It brings the evidence together so the investigation can continue.",
+        "segments": [
+          {
+            "text": " Nine years later, NOAA returned to deep waters near American Samoa.",
+            "start": 0.0,
+            "end": 4.58,
+            "avg_logprob": -0.13589608709017437,
+            "words": [
+              {
+                "word": " Nine",
+                "start": 0.0,
+                "end": 0.64,
+                "probability": 0.1371394544839859
+              },
+              {
+                "word": " years",
+                "start": 0.64,
+                "end": 0.9,
+                "probability": 0.9963560104370117
+              },
+              {
+                "word": " later,",
+                "start": 0.9,
+                "end": 1.3,
+                "probability": 0.997958779335022
+              },
+              {
+                "word": " NOAA",
+                "start": 1.84,
+                "end": 2.04,
+                "probability": 0.9556270837783813
+              },
+              {
+                "word": " returned",
+                "start": 2.04,
+                "end": 2.64,
+                "probability": 0.9880216121673584
+              },
+              {
+                "word": " to",
+                "start": 2.64,
+                "end": 2.86,
+                "probability": 0.999011754989624
+              },
+              {
+                "word": " deep",
+                "start": 2.86,
+                "end": 3.06,
+                "probability": 0.9931939840316772
+              },
+              {
+                "word": " waters",
+                "start": 3.06,
+                "end": 3.46,
+                "probability": 0.9978616833686829
+              },
+              {
+                "word": " near",
+                "start": 3.46,
+                "end": 3.68,
+                "probability": 0.9936646223068237
+              },
+              {
+                "word": " American",
+                "start": 3.68,
+                "end": 4.24,
+                "probability": 0.9937390089035034
+              },
+              {
+                "word": " Samoa.",
+                "start": 4.24,
+                "end": 4.58,
+                "probability": 0.9993767142295837
+              }
+            ]
+          },
+          {
+            "text": " In 2026, the expedition made 12 trips to the seafloor and mapped over 46,000 square kilometers.",
+            "start": 5.82,
+            "end": 12.82,
+            "avg_logprob": -0.13589608709017437,
+            "words": [
+              {
+                "word": " In",
+                "start": 5.82,
+                "end": 5.94,
+                "probability": 0.9811057448387146
+              },
+              {
+                "word": " 2026,",
+                "start": 5.94,
+                "end": 6.86,
+                "probability": 0.9910598695278168
+              },
+              {
+                "word": " the",
+                "start": 7.38,
+                "end": 7.46,
+                "probability": 0.984619677066803
+              },
+              {
+                "word": " expedition",
+                "start": 7.46,
+                "end": 7.84,
+                "probability": 0.9684190154075623
+              },
+              {
+                "word": " made",
+                "start": 7.84,
+                "end": 8.34,
+                "probability": 0.9977363348007202
+              },
+              {
+                "word": " 12",
+                "start": 8.34,
+                "end": 8.62,
+                "probability": 0.932183027267456
+              },
+              {
+                "word": " trips",
+                "start": 8.62,
+                "end": 8.98,
+                "probability": 0.9991399049758911
+              },
+              {
+                "word": " to",
+                "start": 8.98,
+                "end": 9.18,
+                "probability": 0.9990070462226868
+              },
+              {
+                "word": " the",
+                "start": 9.18,
+                "end": 9.3,
+                "probability": 0.9992432594299316
+              },
+              {
+                "word": " seafloor",
+                "start": 9.3,
+                "end": 9.76,
+                "probability": 0.9112364252408346
+              },
+              {
+                "word": " and",
+                "start": 9.76,
+                "end": 10.24,
+                "probability": 0.9156765341758728
+              },
+              {
+                "word": " mapped",
+                "start": 10.24,
+                "end": 10.5,
+                "probability": 0.9963285326957703
+              },
+              {
+                "word": " over",
+                "start": 10.5,
+                "end": 10.82,
+                "probability": 0.998211145401001
+              },
+              {
+                "word": " 46",
+                "start": 10.82,
+                "end": 11.22,
+                "probability": 0.9788893461227417
+              },
+              {
+                "word": ",000",
+                "start": 11.22,
+                "end": 11.98,
+                "probability": 0.9878651797771454
+              },
+              {
+                "word": " square",
+                "start": 11.98,
+                "end": 12.24,
+                "probability": 0.9374241232872009
+              },
+              {
+                "word": " kilometers.",
+                "start": 12.24,
+                "end": 12.82,
+                "probability": 0.9521380066871643
+              }
+            ]
+          },
+          {
+            "text": " Three nodule fields lay more than 5,000 meters down.",
+            "start": 13.92,
+            "end": 17.28,
+            "avg_logprob": -0.13589608709017437,
+            "words": [
+              {
+                "word": " Three",
+                "start": 13.92,
+                "end": 14.24,
+                "probability": 0.9850751161575317
+              },
+              {
+                "word": " nodule",
+                "start": 14.24,
+                "end": 14.6,
+                "probability": 0.9890360832214355
+              },
+              {
+                "word": " fields",
+                "start": 14.6,
+                "end": 15.1,
+                "probability": 0.9992293119430542
+              },
+              {
+                "word": " lay",
+                "start": 15.1,
+                "end": 15.4,
+                "probability": 0.9835334420204163
+              },
+              {
+                "word": " more",
+                "start": 15.4,
+                "end": 15.56,
+                "probability": 0.9988652467727661
+              },
+              {
+                "word": " than",
+                "start": 15.56,
+                "end": 15.76,
+                "probability": 0.9971176385879517
+              },
+              {
+                "word": " 5",
+                "start": 15.76,
+                "end": 16.12,
+                "probability": 0.8958292603492737
+              },
+              {
+                "word": ",000",
+                "start": 16.12,
+                "end": 16.54,
+                "probability": 0.9987825453281403
+              },
+              {
+                "word": " meters",
+                "start": 16.54,
+                "end": 16.72,
+                "probability": 0.9796050786972046
+              },
+              {
+                "word": " down.",
+                "start": 16.72,
+                "end": 17.28,
+                "probability": 0.9976504445075989
+              }
+            ]
+          },
+          {
+            "text": " Researchers documented the shapes, sizes, and visually estimated abundance of the nodules.",
+            "start": 18.42,
+            "end": 23.92,
+            "avg_logprob": -0.13589608709017437,
+            "words": [
+              {
+                "word": " Researchers",
+                "start": 18.42,
+                "end": 18.72,
+                "probability": 0.990327775478363
+              },
+              {
+                "word": " documented",
+                "start": 18.72,
+                "end": 19.54,
+                "probability": 0.9937295913696289
+              },
+              {
+                "word": " the",
+                "start": 19.54,
+                "end": 19.76,
+                "probability": 0.9989257454872131
+              },
+              {
+                "word": " shapes,",
+                "start": 19.76,
+                "end": 20.16,
+                "probability": 0.9986737966537476
+              },
+              {
+                "word": " sizes,",
+                "start": 20.58,
+                "end": 20.96,
+                "probability": 0.9987059831619263
+              },
+              {
+                "word": " and",
+                "start": 21.56,
+                "end": 21.68,
+                "probability": 0.9995328187942505
+              },
+              {
+                "word": " visually",
+                "start": 21.68,
+                "end": 22.02,
+                "probability": 0.9946363568305969
+              },
+              {
+                "word": " estimated",
+                "start": 22.02,
+                "end": 22.68,
+                "probability": 0.8479424118995667
+              },
+              {
+                "word": " abundance",
+                "start": 22.68,
+                "end": 23.08,
+                "probability": 0.9961658716201782
+              },
+              {
+                "word": " of",
+                "start": 23.08,
+                "end": 23.36,
+                "probability": 0.9988352656364441
+              },
+              {
+                "word": " the",
+                "start": 23.36,
+                "end": 23.48,
+                "probability": 0.9963082671165466
+              },
+              {
+                "word": " nodules.",
+                "start": 23.48,
+                "end": 23.92,
+                "probability": 0.9971065521240234
+              }
+            ]
+          },
+          {
+            "text": " These observations guide questions about mineral deposits.",
+            "start": 23.92,
+            "end": 28.36,
+            "avg_logprob": -0.18916668984797094,
+            "words": [
+              {
+                "word": " These",
+                "start": 23.92,
+                "end": 25.22,
+                "probability": 0.8037378787994385
+              },
+              {
+                "word": " observations",
+                "start": 25.22,
+                "end": 25.9,
+                "probability": 0.9935761094093323
+              },
+              {
+                "word": " guide",
+                "start": 25.9,
+                "end": 26.38,
+                "probability": 0.998561441898346
+              },
+              {
+                "word": " questions",
+                "start": 26.38,
+                "end": 27.12,
+                "probability": 0.9948946237564087
+              },
+              {
+                "word": " about",
+                "start": 27.12,
+                "end": 27.42,
+                "probability": 0.9990744590759277
+              },
+              {
+                "word": " mineral",
+                "start": 27.42,
+                "end": 27.78,
+                "probability": 0.9976119995117188
+              },
+              {
+                "word": " deposits.",
+                "start": 27.78,
+                "end": 28.36,
+                "probability": 0.9988011121749878
+              }
+            ]
+          },
+          {
+            "text": " But a visual estimate is not a chemical assay.",
+            "start": 29.42,
+            "end": 32.1,
+            "avg_logprob": -0.18916668984797094,
+            "words": [
+              {
+                "word": " But",
+                "start": 29.42,
+                "end": 29.64,
+                "probability": 0.9874885678291321
+              },
+              {
+                "word": " a",
+                "start": 29.64,
+                "end": 29.74,
+                "probability": 0.9790562987327576
+              },
+              {
+                "word": " visual",
+                "start": 29.74,
+                "end": 30.02,
+                "probability": 0.9979606866836548
+              },
+              {
+                "word": " estimate",
+                "start": 30.02,
+                "end": 30.5,
+                "probability": 0.9993728995323181
+              },
+              {
+                "word": " is",
+                "start": 30.5,
+                "end": 30.98,
+                "probability": 0.9958958625793457
+              },
+              {
+                "word": " not",
+                "start": 30.98,
+                "end": 31.18,
+                "probability": 0.9990399479866028
+              },
+              {
+                "word": " a",
+                "start": 31.18,
+                "end": 31.3,
+                "probability": 0.9988105297088623
+              },
+              {
+                "word": " chemical",
+                "start": 31.3,
+                "end": 31.62,
+                "probability": 0.9983717799186707
+              },
+              {
+                "word": " assay.",
+                "start": 31.62,
+                "end": 32.1,
+                "probability": 0.9906170964241028
+              }
+            ]
+          },
+          {
+            "text": " Think back to that first camera view.",
+            "start": 33.28,
+            "end": 34.92,
+            "avg_logprob": -0.18916668984797094,
+            "words": [
+              {
+                "word": " Think",
+                "start": 33.28,
+                "end": 33.4,
+                "probability": 0.9947142004966736
+              },
+              {
+                "word": " back",
+                "start": 33.4,
+                "end": 33.64,
+                "probability": 0.9990656971931458
+              },
+              {
+                "word": " to",
+                "start": 33.64,
+                "end": 33.82,
+                "probability": 0.9990960359573364
+              },
+              {
+                "word": " that",
+                "start": 33.82,
+                "end": 33.98,
+                "probability": 0.9963598847389221
+              },
+              {
+                "word": " first",
+                "start": 33.98,
+                "end": 34.26,
+                "probability": 0.9965826869010925
+              },
+              {
+                "word": " camera",
+                "start": 34.26,
+                "end": 34.6,
+                "probability": 0.9306081533432007
+              },
+              {
+                "word": " view.",
+                "start": 34.6,
+                "end": 34.92,
+                "probability": 0.9986183643341064
+              }
+            ]
+          },
+          {
+            "text": " A map locates the question, video preserves context, and samples permit other tests.",
+            "start": 35.82,
+            "end": 41.1,
+            "avg_logprob": -0.18916668984797094,
+            "words": [
+              {
+                "word": " A",
+                "start": 35.82,
+                "end": 36.1,
+                "probability": 0.9946300983428955
+              },
+              {
+                "word": " map",
+                "start": 36.1,
+                "end": 36.3,
+                "probability": 0.9963212013244629
+              },
+              {
+                "word": " locates",
+                "start": 36.3,
+                "end": 36.76,
+                "probability": 0.9993374645709991
+              },
+              {
+                "word": " the",
+                "start": 36.76,
+                "end": 36.92,
+                "probability": 0.9990137815475464
+              },
+              {
+                "word": " question,",
+                "start": 36.92,
+                "end": 37.3,
+                "probability": 0.9982339143753052
+              },
+              {
+                "word": " video",
+                "start": 37.76,
+                "end": 38.06,
+                "probability": 0.5284712314605713
+              },
+              {
+                "word": " preserves",
+                "start": 38.06,
+                "end": 38.54,
+                "probability": 0.9765349626541138
+              },
+              {
+                "word": " context,",
+                "start": 38.54,
+                "end": 39.1,
+                "probability": 0.995506763458252
+              },
+              {
+                "word": " and",
+                "start": 39.64,
+                "end": 39.72,
+                "probability": 0.9979318380355835
+              },
+              {
+                "word": " samples",
+                "start": 39.72,
+                "end": 40.12,
+                "probability": 0.9969649910926819
+              },
+              {
+                "word": " permit",
+                "start": 40.12,
+                "end": 40.4,
+                "probability": 0.9951489567756653
+              },
+              {
+                "word": " other",
+                "start": 40.4,
+                "end": 40.7,
+                "probability": 0.9993002414703369
+              },
+              {
+                "word": " tests.",
+                "start": 40.7,
+                "end": 41.1,
+                "probability": 0.9978728294372559
+              }
+            ]
+          },
+          {
+            "text": " The robot doesn't need to solve every mystery.",
+            "start": 42.08,
+            "end": 44.56,
+            "avg_logprob": -0.18916668984797094,
+            "words": [
+              {
+                "word": " The",
+                "start": 42.08,
+                "end": 42.3,
+                "probability": 0.9964595437049866
+              },
+              {
+                "word": " robot",
+                "start": 42.3,
+                "end": 42.68,
+                "probability": 0.9969428181648254
+              },
+              {
+                "word": " doesn't",
+                "start": 42.68,
+                "end": 43.22,
+                "probability": 0.9889035820960999
+              },
+              {
+                "word": " need",
+                "start": 43.22,
+                "end": 43.38,
+                "probability": 0.998542070388794
+              },
+              {
+                "word": " to",
+                "start": 43.38,
+                "end": 43.54,
+                "probability": 0.9993263483047485
+              },
+              {
+                "word": " solve",
+                "start": 43.54,
+                "end": 43.82,
+                "probability": 0.9992495179176331
+              },
+              {
+                "word": " every",
+                "start": 43.82,
+                "end": 44.16,
+                "probability": 0.9982128143310547
+              },
+              {
+                "word": " mystery.",
+                "start": 44.16,
+                "end": 44.56,
+                "probability": 0.9993450045585632
+              }
+            ]
+          },
+          {
+            "text": " It brings the evidence together so the investigation can continue.",
+            "start": 45.58,
+            "end": 49.4,
+            "avg_logprob": -0.18916668984797094,
+            "words": [
+              {
+                "word": " It",
+                "start": 45.58,
+                "end": 45.86,
+                "probability": 0.9962083101272583
+              },
+              {
+                "word": " brings",
+                "start": 45.86,
+                "end": 46.1,
+                "probability": 0.9981569647789001
+              },
+              {
+                "word": " the",
+                "start": 46.1,
+                "end": 46.32,
+                "probability": 0.9985332489013672
+              },
+              {
+                "word": " evidence",
+                "start": 46.32,
+                "end": 46.72,
+                "probability": 0.9988382458686829
+              },
+              {
+                "word": " together",
+                "start": 46.72,
+                "end": 47.14,
+                "probability": 0.999228835105896
+              },
+              {
+                "word": " so",
+                "start": 47.14,
+                "end": 47.74,
+                "probability": 0.6831852197647095
+              },
+              {
+                "word": " the",
+                "start": 47.74,
+                "end": 47.88,
+                "probability": 0.9940324425697327
+              },
+              {
+                "word": " investigation",
+                "start": 47.88,
+                "end": 48.5,
+                "probability": 0.9993361830711365
+              },
+              {
+                "word": " can",
+                "start": 48.5,
+                "end": 48.94,
+                "probability": 0.9990357160568237
+              },
+              {
+                "word": " continue.",
+                "start": 48.94,
+                "end": 49.4,
+                "probability": 0.9997801184654236
+              }
+            ]
+          }
+        ],
+        "cues": [
+          {
+            "text": "Nine years later, NOAA returned to deep waters\nnear American Samoa.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "In 2026, the expedition made 12 trips to the",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.067
+          },
+          {
+            "text": "seafloor and mapped over 46,000 square\nkilometers.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Three nodule fields lay more than 5,000 meters\ndown.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Researchers documented the shapes, sizes, and",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.44
+          },
+          {
+            "text": "visually estimated abundance of the nodules.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "These observations guide questions about\nmineral deposits.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.725
+          },
+          {
+            "text": "But a visual estimate is not a chemical assay.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "Think back to that first camera view.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "A map locates the question, video preserves",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "context, and samples permit other tests.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0.282
+          },
+          {
+            "text": "The robot doesn't need to solve every mystery.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          },
+          {
+            "text": "It brings the evidence together so the\ninvestigation can continue.",
+            "match_fraction": 1.0,
+            "max_offset_s": 0
+          }
+        ],
+        "caption_text_matches_script": true,
+        "passed": true
+      }
+    ],
+    "final_signal": {
+      "lufs": -16.45,
+      "true_peak_dbfs": -1.28,
+      "longest_silence_s": 1.15,
+      "duration_s": 296.0213125
+    }
+  }
+}
