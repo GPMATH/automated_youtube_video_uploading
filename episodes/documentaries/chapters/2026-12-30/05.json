@@ -34,13 +34,13 @@
   "shots": [
     {
       "source": 0,
-      "start": 29,
+      "start": 33.5,
       "duration": 5.766666666666667,
       "mode": "wide"
     },
     {
       "source": 1,
-      "start": 99,
+      "start": 100.0,
       "duration": 5.8,
       "mode": "wide"
     },
