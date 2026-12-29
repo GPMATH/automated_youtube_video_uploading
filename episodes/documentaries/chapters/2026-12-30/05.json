@@ -1,13 +1,13 @@
 {
   "chapter_title": "A journey after the dive",
-  "script": "The discovery does not end when the robot returns to the deck. In the twenty seventeen expedition, specimens went to specialist collections after cataloguing. Biological material was made accessible through the Smithsonian's National Museum of Natural History. Geological samples were sent to Oregon State University's Marine Geology Repository. Now an observation from a remote mountain can be checked against other specimens. The public recording and the preserved material serve different purposes. A viewer can examine the animal's behaviour, while a researcher can request material for analysis. That is a way to make a brief encounter outlast the particular ship and crew. The expedition becomes the beginning of a scientific record.",
+  "script": "The discovery does not end when the robot returns to the deck. In the 2017 expedition, specimens went to specialist collections after cataloging. Biological material was made accessible through the Smithsonian's National Museum of Natural History. Geological samples were sent to Oregon State University's Marine Geology Repository. Now an observation from a remote mountain can be checked against other specimens. The public recording and the preserved material serve different purposes. A viewer can examine the animal's behavior, while a researcher can request material for analysis. That is a way to make a brief encounter outlast the particular ship and crew. The expedition becomes the beginning of a scientific record.",
   "sources": [
     {
-      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/10/dive15-zoom-1280x720-1.mp4",
-      "page": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2306-gallery-media-dive15-zoom/",
-      "credit": "NOAA Ocean Exploration, Seascape Alaska",
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/07/value-1920x1080-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-dailyupdates-value-value/",
+      "credit": "NOAA Office of Ocean Exploration and Research, Windows to the Deep 2019",
       "rights_evidence": "Verified 2026-12-29: official NOAA Ocean Exploration page lists this exact downloadable HD video with the quoted NOAA expedition credit and no copyright reservation in its caption. NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ and media kit https://oceanexplorer.noaa.gov/about/media-kit/ permit public-domain dissemination unless specifically copyrighted; preserve visible source attribution; original source audio excluded.",
-      "sha256": "838feba42e2acb801810ecc16d6da9de84f608a24dcd99077c70e19d1d251bdb"
+      "sha256": "74c1a97897e39ec5077bfc3a4de8f6830f6dd29da5bf00ffa7ec79bf3d6021a6"
     },
     {
       "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2026/11/ex2606-summary.mp4",
@@ -17,140 +17,145 @@
       "sha256": "2468a7dcd63d686373f01e8d68935e0816415111674603c0631bb8cec3c3d43d"
     },
     {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/10/dive15-zoom-1280x720-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2306-gallery-media-dive15-zoom/",
+      "credit": "NOAA Ocean Exploration, Seascape Alaska",
+      "rights_evidence": "Verified 2026-12-29: official NOAA Ocean Exploration page lists this exact downloadable HD video with the quoted NOAA expedition credit and no copyright reservation in its caption. NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ and media kit https://oceanexplorer.noaa.gov/about/media-kit/ permit public-domain dissemination unless specifically copyrighted; preserve visible source attribution; original source audio excluded.",
+      "sha256": "838feba42e2acb801810ecc16d6da9de84f608a24dcd99077c70e19d1d251bdb"
+    },
+    {
       "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2018/06/leg2-1.mp4",
       "page": "https://oceanexplorer.noaa.gov/multimedia/edu-themes-seamounts-media-video-multimedia-ne-us-canyons/",
       "credit": "NOAA Ocean Exploration, Northeast U.S. Canyons Expedition 2013",
       "rights_evidence": "Verified 2026-12-29: official NOAA Ocean Exploration page lists this exact downloadable HD video with the quoted NOAA expedition credit and no copyright reservation in its caption. NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ and media kit https://oceanexplorer.noaa.gov/about/media-kit/ permit public-domain dissemination unless specifically copyrighted; preserve visible source attribution; original source audio excluded.",
       "sha256": "c6ed570776c5e768eece1e6efd2804f7a251280b103169d89d15daf6db58e8d3"
-    },
-    {
-      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2019/07/value-1920x1080-1.mp4",
-      "page": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-dailyupdates-value-value/",
-      "credit": "NOAA Office of Ocean Exploration and Research, Windows to the Deep 2019",
-      "rights_evidence": "Verified 2026-12-29: official NOAA Ocean Exploration page lists this exact downloadable HD video with the quoted NOAA expedition credit and no copyright reservation in its caption. NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ and media kit https://oceanexplorer.noaa.gov/about/media-kit/ permit public-domain dissemination unless specifically copyrighted; preserve visible source attribution; original source audio excluded.",
-      "sha256": "74c1a97897e39ec5077bfc3a4de8f6830f6dd29da5bf00ffa7ec79bf3d6021a6"
     }
   ],
   "shots": [
     {
       "source": 0,
-      "start": 4,
+      "start": 29,
       "duration": 5.766666666666667,
       "mode": "wide"
     },
     {
       "source": 1,
-      "start": 103,
+      "start": 99,
       "duration": 5.8,
       "mode": "wide"
     },
     {
-      "source": 0,
+      "source": 2,
       "start": 34,
       "duration": 5.766666666666667,
       "mode": "wide"
     },
     {
-      "source": 2,
-      "start": 49,
-      "duration": 5.8,
-      "mode": "wide"
-    },
-    {
-      "source": 2,
-      "start": 100,
-      "duration": 5.766666666666667,
-      "mode": "wide"
-    },
-    {
-      "source": 2,
-      "start": 111,
+      "source": 3,
+      "start": 74,
       "duration": 5.8,
       "mode": "wide"
     },
     {
       "source": 3,
+      "start": 64,
+      "duration": 5.766666666666667,
+      "mode": "wide"
+    },
+    {
+      "source": 3,
+      "start": 82,
+      "duration": 5.8,
+      "mode": "wide"
+    },
+    {
+      "source": 0,
       "start": 68,
       "duration": 5.766666666666667,
       "mode": "wide"
     },
     {
-      "source": 3,
+      "source": 0,
       "start": 77,
       "duration": 5.8,
       "mode": "wide"
     },
     {
-      "source": 3,
-      "start": 96,
+      "source": 0,
+      "start": 57,
       "duration": 5.766666666666667,
       "mode": "wide"
     }
   ],
   "captions": [
     {
-      "start": 0.0,
-      "end": 4.725,
+      "start": 0,
+      "end": 4.24,
       "text": "The discovery does not end when the robot\nreturns to the deck."
     },
     {
-      "start": 4.805,
-      "end": 10.317,
-      "text": "In the twenty seventeen expedition, specimens\nwent to specialist collections after"
+      "start": 5.0,
+      "end": 8.3,
+      "text": "In the 2017 expedition, specimens went to"
     },
     {
-      "start": 10.317,
-      "end": 11.18,
-      "text": "cataloguing."
+      "start": 8.3,
+      "end": 10.92,
+      "text": "specialist collections after cataloging."
     },
     {
-      "start": 11.26,
-      "end": 16.948,
-      "text": "Biological material was made accessible\nthrough the Smithsonian's National Museum"
+      "start": 11.46,
+      "end": 14.48,
+      "text": "Biological material was made accessible\nthrough the"
     },
     {
-      "start": 16.948,
-      "end": 18.335,
-      "text": "of Natural History."
+      "start": 14.48,
+      "end": 17.84,
+      "text": "Smithsonian's National Museum of Natural\nHistory."
     },
     {
-      "start": 18.415,
-      "end": 24.083,
-      "text": "Geological samples were sent to Oregon State\nUniversity's Marine Geology"
+      "start": 19.02,
+      "end": 21.5,
+      "text": "Geological samples were sent to Oregon State"
     },
     {
-      "start": 24.083,
-      "end": 25.015,
-      "text": "Repository."
+      "start": 21.5,
+      "end": 24.2,
+      "text": "University's Marine Geology Repository."
     },
     {
-      "start": 25.095,
-      "end": 30.57,
-      "text": "Now an observation from a remote mountain can\nbe checked against other specimens."
+      "start": 24.2,
+      "end": 27.54,
+      "text": "Now an observation from a remote mountain"
     },
     {
-      "start": 30.65,
-      "end": 35.7,
+      "start": 27.54,
+      "end": 29.94,
+      "text": "can be checked against other specimens."
+    },
+    {
+      "start": 30.74,
+      "end": 35.08,
       "text": "The public recording and the preserved\nmaterial serve different purposes."
     },
     {
-      "start": 35.78,
-      "end": 41.339,
-      "text": "A viewer can examine the animal's behaviour,\nwhile a researcher can request material"
+      "start": 35.98,
+      "end": 38.96,
+      "text": "A viewer can examine the animal's behavior,\nwhile"
     },
     {
-      "start": 41.339,
-      "end": 42.255,
-      "text": "for analysis."
+      "start": 38.96,
+      "end": 41.66,
+      "text": "a researcher can request material for\nanalysis."
     },
     {
-      "start": 42.335,
-      "end": 47.535,
+      "start": 42.46,
+      "end": 46.74,
       "text": "That is a way to make a brief encounter\noutlast the particular ship and crew."
     },
     {
-      "start": 47.615,
-      "end": 52.015,
+      "start": 46.74,
+      "end": 51.46,
       "text": "The expedition becomes the beginning of a\nscientific record."
     }
   ],
@@ -164,7 +169,7 @@
       ],
       "source_ref": "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1702/logs/feb23/welcome.html",
       "start": 0.0,
-      "end": 11.18
+      "end": 10.0
     },
     {
       "kind": "context",
@@ -175,7 +180,7 @@
       ],
       "source_ref": "https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1702/logs/feb23/welcome.html",
       "start": 11.26,
-      "end": 25.015
+      "end": 21.26
     },
     {
       "kind": "context",
@@ -186,7 +191,7 @@
       ],
       "source_ref": "https://collections.si.edu/search/results.htm?fq=scientific_name%3A%22Anthomastus+sp.%22&q=%22Deep+Discoverer+ROV%3B+Okeanos+Explorer+R%2FV%22",
       "start": 25.095,
-      "end": 39.895
+      "end": 35.095
     },
     {
       "kind": "mechanism",
