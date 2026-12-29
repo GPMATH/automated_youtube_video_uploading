@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-30",
+  "title": "Why Deep-Sea Discoveries Don’t End When the Robot Surfaces",
+  "preview_run_id": 52452458392,
+  "manifest_sha256": "714c63ed25b939a46f455d34b8e9cf79f56f73c975319c4b8c7138ffd2b385b3",
+  "preview_sha256": "979b2362385cbad2f5d587d31682520c7ac8937934b37679eae618e1b69e8bfe",
+  "verdict": "HOLD",
+  "release_authority": false,
+  "technical": {
+    "reviewer": "Independent technical quality reviewer",
+    "verdict": "HOLD",
+    "mode": "measured",
+    "evidence": "Inspected all 390 timeline frames, 25 contact sheets and both graphic sheets, all captions and ASR/signal evidence. All six chapter hashes match; full decode; duration 296.187696s; final -16.45 LUFS, -1.28 dBTP, 1.15s longest silence.",
+    "issues": [
+      "00:53.57 VOICE OF graphic conflicts with new synthetic caption/speaker attribution",
+      "03:13.97–03:16.87 caption overlaps original Cape Canaveral map label",
+      "Wrong preceding expedition credit briefly at 02:01.20, 03:07.97, 03:19.73, 03:25.53 and 04:37.37 around transitions. Bind credits to exact rendered source boundaries."
+    ]
+  },
+  "editorial": {
+    "reviewer": "Independent editorial compliance officer",
+    "verdict": "HOLD",
+    "mode": "measured",
+    "checks": {
+      "original_research_and_commentary": true,
+      "rights_and_traceability": false,
+      "meaningful_visual_transformation": false,
+      "channel_variation_and_inventory": true,
+      "narration_and_delivery": false
+    },
+    "evidence": "NOAA and Smithsonian claims corroborated; 21 real explanatory graphics across three types; 49 shots, longest 6.3s, no exact prior footage overlap. ASR passes. Conditional NOAA permissions require accurate credits; no legal or YPP guarantee.",
+    "issues": [
+      "Misleading source voice label at 00:53.57; on-camera speaker at 03:19.73–03:20.00 implies incorrect synthetic voice attribution.",
+      "Mismatched credits at 03:07.97, 03:19.73, 04:37.37; map label obscured at 03:13.97–03:16.87."
+    ],
+    "exceptions": []
+  },
+  "operations_handoff": "This HOLD is for the superseded exact preview only; current status lists new final revised preview run 52453672463. Review the final exact artifact independently, especially all transition credits, source labels and caption collisions. No queue/upload or sidecar from this record. If the final revision remains held, no additional repair; choose distinct qualified replacement if available or leave Dec 30 19:00 vacant. Never duplicate or publish late."
+}
