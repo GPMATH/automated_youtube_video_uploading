@@ -1,7 +1,7 @@
 {
   "id": "2026-12-30",
   "title": "Why Deep-Sea Discoveries Don’t End When the Robot Surfaces",
-  "state": "OPERATIONS_HOLD_RECONCILIATION",
+  "state": "SCHEDULED_OPERATIONS_HOLD_RECONCILIATION",
   "scheduled_local": "2026-12-30T19:00:00+02:00",
   "duration_seconds": 296.187696,
   "preview_run_id": 52453672463,
@@ -28,8 +28,8 @@
     "issues": [],
     "reconciliation": "Reviewer expressly denies issuing repository HOLD; independently confirmed all five cited cut-frame crops, correct source credits thereafter, renderer rounding, and sustained/documented NOAA attribution. One-frame defects not material to rights/traceability criteria; no waiver of other HOLD."
   },
-  "next_action": "OPERATIONS URGENT — reconcile independently recorded HOLD commit 86a3111 against actual distinct reviewer approvals before Dec 30 authorized publication. Queue had already been committed on those genuine approvals before conflicting status was discovered; release run 52454891843 is in progress. No cancellation capability in GitHub connector, browser is logged out. If a separate authoritative HOLD remains, stop/unschedule the pending video in YouTube Studio before authorized slot; do not retry or publish late. Verify release receipt/actual channel state. Future producer correct single-frame attribution rounding.",
-  "checked_at_utc": "2026-12-29T05:16:17.560Z",
+  "next_action": "OPERATIONS URGENT — before the 17:00 pre-deadline check, reconcile preceding recorded HOLD (commit 86a3111) with genuine independent final technical and editorial APPROVED agents who denied issuing that HOLD. Actual scheduled private video RwjnybKstwc is confirmed for Dec 30 19:00 Vilnius. If the separately recorded HOLD is authoritative or not resolved, unschedule in YouTube Studio before the slot; do not make a late or duplicate retry. Review the exact transition-credit timing defect; future renderers should fix cut-frame ASS centisecond rounding. If HOLD resolved in favor of authentic approvals, verify public status after authorized slot. No legal/YPP guarantee.",
+  "checked_at_utc": "2026-12-29T05:16:47.508Z",
   "previous_preview_run_id": 52452458392,
   "previous_preview_sha256": "979b2362385cbad2f5d587d31682520c7ac8937934b37679eae618e1b69e8bfe",
   "repair_summary": "Two exact reviewed-draft revision attempts exhausted. Final repaired source voice/map collisions are cleared but brief wrong expedition credits persist at multiple cuts. Fix credit synchronization to actual encoded frame boundaries for future eligible cuts, preserving original source attribution.",
@@ -37,8 +37,14 @@
   "repair_count_note": "Two exact reviewed-draft revision attempts; the earlier chapter-six length adjustment occurred before a complete draft or preview.",
   "preview_sha256": "a0ed3b096953e0b049fcc12c64f1a5065ea0b4924e7a6a587f66882f05d0e701",
   "queue_committed": true,
-  "video_id": null,
-  "receipt": null,
+  "video_id": "RwjnybKstwc",
+  "receipt": {
+    "documentary": "2026-12-30",
+    "video_id": "RwjnybKstwc",
+    "publish_at": "2026-12-30T17:00:00Z",
+    "watch_url": "https://www.youtube.com/watch?v=RwjnybKstwc",
+    "state": "scheduled"
+  },
   "replacement_candidate": "No distinct eligible rendered documentary replacement identified in repository history/queue and channel-health records; do not make a late or duplicate upload.",
   "analytics_decision": "Latest analytics report Dec 28 19:58 UTC: connected, but no first_3_full_days comparable documentary cohort. No performance inference or copying winner; one creative hypothesis is a clear question resolved by evidence chain. Prior Dec 28 release public per Dec 29 channel-health check.",
   "conflicting_hold_record": {
@@ -76,5 +82,10 @@
     "commit": "86a31114499b6c749cc0415c626abc444cb112b7"
   },
   "queue_commit": "d8cf5e880ac267c8beb9212d0506211edf690e33",
-  "release_run_id": 52454891843
+  "release_run_id": 52454891843,
+  "watch_url": "https://www.youtube.com/watch?v=RwjnybKstwc",
+  "receipt_artifact_id": 18116658699,
+  "editorial_release_report_artifact_id": 18117520760,
+  "channel_id": "UCFl7kh850ws6CjGeU84ISdw",
+  "release_confirmation": "Exact release workflow completed and produced actual YouTube API schedule receipt, with same-run video SHA/manifest verification, channel validation, private status and authorized date checks. No retry."
 }
