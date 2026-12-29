@@ -1,0 +1,46 @@
+{
+  "voice": "af_bella",
+  "sources": [
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2018/05/sampling_1280x720.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1702-sampling/",
+      "credit": "NOAA Ocean Exploration, 2017 American Samoa",
+      "rights_evidence": "Verified 2026-12-29: official NOAA Ocean Exploration page lists this exact downloadable HD video with the quoted NOAA expedition credit and no copyright reservation in its caption. NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ and media kit https://oceanexplorer.noaa.gov/about/media-kit/ permit public-domain dissemination unless specifically copyrighted; preserve visible source attribution; original source audio excluded."
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_title": "Finding the question",
+      "voice": "af_bella",
+      "speed": 1.04,
+      "lines": [
+        "Before a robot reaches the bottom, scientists can survey the terrain.",
+        "In 2019, NOAA's exploration ship mapped deep water off the southeastern United States.",
+        "The next leg combined mapping with 19 robot trips to the seafloor.",
+        "A map helps reveal where to look, not everything living there.",
+        "At the bottom, close images give the team additional information.",
+        "The robot Deep Discoverer can zoom in on a 3-inch organism from 10 feet away.",
+        "A wider view from its companion vehicle places that detail in its surroundings.",
+        "A close view and a landscape view answer different questions.",
+        "Together, they help scientists decide which observations deserve a closer investigation."
+      ]
+    },
+    {
+      "chapter_title": "A larger picture",
+      "voice": "af_bella",
+      "speed": 1.04,
+      "lines": [
+        "Nine years later, NOAA returned to deep waters near American Samoa.",
+        "In 2026, the expedition made 12 trips to the seafloor and mapped over 46,000 square kilometers.",
+        "Three nodule fields lay more than 5,000 meters down.",
+        "Researchers documented the shapes, sizes, and visually estimated abundance of the nodules.",
+        "These observations guide questions about mineral deposits.",
+        "But a visual estimate is not a chemical assay.",
+        "Think back to that first camera view.",
+        "A map locates the question, video preserves context, and samples permit other tests.",
+        "The robot doesn't need to solve every mystery.",
+        "It brings the evidence together so the investigation can continue."
+      ]
+    }
+  ]
+}
