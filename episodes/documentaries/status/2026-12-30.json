@@ -1,9 +1,9 @@
 {
   "id": "2026-12-30",
   "title": "Why Deep-Sea Discoveries Don’t End When the Robot Surfaces",
-  "state": "final_repair_preview_pending",
+  "state": "HOLD",
   "scheduled_local": "2026-12-30T19:00:00+02:00",
-  "duration_seconds": 296.167,
+  "duration_seconds": 296.187696,
   "preview_run_id": 52453672463,
   "preflight": "PREFLIGHT_OK: no holds or warnings; 49 shots, 21 graphics, 8 exact hashed sources, 0 exact prior footage overlap",
   "manifest_sha256": "20c71eece697410076338fcb8ddc5a1beb54533a54109e0476ac243d1674507f",
@@ -13,13 +13,46 @@
     52451744069
   ],
   "repair_attempts": 2,
-  "technical_review": "REDO on second preview (brief voice attribution and caption/map collision); final revised exact preview pending",
-  "editorial_review": "APPROVED second preview only; stale on revision; final revised exact preview pending",
-  "next_action": "Final exact independent review. No more revised renders for this candidate if any remaining hold. No release queue or upload yet.",
-  "checked_at_utc": "2026-12-29 05:05:42 UTC",
+  "technical_review": {
+    "reviewer": "Independent technical quality reviewer",
+    "verdict": "HOLD",
+    "review_mode": "measured",
+    "frames_inspected": 390,
+    "all_shots_cues_and_transitions_inspected": true,
+    "full_decode": true,
+    "issues": [
+      "Repaired source speaker label at 00:53.57 and original map/caption collision at 03:13.97–03:16.87; however wrong preceding expedition credits remain at cut frames 02:01.20, 03:07.97, 03:19.73, 03:25.53 and 04:37.37. The 03:07.97–03:08.00 defect is one frame; other durations are not inferred from sampling."
+    ],
+    "audio": "All six hashes and chapter ASR/signal evidence pass; final -16.45 LUFS, -1.28 dBTP, longest silence 1.15s. No direct playback."
+  },
+  "editorial_review": {
+    "reviewer": "Independent editorial compliance officer",
+    "verdict": "HOLD",
+    "review_mode": "measured",
+    "checks": {
+      "original_research_and_commentary": true,
+      "rights_and_traceability": false,
+      "meaningful_visual_transformation": true,
+      "channel_variation_and_inventory": true,
+      "narration_and_delivery": true
+    },
+    "issues": [
+      "Incorrect cut-frame footage attribution confirmed at 01:54.90, 02:01.20, 03:07.97, 03:19.73 and 04:37.37. Exact on-screen credit fails despite verified source rights documentation. Previous source speaker and caption collisions repaired."
+    ],
+    "evidence": "NOAA and Smithsonian claims corroborated; 21 real explanatory graphics across three types, 49 shots, longest 6.3s, 0 exact prior footage overlap. ASR passes. Conditional NOAA permissions require accurate credits; no legal or YPP guarantee. No direct playback.",
+    "exceptions": []
+  },
+  "next_action": "OPERATIONS HANDOFF — before 17:00 pre-deadline check: inspect live channel health and search for a distinct, qualified replacement for the vacant Dec 30 19:00 slot. Only use fresh independent technical and editorial approvals on exact candidate/slot with --require-approval and verified YouTube schedule receipt. If none qualifies, preserve HOLD and leave the slot empty. No additional repair on this exhausted candidate, no blind/late retry. Producer: prevent attribution drift and source-label/caption collisions in future eligible cuts.",
+  "checked_at_utc": "2026-12-29T05:14:00Z",
   "previous_preview_run_id": 52452458392,
   "previous_preview_sha256": "979b2362385cbad2f5d587d31682520c7ac8937934b37679eae618e1b69e8bfe",
-  "repair_summary": "Three narrowly adjusted source start points in chapters 2 and 5, to clear source voice lower-third, map label and talking head. All audio/captions/graphics otherwise unchanged.",
+  "repair_summary": "Two exact reviewed-draft revision attempts exhausted. Final repaired source voice/map collisions are cleared but brief wrong expedition credits persist at multiple cuts. Fix credit synchronization to actual encoded frame boundaries for future eligible cuts, preserving original source attribution.",
   "preproduction_length_adjustments": 1,
-  "repair_count_note": "Two exact reviewed-draft revision attempts; the earlier chapter-six length adjustment occurred before a complete draft or preview."
+  "repair_count_note": "Two exact reviewed-draft revision attempts; the earlier chapter-six length adjustment occurred before a complete draft or preview.",
+  "preview_sha256": "a0ed3b096953e0b049fcc12c64f1a5065ea0b4924e7a6a587f66882f05d0e701",
+  "queue_committed": false,
+  "video_id": null,
+  "receipt": null,
+  "replacement_candidate": "No distinct eligible rendered documentary replacement identified in repository history/queue and channel-health records; do not make a late or duplicate upload.",
+  "analytics_decision": "Latest analytics report Dec 28 19:58 UTC: connected, but no first_3_full_days comparable documentary cohort. No performance inference or copying winner; one creative hypothesis is a clear question resolved by evidence chain. Prior Dec 28 release public per Dec 29 channel-health check."
 }
