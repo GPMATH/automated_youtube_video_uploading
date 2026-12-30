@@ -1,0 +1,81 @@
+{
+  "voice": "af_bella",
+  "sources": [
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2022/07/dive05-house-of-glass-1280x720-1.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-22voyage-to-the-ridge-gallery-media-dive05-house-of-glass/",
+      "credit": "NOAA Ocean Exploration, Voyage to the Ridge 2022",
+      "rights_evidence": "Checked 2026-12-30: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ explicitly states site material is public domain unless otherwise indicated and requests exact credit and link. This specific asset page credits NOAA Ocean Exploration, Voyage to the Ridge 2022 and lists no third-party restriction. Discard audio; preserve embedded marks/credit and inspect frames before final rights clearance."
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2026/10/ex2606-dive05-sponge.mp4",
+      "page": "https://oceanexplorer.noaa.gov/multimedia/beautiful-glass-sponge/",
+      "credit": "NOAA Ocean Exploration, 2026 American Samoa ROV + Mapping Exploration",
+      "rights_evidence": "Checked 2026-12-30: NOAA Ocean Exploration FAQ https://oceanexplorer.noaa.gov/faqs/ explicitly states site material is public domain unless otherwise indicated and requests exact credit and link. This specific asset page credits NOAA Ocean Exploration and identifies the sponge as Hertwigia, with no third-party restriction. Use solely as labeled comparison of a glass sponge, not as the shrimp's home. Discard audio; retain all marks and inspect frames before final rights clearance."
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_title": "The shrimp that outgrew its doorway",
+      "voice": "af_bella",
+      "speed": 0.99,
+      "lines": [
+        "Look closely at this delicate cage.",
+        "There is a shrimp living inside.",
+        "The cage is actually a living glass sponge.",
+        "Its skeleton is built from tiny structures made of silica.",
+        "Some form a protective lattice.",
+        "Young shrimp can slip through its openings.",
+        "As they grow, those same openings become too small.",
+        "The sponge becomes a shelter they cannot leave.",
+        "But their tiny offspring can still swim out.",
+        "A robot filmed this sponge more than a kilometer underwater.",
+        "One shrimp came closer to investigate the light.",
+        "The unusual home works because the size of its door stays fixed.",
+        "The residents do not."
+      ],
+      "editorial": {
+        "topic": "nature: glass sponge shrimp shelter and size exclusion",
+        "hook_style": "close observation",
+        "structure": "visible animal, material explanation, size threshold, next generation",
+        "visual_style": "mechanism",
+        "narrator_id": "af_bella",
+        "delivery": "warm observational curiosity; gentle contrast on the fixed doorway and growing animal",
+        "thesis": "The same fixed lattice simultaneously shelters and limits adults, while size permits the next generation to escape.",
+        "claims": [
+          {
+            "claim": "The glass sponge skeleton has siliceous structures; some form a protective lattice, and small shrimp grow too large to escape while offspring can leave.",
+            "source_refs": [
+              "https://oceanexplorer.noaa.gov/ocean-fact/glass-sponges/"
+            ]
+          },
+          {
+            "claim": "The filmed sponge was at 1058 m during Voyage to the Ridge 2022; a shrimp moved toward ROV lights.",
+            "source_refs": [
+              "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-22voyage-to-the-ridge-gallery-media-dive05-house-of-glass/"
+            ]
+          }
+        ]
+      },
+      "planned_graphics": [
+        {
+          "kind": "mechanism",
+          "heading": "A fixed doorway",
+          "lines": [
+            "Juvenile fits",
+            "Adult outgrows opening"
+          ],
+          "source_ref": "https://oceanexplorer.noaa.gov/ocean-fact/glass-sponges/"
+        },
+        {
+          "kind": "context",
+          "heading": "A new generation",
+          "lines": [
+            "Offspring are small enough to leave"
+          ],
+          "source_ref": "https://oceanexplorer.noaa.gov/ocean-fact/glass-sponges/"
+        }
+      ]
+    }
+  ]
+}
