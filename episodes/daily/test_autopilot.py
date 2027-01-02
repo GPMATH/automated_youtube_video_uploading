@@ -99,6 +99,18 @@ class TestAutopilot(unittest.TestCase):
         now = at("2027-01-05 09:00"); s = lambda i, st, t, f="daily": {"id": i, "status": st, "format": f, "expected_at": at(t).isoformat()}
         slots = [s("a", "awaiting_upload", "2027-01-05 12:00"), s("b", "awaiting_upload", "2027-01-05 21:00"), s("c", "scheduled", "2027-01-06 08:00"), s("d", "awaiting_upload", "2027-01-05 09:10"), s("e", "awaiting_upload", "2027-01-06 19:00", "documentaries")]
         self.assertEqual(cs.to_retry(slots, now, lambda i: 60 if i == "b" else 9999), ["a"])
+    def test_recover_one_recent_missed_approved_short(self):
+        import channel_status as cs
+        now = at("2027-01-05 09:00")
+        def slot(eid,status,at_time,kind="daily"):
+            return {"id":eid,"format":kind,"status":status,"expected_at":at(at_time).isoformat()}
+        slots = [slot("2027-01-02-2100","missing_video","2027-01-02 21:00"),
+                 slot("2027-01-03-2100","missing_video","2027-01-03 21:00"),
+                 slot("2027-01-04-2100","no_queue","2027-01-04 21:00"),
+                 slot("2027-01-04-1200","unexpected_visibility","2027-01-04 12:00"),
+                 slot("2026-12-31-2100","missing_video","2026-12-31 21:00"),
+                 slot("2027-01-05-2100","awaiting_upload","2027-01-05 21:00")]
+        self.assertEqual(cs.to_retry(slots,now,lambda eid:9999),["2027-01-05-2100","2027-01-02-2100"])
     def test_caption_style(self):
         cues = [{"start": 0, "end": 4, "text": "In twenty seventeen, researchers explored a sunken merchant vessel."}, {"start": 4, "end": 5, "text": "Kept\nas is"}]
         out = list(pipeline.display_captions(cues)); self.assertTrue(all(t.count("\n") <= 1 for _, _, t in out)); self.assertEqual(out[-1][2], "Kept\nas is"); self.assertAlmostEqual(out[-2][1], 4)

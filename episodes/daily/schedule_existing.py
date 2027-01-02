@@ -1,10 +1,13 @@
 """Schedule the just-validated render from the same runner."""
 import json
+import os
 import sys
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from pipeline import upload
 from quality import load_episode
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
+from connect_youtube import OAuthRefreshError
 
 # YouTube refused before any video data was sent. The slot stays reserved and channel-health retries it.
 LATER={"uploadLimitExceeded","quotaExceeded","rateLimitExceeded","userRateLimitExceeded"}
@@ -23,7 +26,9 @@ if __name__=="__main__":
         manifest=load_episode(path)
         if path.stem!=manifest["id"]:
             raise ValueError("Queue filename mismatch")
-        upload(manifest,Path(sys.argv[2]))
+        upload(manifest,Path(sys.argv[2]),recover_late=os.getenv('RECOVER_MISSED_SHORT')=='1')
+    except OAuthRefreshError as e:
+        sys.exit('::error::'+str(e)+' Approved ticket preserved for automatic recovery after reconnecting.')
     except HTTPError as e:
         why=reason(e)
         if why in LATER:

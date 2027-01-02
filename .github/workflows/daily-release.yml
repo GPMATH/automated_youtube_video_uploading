@@ -80,6 +80,7 @@ jobs:
         env:
           MANIFEST: ${{ steps.manifest.outputs.path }}
           YOUTUBE_OAUTH: ${{ secrets.YOUTUBE_OAUTH }}
+          RECOVER_MISSED_SHORT: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
         run: |
           code=0; python3 episodes/daily/schedule_existing.py "$MANIFEST" "$RUNNER_TEMP/preview.mp4" || code=$?
           # 75: YouTube asked us to wait. channel-health tries again later.

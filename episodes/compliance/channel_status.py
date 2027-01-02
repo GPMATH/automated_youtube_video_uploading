@@ -43,8 +43,15 @@ def publication_readiness(slots,now):
     return buffer,risks
 def to_retry(slots,now,age):
     """Approved Shorts that never reached YouTube. Fresh tickets may still be uploading, so they wait."""
-    return [x["id"] for x in slots if x["format"]=="daily" and x["status"]=="awaiting_upload"
+    future=[x["id"] for x in slots if x["format"]=="daily" and x["status"]=="awaiting_upload"
             and dt.datetime.fromisoformat(x["expected_at"])>now+dt.timedelta(minutes=25) and age(x["id"])>1800][:3]
+    # One missed, approved ticket per health run. Never recover legacy slots or
+    # uncertain visibility; the release validates the original preview and checks duplicates again.
+    overdue=[x["id"] for x in slots if x["format"]=="daily" and x["status"]=="missing_video"
+             and x["id"][:10]>="2027-01-01"
+             and now-dt.timedelta(days=4)<=dt.datetime.fromisoformat(x["expected_at"])<=now-dt.timedelta(minutes=30)
+             and age(x["id"])>1800]
+    return future+sorted(overdue)[:1]
 def ticket_age(eid):
     p=subprocess.run(["git","-C",str(ROOT),"log","-1","--format=%ct","--",f"episodes/daily/queue/{eid}.json"],capture_output=True,text=True)
     return dt.datetime.now().timestamp()-float(p.stdout.strip() or "inf")

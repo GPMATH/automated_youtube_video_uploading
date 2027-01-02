@@ -64,14 +64,14 @@ jobs:
           name: objective-qc-unapproved
           path: ${{ runner.temp }}/work/qc/
           if-no-files-found: ignore
-          retention-days: 7
+          retention-days: 30
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: compact-editorial-review
           path: ${{ runner.temp }}/work/review-pack/
           if-no-files-found: ignore
-          retention-days: 7
+          retention-days: 30
       - name: Reserve the next free slot and schedule on YouTube
         if: github.event_name == 'push' || inputs.schedule
         env:

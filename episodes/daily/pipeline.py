@@ -210,18 +210,19 @@ def render(ep, out, *, approved=True, media_dir=None):
         finally: os.chdir(old)
     return out
 
-def upload(ep, movie):
+def upload(ep, movie, recover_late=False):
     dt,_,_=validate(ep)
     catchup=ep.get("release_mode")=="catchup"
     now=datetime.now(TZ)
     if catchup:
         if now.date()!=dt.date() or dt>now: raise ValueError("Catch-up only for today's two missed slots")
-    elif dt<=now: raise ValueError("Missed scheduled slot; do not publish late")
+    elif dt<=now:
+        if not recover_late or dt.date().isoformat()<"2027-01-01" or (now-dt).total_seconds()>4*86400:
+            raise ValueError("Missed scheduled slot; recovery requires an eligible approved ticket")
+        catchup=True
     sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
-    from connect_youtube import CHANNEL, ROOT, call, verify
-    cfg=json.loads(os.environ["YOUTUBE_OAUTH"])
-    _,auth=call("https://oauth2.googleapis.com/token",data=urlencode({**cfg,"grant_type":"refresh_token"}).encode(),mime="application/x-www-form-urlencoded")
-    token=auth["access_token"]
+    from connect_youtube import CHANNEL, ROOT, call, verify, refresh_access_token
+    token=refresh_access_token(os.environ.get("YOUTUBE_OAUTH"), "YOUTUBE_OAUTH")
     verify(token)
     _,channels=call(ROOT+"youtube/v3/channels?part=contentDetails&mine=true",token)
     playlist=channels["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
