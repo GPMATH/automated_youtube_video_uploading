@@ -1,0 +1,11 @@
+{
+  "id": "2027-01-02-2100",
+  "draft": "episodes/daily/qc-requests/glass-sponge-shrimp-doorway-final.json",
+  "preview_run_id": 53335682458,
+  "reviewer": "gpt-6.1-terra automatic review",
+  "checks": {
+    "facts_ok": true,
+    "rights_ok": true,
+    "looks_ok": true
+  }
+}
