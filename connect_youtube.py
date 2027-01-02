@@ -118,10 +118,10 @@ def setup():
     secret = json.dumps(dict(client_id=cred.client_id, client_secret=cred.client_secret,
                              refresh_token=cred.refresh_token), separators=(",",":"))
     import webbrowser
-    webbrowser.open("https://github.com/GPMATH/automated_youtube_video_uploading/settings/secrets/actions/new")
+    webbrowser.open("https://github.com/GPMATH/automated_youtube_video_uploading/settings/secrets/actions")
     input(f"Create or update {secret_name} in GitHub Actions secrets. Press Enter here to copy its value to the clipboard.")
     subprocess.run(["clip.exe"], input=secret.encode("ascii"), check=True)
-    input("Paste into Secret, click Add secret, then press Enter here to clear clipboard.")
+    input("Paste into the named secret, click Update secret (or Add secret if absent), then press Enter here to clear clipboard.")
     subprocess.run(["clip.exe"], input=b" ", check=True)
 
 def ci(mode):
