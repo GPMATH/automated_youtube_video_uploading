@@ -56,7 +56,7 @@ class TestDaily(unittest.TestCase):
             if method=="PUT":return {},{"id":"fixture-id"}
             if "videos?" in url:return {},{"items":[{"snippet":{"channelId":channel},"status":{"privacyStatus":"private","publishAt":when}}]}
             raise AssertionError(url)
-        module=types.SimpleNamespace(CHANNEL=channel,ROOT=root,call=call,verify=lambda token:None)
+        module=types.SimpleNamespace(CHANNEL=channel,ROOT=root,call=call,verify=lambda token:None,refresh_access_token=lambda *args:"fake")
         with tempfile.TemporaryDirectory() as d,patch.dict(sys.modules,{"connect_youtube":module}),patch.dict(os.environ,{"YOUTUBE_OAUTH":"{}","RUNNER_TEMP":d}):
             f=Path(d)/"test.mp4";f.write_bytes(b"fixture")
             p.upload(m,f)
