@@ -99,11 +99,17 @@ def enrich(r,inventory):
         result.append(row)
     return result
 def main():
-    from connect_youtube import CHANNEL, ROOT as API,call,verify
-    secret=os.environ.get("YOUTUBE_ANALYTICS_OAUTH") or os.environ["YOUTUBE_OAUTH"]
+    from connect_youtube import CHANNEL, ROOT as API,call,verify,refresh_access_token,OAuthRefreshError
+    secret_name="YOUTUBE_ANALYTICS_OAUTH" if os.environ.get("YOUTUBE_ANALYTICS_OAUTH") else "YOUTUBE_OAUTH"
+    secret=os.environ.get(secret_name)
     mode="separate_readonly_analytics" if os.environ.get("YOUTUBE_ANALYTICS_OAUTH") else "existing_youtube_oauth"
-    _,auth=call("https://oauth2.googleapis.com/token",data=urlencode({**json.loads(secret),"grant_type":"refresh_token"}).encode(),mime="application/x-www-form-urlencoded")
-    token=auth["access_token"];verify(token)
+    try:
+        token=refresh_access_token(secret,secret_name)
+    except OAuthRefreshError as err:
+        out=Path(os.environ.get("RUNNER_TEMP","."))/"channel-analytics.json"
+        out.write_text(json.dumps({"checked_at_utc":dt.datetime.now(dt.timezone.utc).isoformat(),"analytics_access":"authentication_blocked","error":str(err)},indent=2))
+        sys.exit("::error::"+str(err))
+    verify(token)
     inventory,channel_stats=public_inventory(call,token,API,CHANNEL)
     today=dt.datetime.now(PACIFIC).date();end=today-dt.timedelta(days=1);start=end-dt.timedelta(days=27)
     result={"checked_at_utc":dt.datetime.now(dt.timezone.utc).isoformat(),"channel_id":CHANNEL,"auth_mode":mode,"analytics_date_zone":"America/Los_Angeles","inventory":inventory,"channel_public_stats":channel_stats,"limitations":["Public lifetime views are not engaged views or retention.","YouTube Analytics may lag; empty rows are not zero and no report is no evidence.","Stayed-to-watch/swiped-away Studio metric is not inferred from engaged views / total views.","Compare same-format and duration videos at same age; avoid conclusions from one or two uploads."]}

@@ -24,8 +24,9 @@ jobs:
           YOUTUBE_ANALYTICS_OAUTH: ${{ secrets.YOUTUBE_ANALYTICS_OAUTH }}
         run: python3 episodes/compliance/channel_analytics.py
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: channel-analytics
           path: ${{ runner.temp }}/channel-analytics.json
-          if-no-files-found: error
+          if-no-files-found: warn
           retention-days: 30

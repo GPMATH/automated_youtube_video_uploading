@@ -19,4 +19,20 @@ class TestAnalytics(unittest.TestCase):
             return {},{"columnHeaders":[{"name":"video"},{"name":"views"}],"rows":[["a",5]]}
         r=c.video_report(call,"t","2026-12-01","2026-12-28")
         self.assertEqual((r["status"],r["rows"],len(asked)),("ok",[{"video":"a","views":5}],2));self.assertEqual(r["tried"][0]["error"]["reason"],"unsupported_or_invalid_report")
+    def test_oauth_errors_sanitized(self):
+        import sys
+        from pathlib import Path
+        from unittest.mock import patch
+        sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
+        import connect_youtube as auth
+        secret=json.dumps({"client_id":"hidden-id","client_secret":"hidden-secret","refresh_token":"hidden-token"})
+        error=HTTPError("https://oauth2.googleapis.com/token",400,"bad",{},io.BytesIO(b'{"error":"invalid_grant","error_description":"hidden-token"}'))
+        with patch.object(auth,"call",side_effect=error):
+            with self.assertRaisesRegex(auth.OAuthRefreshError,"HTTP 400, invalid_grant") as cm:
+                auth.refresh_access_token(secret)
+            self.assertNotIn("hidden",str(cm.exception))
+        with patch.object(auth,"call",return_value=({},{"access_token":"ok"})):
+            self.assertEqual(auth.refresh_access_token(secret),"ok")
+        with self.assertRaisesRegex(auth.OAuthRefreshError,"malformed"):
+            auth.refresh_access_token("{}")
 if __name__=="__main__":unittest.main()

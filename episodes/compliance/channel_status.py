@@ -49,10 +49,15 @@ def ticket_age(eid):
     p=subprocess.run(["git","-C",str(ROOT),"log","-1","--format=%ct","--",f"episodes/daily/queue/{eid}.json"],capture_output=True,text=True)
     return dt.datetime.now().timestamp()-float(p.stdout.strip() or "inf")
 def main():
-    from connect_youtube import CHANNEL, ROOT as API,call,verify
-    now=dt.datetime.now(TZ);cfg=json.loads(os.environ["YOUTUBE_OAUTH"])
-    _,auth=call("https://oauth2.googleapis.com/token",data=urlencode({**cfg,"grant_type":"refresh_token"}).encode(),mime="application/x-www-form-urlencoded")
-    token=auth["access_token"];verify(token)
+    from connect_youtube import CHANNEL, ROOT as API,call,verify,refresh_access_token,OAuthRefreshError
+    now=dt.datetime.now(TZ)
+    try:
+        token=refresh_access_token(os.environ.get("YOUTUBE_OAUTH"), "YOUTUBE_OAUTH")
+    except OAuthRefreshError as err:
+        out=Path(os.environ.get("RUNNER_TEMP","."))/"channel-status.json"
+        out.write_text(json.dumps({"checked_at":now.isoformat(),"status":"authentication_blocked","error":str(err),"inventory_verified":False},indent=2))
+        sys.exit("::error::"+str(err))
+    verify(token)
     _,channels=call(API+"youtube/v3/channels?part=contentDetails&mine=true",token)
     pl=channels["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"];page="";ids=[]
     # This channel is new; examine all pages, with bounded safety cap.

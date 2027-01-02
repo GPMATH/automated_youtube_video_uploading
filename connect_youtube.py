@@ -1,5 +1,5 @@
 """Run locally with no arguments to authorize. CI defaults to a channel check."""
-import json, os, sys, subprocess
+import json, os, sys, subprocess, time
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import urlencode, urlsplit
@@ -16,6 +16,35 @@ def call(url, token=None, data=None, mime="application/json", method=None):
         headers["Authorization"] = "Bearer "+token
     with urlopen(Request(url, data=data, headers=headers, method=method), timeout=120) as r:
         return r.headers, json.loads(r.read() or b"{}")
+
+class OAuthRefreshError(RuntimeError):
+    """Sanitized OAuth failure; never expose tokens or Google's raw response."""
+
+def refresh_access_token(secret, secret_name="YOUTUBE_OAUTH"):
+    try:
+        cfg = json.loads(secret)
+        if not all(isinstance(cfg.get(k), str) and cfg[k] for k in ("client_id", "client_secret", "refresh_token")):
+            raise ValueError()
+    except (TypeError, ValueError, AttributeError):
+        raise OAuthRefreshError(f"{secret_name}: missing or malformed credential. Reconnect.") from None
+    data = urlencode(dict({k: cfg[k] for k in ("client_id", "client_secret", "refresh_token")}, grant_type="refresh_token")).encode()
+    for attempt in range(3):
+        try:
+            _, auth = call("https://oauth2.googleapis.com/token", data=data, mime="application/x-www-form-urlencoded")
+            return auth["access_token"]
+        except HTTPError as e:
+            try: reason = json.loads(e.read()).get("error")
+            except Exception: reason = None
+            if reason not in ("invalid_grant", "invalid_client", "unauthorized_client", "invalid_request", "invalid_scope", "temporarily_unavailable", "server_error"):
+                reason = "unknown"
+            if e.code not in (408, 429, 500, 502, 503, 504) or attempt == 2:
+                hint = " Reconnect Google OAuth; check consent-screen publishing status." if reason in ("invalid_grant", "invalid_client", "unauthorized_client") else ""
+                raise OAuthRefreshError(f"{secret_name}: Google token refresh failed (HTTP {e.code}, {reason}).{hint}") from None
+        except (URLError, TimeoutError):
+            if attempt == 2:
+                raise OAuthRefreshError(f"{secret_name}: Google token endpoint unreachable after retries.") from None
+        time.sleep(2**attempt)
+    raise OAuthRefreshError(f"{secret_name}: token refresh failed.") 
 
 def verify(token):
     _, result = call(ROOT+"youtube/v3/channels?part=snippet&mine=true", token)
@@ -90,7 +119,7 @@ def setup():
                              refresh_token=cred.refresh_token), separators=(",",":"))
     import webbrowser
     webbrowser.open("https://github.com/GPMATH/automated_youtube_video_uploading/settings/secrets/actions/new")
-    input(f"Enter {secret_name} as the secret name (keep the existing upload secret unchanged). Press Enter here to copy its value to the clipboard.")
+    input(f"Create or update {secret_name} in GitHub Actions secrets. Press Enter here to copy its value to the clipboard.")
     subprocess.run(["clip.exe"], input=secret.encode("ascii"), check=True)
     input("Paste into Secret, click Add secret, then press Enter here to clear clipboard.")
     subprocess.run(["clip.exe"], input=b" ", check=True)

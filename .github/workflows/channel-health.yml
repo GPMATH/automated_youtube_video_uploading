@@ -44,5 +44,5 @@ jobs:
         with:
           name: channel-health
           path: ${{ runner.temp }}/channel-status.json
-          if-no-files-found: error
+          if-no-files-found: warn
           retention-days: 30
